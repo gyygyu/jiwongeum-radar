@@ -1,0 +1,50 @@
+{
+  "key": "양식어가에재난지원금",
+  "detectedAt": "2026-11-29T03:44:27.681Z",
+  "hosts": [
+    "dailian.co.kr",
+    "m-economynews.com",
+    "ajunews.com",
+    "news1.kr",
+    "news.bbsi.co.kr",
+    "busan.com"
+  ],
+  "articles": [
+    {
+      "title": "고수온·산소부족 피해 양식어가에 재난지원금 155억원 투입",
+      "link": "https://www.dailian.co.kr/news/view/1720782/?sc=Naver",
+      "host": "dailian.co.kr",
+      "pubDate": "2026-11-29T02:02:00.000Z"
+    },
+    {
+      "title": "해수부, 고수온·산소 부족 피해 양식 어가에 재난지원금 155억 원 지급",
+      "link": "https://www.m-economynews.com/news/article.html?no=73718",
+      "host": "m-economynews.com",
+      "pubDate": "2026-11-29T02:28:00.000Z"
+    },
+    {
+      "title": "해수부, 고수온·산소부족 물덩어리 피해 어가에 재난지원금 155억원 지...",
+      "link": "https://www.ajunews.com/view/20261129102803235",
+      "host": "ajunews.com",
+      "pubDate": "2026-11-29T02:02:00.000Z"
+    },
+    {
+      "title": "해수부, 고수온 피해 양식 어가에 재난지원금 155억 추가 지급",
+      "link": "https://www.news1.kr/economy/idustry-trade/6369248",
+      "host": "news1.kr",
+      "pubDate": "2026-11-29T02:00:00.000Z"
+    },
+    {
+      "title": "해수부, 고수온·산소부족 피해 어가에 재난지원금 155억 원 지급",
+      "link": "https://news.bbsi.co.kr/news/articleView.html?idxno=4121624",
+      "host": "news.bbsi.co.kr",
+      "pubDate": "2026-11-29T02:00:00.000Z"
+    },
+    {
+      "title": "‘고수온 2차·산소부족 물덩어리 피해’ 802개 어가에 재난지원금 155억...",
+      "link": "https://www.busan.com/view/busan/view.php?code=2026112901273296823",
+      "host": "busan.com",
+      "pubDate": "2026-11-29T02:00:00.000Z"
+    }
+  ]
+}
