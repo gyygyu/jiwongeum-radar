@@ -1,0 +1,29 @@
+{
+  "key": "출산축하금입영지원금",
+  "detectedAt": "2026-11-30T15:22:13.366Z",
+  "hosts": [
+    "fnnews.com",
+    "biz.heraldcorp.com",
+    "biz.newdaily.co.kr"
+  ],
+  "articles": [
+    {
+      "title": "몰라서 놓치는 정부 혜택 없도록…출산축하금·입영지원금 자동 신청",
+      "link": "https://www.fnnews.com/news/202611301137455440",
+      "host": "fnnews.com",
+      "pubDate": "2026-11-30T03:02:00.000Z"
+    },
+    {
+      "title": "출산축하금·입영지원금 신청 안 해도 받는다…정부24 자동 신청 도입",
+      "link": "https://biz.heraldcorp.com/article/10953200?ref=naver",
+      "host": "biz.heraldcorp.com",
+      "pubDate": "2026-11-30T03:01:00.000Z"
+    },
+    {
+      "title": "출산축하금·입영지원금도 알아서 신청 … '정부24'서 19개 혜택 자동신...",
+      "link": "https://biz.newdaily.co.kr/site/data/html/2026/11/30/2026113050279.html",
+      "host": "biz.newdaily.co.kr",
+      "pubDate": "2026-11-30T06:44:00.000Z"
+    }
+  ]
+}
