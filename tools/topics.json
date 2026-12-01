@@ -257,7 +257,7 @@
   "agency": "중소벤처기업부",
   "category": "기업 경영",
   "supportType": "경영",
-  "views": 227646,
+  "views": 228170,
   "deadline": "예산 소진시까지"
  },
  {
@@ -374,7 +374,7 @@
   "agency": "중소벤처기업부",
   "category": "기업 경영",
   "supportType": "경영",
-  "views": 172290,
+  "views": 172624,
   "deadline": "세부사업별 상이"
  },
  {
@@ -518,7 +518,7 @@
   "agency": "중소벤처기업부",
   "category": "기업 기술",
   "supportType": "기술",
-  "views": 135017,
+  "views": 135670,
   "deadline": "추후 공지"
  },
  {
@@ -680,7 +680,7 @@
   "agency": "중소벤처기업부",
   "category": "기업 창업",
   "supportType": "창업",
-  "views": 90751,
+  "views": 91013,
   "deadline": "추후 공지"
  },
  {
@@ -923,7 +923,7 @@
   "agency": "중소벤처기업부",
   "category": "기업 인력",
   "supportType": "인력",
-  "views": 66341,
+  "views": 66731,
   "deadline": "예산 소진시까지"
  },
  {
@@ -1017,6 +1017,15 @@
   "deadline": "상시"
  },
  {
+  "id": "BIZ-PBLN_000000000115994",
+  "name": "2026년 스마트 제조혁신 지원사업 통합 공고",
+  "agency": "중소벤처기업부",
+  "category": "기업 기술",
+  "supportType": "기술",
+  "views": 63314,
+  "deadline": "세부사업별 상이"
+ },
+ {
   "id": "137100000006",
   "name": "스포츠 강좌 이용권 지원",
   "agency": "문화체육관광부",
@@ -1024,15 +1033,6 @@
   "supportType": "이용권",
   "views": 63265,
   "deadline": "자세한 날짜는 읍면동 주민센터에 따라 다를 수 있음"
- },
- {
-  "id": "BIZ-PBLN_000000000115994",
-  "name": "2026년 스마트 제조혁신 지원사업 통합 공고",
-  "agency": "중소벤처기업부",
-  "category": "기업 기술",
-  "supportType": "기술",
-  "views": 63153,
-  "deadline": "세부사업별 상이"
  },
  {
   "id": "641000000192",
@@ -1139,7 +1139,7 @@
   "agency": "고용노동부",
   "category": "기업 인력",
   "supportType": "인력",
-  "views": 56471,
+  "views": 56689,
   "deadline": "2026-12-31"
  },
  {
@@ -1247,7 +1247,7 @@
   "agency": "중소벤처기업부",
   "category": "기업 내수",
   "supportType": "내수",
-  "views": 50700,
+  "views": 50888,
   "deadline": "추후 공지"
  },
  {
@@ -1256,7 +1256,7 @@
   "agency": "중소벤처기업부",
   "category": "기업 내수",
   "supportType": "내수",
-  "views": 50280,
+  "views": 50709,
   "deadline": "세부사업별 상이"
  },
  {
@@ -1319,7 +1319,7 @@
   "agency": "중소벤처기업부",
   "category": "기업 수출",
   "supportType": "수출",
-  "views": 47515,
+  "views": 47684,
   "deadline": "세부사업별 상이"
  },
  {
@@ -1332,6 +1332,15 @@
   "deadline": "상시"
  },
  {
+  "id": "BIZ-PBLN_000000000117676",
+  "name": "2026년 희망리턴패키지 원스톱폐업지원 소상공인 모집 공고",
+  "agency": "중소벤처기업부",
+  "category": "기업 경영",
+  "supportType": "경영",
+  "views": 46888,
+  "deadline": "세부사업별 상이"
+ },
+ {
   "id": "149200000153",
   "name": "고용보험 미적용자 출산급여",
   "agency": "고용노동부",
@@ -1339,14 +1348,5 @@
   "supportType": "현금",
   "views": 46884,
   "deadline": "출산일로부터 1년 이내(기간내 미신청시 소멸)"
- },
- {
-  "id": "641000000193",
-  "name": "경기도 청년 면접수당",
-  "agency": "경기도",
-  "category": "생활안정",
-  "supportType": "기타",
-  "views": 46803,
-  "deadline": "6~7월, 10~12월"
  }
 ]
