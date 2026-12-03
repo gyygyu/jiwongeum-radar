@@ -1,0 +1,29 @@
+{
+  "key": "대학생생활지원금",
+  "detectedAt": "2026-12-03T04:58:22.251Z",
+  "hosts": [
+    "news1.kr",
+    "gukjenews.com",
+    "jeollailbo.com"
+  ],
+  "articles": [
+    {
+      "title": "순창군, 2026년 하반기 대학생 생활지원금 지급…최종 664명",
+      "link": "https://www.news1.kr/local/jeonbuk/6374784",
+      "host": "news1.kr",
+      "pubDate": "2026-12-03T02:34:00.000Z"
+    },
+    {
+      "title": "순창군, 대학생 생활지원금 664명에 12억450만원 지급…1인 최대 200만원",
+      "link": "https://www.gukjenews.com/news/articleView.html?idxno=3771053",
+      "host": "gukjenews.com",
+      "pubDate": "2026-12-03T02:14:00.000Z"
+    },
+    {
+      "title": "순창군, 지역 출신 대학생 664명에 생활지원금 지급",
+      "link": "http://www.jeollailbo.com/news/articleView.html?idxno=818697",
+      "host": "jeollailbo.com",
+      "pubDate": "2026-12-03T04:32:00.000Z"
+    }
+  ]
+}
