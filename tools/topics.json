@@ -257,7 +257,7 @@
   "agency": "중소벤처기업부",
   "category": "기업 경영",
   "supportType": "경영",
-  "views": 231728,
+  "views": 232762,
   "deadline": "예산 소진시까지"
  },
  {
@@ -374,7 +374,7 @@
   "agency": "중소벤처기업부",
   "category": "기업 경영",
   "supportType": "경영",
-  "views": 175689,
+  "views": 176552,
   "deadline": "세부사업별 상이"
  },
  {
@@ -509,7 +509,7 @@
   "agency": "중소벤처기업부",
   "category": "기업 기술",
   "supportType": "기술",
-  "views": 136849,
+  "views": 137104,
   "deadline": "추후 공지"
  },
  {
@@ -680,7 +680,7 @@
   "agency": "중소벤처기업부",
   "category": "기업 창업",
   "supportType": "창업",
-  "views": 92582,
+  "views": 92958,
   "deadline": "추후 공지"
  },
  {
@@ -896,7 +896,7 @@
   "agency": "중소벤처기업부",
   "category": "기업 인력",
   "supportType": "인력",
-  "views": 68810,
+  "views": 69384,
   "deadline": "예산 소진시까지"
  },
  {
@@ -995,7 +995,7 @@
   "agency": "중소벤처기업부",
   "category": "기업 기술",
   "supportType": "기술",
-  "views": 64087,
+  "views": 64289,
   "deadline": "세부사업별 상이"
  },
  {
@@ -1107,6 +1107,15 @@
   "deadline": "상시"
  },
  {
+  "id": "BIZ-PBLN_000000000117059",
+  "name": "2026년 고용창출장려금 및 고용안정장려금 사업 공고",
+  "agency": "고용노동부",
+  "category": "기업 인력",
+  "supportType": "인력",
+  "views": 58066,
+  "deadline": "2026-12-31"
+ },
+ {
   "id": "VOU000000020",
   "name": "장애인 활동지원",
   "agency": "보건복지부",
@@ -1114,15 +1123,6 @@
   "supportType": "이용권",
   "views": 57796,
   "deadline": "상시"
- },
- {
-  "id": "BIZ-PBLN_000000000117059",
-  "name": "2026년 고용창출장려금 및 고용안정장려금 사업 공고",
-  "agency": "고용노동부",
-  "category": "기업 인력",
-  "supportType": "인력",
-  "views": 57777,
-  "deadline": "2026-12-31"
  },
  {
   "id": "B46001400003",
@@ -1170,6 +1170,15 @@
   "deadline": "접수기관 별 상이"
  },
  {
+  "id": "BIZ-PBLN_000000000119739",
+  "name": "2026년 소상공인 온라인판로 지원사업 참여기업 모집공고",
+  "agency": "중소벤처기업부",
+  "category": "기업 내수",
+  "supportType": "내수",
+  "views": 53530,
+  "deadline": "세부사업별 상이"
+ },
+ {
   "id": "149200000147",
   "name": "구직자 취업역량강화 프로그램",
   "agency": "고용노동부",
@@ -1186,15 +1195,6 @@
   "supportType": "서비스(일자리)·의료지원",
   "views": 53229,
   "deadline": "상시"
- },
- {
-  "id": "BIZ-PBLN_000000000119739",
-  "name": "2026년 소상공인 온라인판로 지원사업 참여기업 모집공고",
-  "agency": "중소벤처기업부",
-  "category": "기업 내수",
-  "supportType": "내수",
-  "views": 53026,
-  "deadline": "세부사업별 상이"
  },
  {
   "id": "135200005010",
@@ -1224,6 +1224,15 @@
   "deadline": "접수기관 별 상이"
  },
  {
+  "id": "BIZ-PBLN_000000000117928",
+  "name": "2026년 중소기업 마케팅지원사업 통합 공고",
+  "agency": "중소벤처기업부",
+  "category": "기업 내수",
+  "supportType": "내수",
+  "views": 51921,
+  "deadline": "추후 공지"
+ },
+ {
   "id": "641000000137",
   "name": "경기도산후조리비지원",
   "agency": "경기도",
@@ -1240,15 +1249,6 @@
   "supportType": "현금",
   "views": 51734,
   "deadline": "상시"
- },
- {
-  "id": "BIZ-PBLN_000000000117928",
-  "name": "2026년 중소기업 마케팅지원사업 통합 공고",
-  "agency": "중소벤처기업부",
-  "category": "기업 내수",
-  "supportType": "내수",
-  "views": 51711,
-  "deadline": "추후 공지"
  },
  {
   "id": "629000000189",
@@ -1310,7 +1310,16 @@
   "agency": "중소벤처기업부",
   "category": "기업 수출",
   "supportType": "수출",
-  "views": 48497,
+  "views": 48730,
+  "deadline": "세부사업별 상이"
+ },
+ {
+  "id": "BIZ-PBLN_000000000117676",
+  "name": "2026년 희망리턴패키지 원스톱폐업지원 소상공인 모집 공고",
+  "agency": "중소벤처기업부",
+  "category": "기업 경영",
+  "supportType": "경영",
+  "views": 48572,
   "deadline": "세부사업별 상이"
  },
  {
@@ -1323,15 +1332,6 @@
   "deadline": "상시"
  },
  {
-  "id": "BIZ-PBLN_000000000117676",
-  "name": "2026년 희망리턴패키지 원스톱폐업지원 소상공인 모집 공고",
-  "agency": "중소벤처기업부",
-  "category": "기업 경영",
-  "supportType": "경영",
-  "views": 48199,
-  "deadline": "세부사업별 상이"
- },
- {
   "id": "149200000037",
   "name": "직업훈련 생계비대부사업",
   "agency": "고용노동부",
@@ -1341,12 +1341,12 @@
   "deadline": "상시"
  },
  {
-  "id": "149200000153",
-  "name": "고용보험 미적용자 출산급여",
-  "agency": "고용노동부",
-  "category": "임신·출산",
-  "supportType": "현금",
-  "views": 47002,
-  "deadline": "출산일로부터 1년 이내(기간내 미신청시 소멸)"
+  "id": "BIZ-PBLN_000000000120117",
+  "name": "2026년 소상공인 투자연계 지원사업 립스(LIPS) 프로그램 소상공인 모집 공고",
+  "agency": "중소벤처기업부",
+  "category": "기업 금융",
+  "supportType": "금융",
+  "views": 47041,
+  "deadline": "예산 소진시까지"
  }
 ]
