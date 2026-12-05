@@ -257,7 +257,7 @@
   "agency": "중소벤처기업부",
   "category": "기업 경영",
   "supportType": "경영",
-  "views": 233298,
+  "views": 233782,
   "deadline": "예산 소진시까지"
  },
  {
@@ -374,7 +374,7 @@
   "agency": "중소벤처기업부",
   "category": "기업 경영",
   "supportType": "경영",
-  "views": 177039,
+  "views": 177335,
   "deadline": "세부사업별 상이"
  },
  {
@@ -509,7 +509,7 @@
   "agency": "중소벤처기업부",
   "category": "기업 기술",
   "supportType": "기술",
-  "views": 137212,
+  "views": 137319,
   "deadline": "추후 공지"
  },
  {
@@ -680,7 +680,7 @@
   "agency": "중소벤처기업부",
   "category": "기업 창업",
   "supportType": "창업",
-  "views": 93160,
+  "views": 93324,
   "deadline": "추후 공지"
  },
  {
@@ -887,7 +887,7 @@
   "agency": "중소벤처기업부",
   "category": "기업 인력",
   "supportType": "인력",
-  "views": 69644,
+  "views": 70019,
   "deadline": "예산 소진시까지"
  },
  {
@@ -981,6 +981,15 @@
   "deadline": "출산전후휴가, 유산·사산휴가, 육아휴직, 육아기 근로시간 단축, 배우자 출산휴가의 종료일로부터 12개월 이내 신청"
  },
  {
+  "id": "BIZ-PBLN_000000000115994",
+  "name": "2026년 스마트 제조혁신 지원사업 통합 공고",
+  "agency": "중소벤처기업부",
+  "category": "기업 기술",
+  "supportType": "기술",
+  "views": 64464,
+  "deadline": "세부사업별 상이"
+ },
+ {
   "id": "643000000105",
   "name": "도민안전보험 지원",
   "agency": "충청북도",
@@ -988,15 +997,6 @@
   "supportType": "현금(보험)",
   "views": 64431,
   "deadline": "상시"
- },
- {
-  "id": "BIZ-PBLN_000000000115994",
-  "name": "2026년 스마트 제조혁신 지원사업 통합 공고",
-  "agency": "중소벤처기업부",
-  "category": "기업 기술",
-  "supportType": "기술",
-  "views": 64372,
-  "deadline": "세부사업별 상이"
  },
  {
   "id": "476000000135",
@@ -1103,7 +1103,7 @@
   "agency": "고용노동부",
   "category": "기업 인력",
   "supportType": "인력",
-  "views": 58165,
+  "views": 58296,
   "deadline": "2026-12-31"
  },
  {
@@ -1175,7 +1175,7 @@
   "agency": "중소벤처기업부",
   "category": "기업 내수",
   "supportType": "내수",
-  "views": 53821,
+  "views": 54045,
   "deadline": "세부사업별 상이"
  },
  {
@@ -1215,6 +1215,15 @@
   "deadline": "분만일로부터 6개월 이내"
  },
  {
+  "id": "BIZ-PBLN_000000000117928",
+  "name": "2026년 중소기업 마케팅지원사업 통합 공고",
+  "agency": "중소벤처기업부",
+  "category": "기업 내수",
+  "supportType": "내수",
+  "views": 52118,
+  "deadline": "추후 공지"
+ },
+ {
   "id": "SHE000000020",
   "name": "의료급여 (요양비)",
   "agency": "보건복지부",
@@ -1222,15 +1231,6 @@
   "supportType": "의료지원·현금",
   "views": 52116,
   "deadline": "접수기관 별 상이"
- },
- {
-  "id": "BIZ-PBLN_000000000117928",
-  "name": "2026년 중소기업 마케팅지원사업 통합 공고",
-  "agency": "중소벤처기업부",
-  "category": "기업 내수",
-  "supportType": "내수",
-  "views": 52019,
-  "deadline": "추후 공지"
  },
  {
   "id": "641000000137",
@@ -1305,21 +1305,21 @@
   "deadline": "상시"
  },
  {
-  "id": "BIZ-PBLN_000000000116741",
-  "name": "2026년 중소기업 수출지원사업 통합 공고",
-  "agency": "중소벤처기업부",
-  "category": "기업 수출",
-  "supportType": "수출",
-  "views": 48822,
-  "deadline": "세부사업별 상이"
- },
- {
   "id": "BIZ-PBLN_000000000117676",
   "name": "2026년 희망리턴패키지 원스톱폐업지원 소상공인 모집 공고",
   "agency": "중소벤처기업부",
   "category": "기업 경영",
   "supportType": "경영",
-  "views": 48729,
+  "views": 48942,
+  "deadline": "세부사업별 상이"
+ },
+ {
+  "id": "BIZ-PBLN_000000000116741",
+  "name": "2026년 중소기업 수출지원사업 통합 공고",
+  "agency": "중소벤처기업부",
+  "category": "기업 수출",
+  "supportType": "수출",
+  "views": 48931,
   "deadline": "세부사업별 상이"
  },
  {
@@ -1346,7 +1346,7 @@
   "agency": "중소벤처기업부",
   "category": "기업 금융",
   "supportType": "금융",
-  "views": 47169,
+  "views": 47348,
   "deadline": "예산 소진시까지"
  }
 ]
