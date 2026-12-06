@@ -1,0 +1,36 @@
+{
+  "key": "중진공수출바우처",
+  "detectedAt": "2026-12-06T03:55:44.837Z",
+  "hosts": [
+    "lawissue.co.kr",
+    "worktoday.co.kr",
+    "view.asiae.co.kr",
+    "yna.co.kr"
+  ],
+  "articles": [
+    {
+      "title": "코트라·중진공, 수출바우처 총괄수행기관 협의회 개최",
+      "link": "https://www.lawissue.co.kr/view.php?ud=20261206124852664f4ab64559d_12",
+      "host": "lawissue.co.kr",
+      "pubDate": "2026-12-06T03:50:00.000Z"
+    },
+    {
+      "title": "코트라·중진공, 수출바우처 개편 논의 … 중소·중견기업 해외 진출 지...",
+      "link": "http://www.worktoday.co.kr/news/articleView.html?idxno=93300",
+      "host": "worktoday.co.kr",
+      "pubDate": "2026-12-06T03:16:00.000Z"
+    },
+    {
+      "title": "중진공, '수출바우처 총괄 수행기관 협의회' 개최",
+      "link": "https://view.asiae.co.kr/article/2026120610550010019",
+      "host": "view.asiae.co.kr",
+      "pubDate": "2026-12-06T03:00:00.000Z"
+    },
+    {
+      "title": "코트라·중진공, 수출바우처 총괄 수행기관 협의회",
+      "link": "https://www.yna.co.kr/view/AKR20261206015300003?input=1195m",
+      "host": "yna.co.kr",
+      "pubDate": "2026-12-06T03:00:00.000Z"
+    }
+  ]
+}
