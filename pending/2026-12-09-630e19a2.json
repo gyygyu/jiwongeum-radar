@@ -1,0 +1,29 @@
+{
+  "key": "주식피해지원금",
+  "detectedAt": "2026-12-08T16:39:39.145Z",
+  "hosts": [
+    "gukjenews.com",
+    "hansbiz.co.kr",
+    "imnews.imbc.com"
+  ],
+  "articles": [
+    {
+      "title": "\"주식피해지원금 지급, 왜 사람들 입에 오르내릴까?\"",
+      "link": "https://www.gukjenews.com/news/articleView.html?idxno=3774402",
+      "host": "gukjenews.com",
+      "pubDate": "2026-12-07T04:06:00.000Z"
+    },
+    {
+      "title": "'주식피해지원금'은 새빨간 거짓말... 정부 \"사실무근\"",
+      "link": "http://www.hansbiz.co.kr/news/articleView.html?idxno=891834",
+      "host": "hansbiz.co.kr",
+      "pubDate": "2026-12-08T10:58:00.000Z"
+    },
+    {
+      "title": "정부, '주식피해지원금' 지급설 일축‥\"검토 안 해\"",
+      "link": "https://imnews.imbc.com/news/2026/econo/article/6871881_36932.html",
+      "host": "imnews.imbc.com",
+      "pubDate": "2026-12-08T10:35:00.000Z"
+    }
+  ]
+}
