@@ -1,0 +1,36 @@
+{
+  "key": "서울시지역사랑상품권",
+  "detectedAt": "2026-12-08T04:20:57.580Z",
+  "hosts": [
+    "ajunews.com",
+    "kizmom.com",
+    "sedaily.com",
+    "newspim.com"
+  ],
+  "articles": [
+    {
+      "title": "서울시, '지역사랑상품권'에 예금토큰 도입…정산 기간 단축 추진",
+      "link": "https://www.ajunews.com/view/20261208083823348",
+      "host": "ajunews.com",
+      "pubDate": "2026-12-08T00:20:00.000Z"
+    },
+    {
+      "title": "서울시 지역사랑상품권에 예금토큰 적용 실증…가맹점 결제대금 '다음 ...",
+      "link": "https://www.kizmom.com/news/articleView.html?idxno=114475",
+      "host": "kizmom.com",
+      "pubDate": "2026-12-07T23:35:00.000Z"
+    },
+    {
+      "title": "서울시, 지역사랑상품권 정산에 예금토큰 도입…결제 다음 날 대금 지급",
+      "link": "https://www.sedaily.com/article/20123827?ref=naver",
+      "host": "sedaily.com",
+      "pubDate": "2026-12-07T21:01:00.000Z"
+    },
+    {
+      "title": "서울시, 지역사랑상품권 정산에 예금토큰 도입 추진…소상공인 신속 정...",
+      "link": "https://www.newspim.com/news/view/20261207001149",
+      "host": "newspim.com",
+      "pubDate": "2026-12-07T21:00:00.000Z"
+    }
+  ]
+}
