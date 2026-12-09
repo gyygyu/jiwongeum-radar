@@ -248,7 +248,7 @@
   "agency": "중소벤처기업부",
   "category": "기업 경영",
   "supportType": "경영",
-  "views": 238107,
+  "views": 238729,
   "deadline": "예산 소진시까지"
  },
  {
@@ -374,7 +374,7 @@
   "agency": "중소벤처기업부",
   "category": "기업 경영",
   "supportType": "경영",
-  "views": 180487,
+  "views": 180919,
   "deadline": "세부사업별 상이"
  },
  {
@@ -482,7 +482,7 @@
   "agency": "중소벤처기업부",
   "category": "기업 기술",
   "supportType": "기술",
-  "views": 138818,
+  "views": 139015,
   "deadline": "추후 공지"
  },
  {
@@ -680,7 +680,7 @@
   "agency": "중소벤처기업부",
   "category": "기업 창업",
   "supportType": "창업",
-  "views": 94167,
+  "views": 94367,
   "deadline": "추후 공지"
  },
  {
@@ -860,7 +860,7 @@
   "agency": "중소벤처기업부",
   "category": "기업 인력",
   "supportType": "인력",
-  "views": 72642,
+  "views": 73068,
   "deadline": "예산 소진시까지"
  },
  {
@@ -977,7 +977,7 @@
   "agency": "중소벤처기업부",
   "category": "기업 기술",
   "supportType": "기술",
-  "views": 65013,
+  "views": 65133,
   "deadline": "세부사업별 상이"
  },
  {
@@ -1085,7 +1085,7 @@
   "agency": "고용노동부",
   "category": "기업 인력",
   "supportType": "인력",
-  "views": 59142,
+  "views": 59274,
   "deadline": "2026-12-31"
  },
  {
@@ -1148,7 +1148,7 @@
   "agency": "중소벤처기업부",
   "category": "기업 내수",
   "supportType": "내수",
-  "views": 55982,
+  "views": 56259,
   "deadline": "세부사업별 상이"
  },
  {
@@ -1206,6 +1206,15 @@
   "deadline": "24년 3월, 4월, 6월, 8월, 10월 모집 예정  *세부 모집일정은 주민센터 통해 문의"
  },
  {
+  "id": "BIZ-PBLN_000000000117928",
+  "name": "2026년 중소기업 마케팅지원사업 통합 공고",
+  "agency": "중소벤처기업부",
+  "category": "기업 내수",
+  "supportType": "내수",
+  "views": 52922,
+  "deadline": "추후 공지"
+ },
+ {
   "id": "135200000114",
   "name": "고위험 임산부 의료비 지원",
   "agency": "보건복지부",
@@ -1215,13 +1224,13 @@
   "deadline": "분만일로부터 6개월 이내"
  },
  {
-  "id": "BIZ-PBLN_000000000117928",
-  "name": "2026년 중소기업 마케팅지원사업 통합 공고",
+  "id": "BIZ-PBLN_000000000128188",
+  "name": "2026년 4차 소상공인 온라인 홍보 지원사업 참여기업 모집 공고",
   "agency": "중소벤처기업부",
-  "category": "기업 내수",
-  "supportType": "내수",
-  "views": 52796,
-  "deadline": "추후 공지"
+  "category": "기업 경영",
+  "supportType": "경영",
+  "views": 52828,
+  "deadline": "2026-12-10"
  },
  {
   "id": "641000000137",
@@ -1269,13 +1278,13 @@
   "deadline": "2026-12-31"
  },
  {
-  "id": "BIZ-PBLN_000000000128188",
-  "name": "2026년 4차 소상공인 온라인 홍보 지원사업 참여기업 모집 공고",
+  "id": "BIZ-PBLN_000000000117676",
+  "name": "2026년 희망리턴패키지 원스톱폐업지원 소상공인 모집 공고",
   "agency": "중소벤처기업부",
   "category": "기업 경영",
   "supportType": "경영",
-  "views": 50968,
-  "deadline": "2026-12-10"
+  "views": 50491,
+  "deadline": "세부사업별 상이"
  },
  {
   "id": "B55271100008",
@@ -1285,15 +1294,6 @@
   "supportType": "현금",
   "views": 50304,
   "deadline": "상시"
- },
- {
-  "id": "BIZ-PBLN_000000000117676",
-  "name": "2026년 희망리턴패키지 원스톱폐업지원 소상공인 모집 공고",
-  "agency": "중소벤처기업부",
-  "category": "기업 경영",
-  "supportType": "경영",
-  "views": 50247,
-  "deadline": "세부사업별 상이"
  },
  {
   "id": "322000000103",
@@ -1310,7 +1310,7 @@
   "agency": "중소벤처기업부",
   "category": "기업 수출",
   "supportType": "수출",
-  "views": 49636,
+  "views": 49774,
   "deadline": "세부사업별 상이"
  },
  {
@@ -1332,6 +1332,15 @@
   "deadline": "상시"
  },
  {
+  "id": "BIZ-PBLN_000000000120117",
+  "name": "2026년 소상공인 투자연계 지원사업 립스(LIPS) 프로그램 소상공인 모집 공고",
+  "agency": "중소벤처기업부",
+  "category": "기업 금융",
+  "supportType": "금융",
+  "views": 48622,
+  "deadline": "예산 소진시까지"
+ },
+ {
   "id": "507000000642",
   "name": "농업인 건강보험료 지원",
   "agency": "농림축산식품부",
@@ -1339,14 +1348,5 @@
   "supportType": "현금(보험)",
   "views": 48569,
   "deadline": "상시"
- },
- {
-  "id": "BIZ-PBLN_000000000120117",
-  "name": "2026년 소상공인 투자연계 지원사업 립스(LIPS) 프로그램 소상공인 모집 공고",
-  "agency": "중소벤처기업부",
-  "category": "기업 금융",
-  "supportType": "금융",
-  "views": 48419,
-  "deadline": "예산 소진시까지"
  }
 ]
