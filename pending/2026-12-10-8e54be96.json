@@ -1,0 +1,29 @@
+{
+  "key": "앞두고민생지원금",
+  "detectedAt": "2026-12-09T16:33:55.260Z",
+  "hosts": [
+    "pennmike.com",
+    "hankookilbo.com",
+    "wowtv.co.kr"
+  ],
+  "articles": [
+    {
+      "title": "성주군, '내년 설 명절 앞두고 민생지원금'지급",
+      "link": "https://www.pennmike.com/news/articleView.html?idxno=133914",
+      "host": "pennmike.com",
+      "pubDate": "2026-12-09T06:02:00.000Z"
+    },
+    {
+      "title": "성주군, 내년 설 명절 앞두고 민생지원금 1인당 20만 지급",
+      "link": "https://www.hankookilbo.com/news/article/A2026120911070001057?did=NA",
+      "host": "hankookilbo.com",
+      "pubDate": "2026-12-09T05:11:00.000Z"
+    },
+    {
+      "title": "\"소득·재산 상관없이 1인 20만원\"…설 앞두고 '민생지원금'",
+      "link": "http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612090089&t=NN",
+      "host": "wowtv.co.kr",
+      "pubDate": "2026-12-09T03:28:00.000Z"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "key": "노사포항사랑상품권",
+  "detectedAt": "2026-12-09T16:33:55.260Z",
+  "hosts": [
+    "enewstoday.co.kr",
+    "getnews.co.kr",
+    "kbmaeil.com"
+  ],
+  "articles": [
+    {
+      "title": "노사 상생 결실 지역 상권에 푼다… 포스코 노사, 포항사랑상품권 45억...",
+      "link": "http://www.enewstoday.co.kr/news/articleView.html?idxno=2502665",
+      "host": "enewstoday.co.kr",
+      "pubDate": "2026-12-09T08:00:00.000Z"
+    },
+    {
+      "title": "포스코 노사, 포항사랑상품권 45억 원 통 큰 구매… 골목상권 활력 견인",
+      "link": "https://www.getnews.co.kr/news/articleView.html?idxno=890134",
+      "host": "getnews.co.kr",
+      "pubDate": "2026-12-09T07:40:00.000Z"
+    },
+    {
+      "title": "포스코 노사, 포항사랑상품권 45억원 구매…골목상권에 온기 불어넣는다",
+      "link": "https://www.kbmaeil.com/article/20261209500640",
+      "host": "kbmaeil.com",
+      "pubDate": "2026-12-09T07:28:00.000Z"
+    }
+  ]
+}
