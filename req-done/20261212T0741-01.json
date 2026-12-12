@@ -1,0 +1,14 @@
+{
+  "batch": "20261212T0741-01",
+  "results": [
+    { "id": "628000000735", "hash": "e3e0dfc2daf0", "clauses": [
+      { "any": ["pregnant"], "quote": "신청대상 : 임산부" }
+    ] },
+    { "id": "626000000681", "hash": "0661e8e3b5e0", "clauses": [
+      { "any": ["business"], "quote": "연매출 3억원 이하 소상공인" }
+    ] },
+    { "id": "626000000682", "hash": "963f48763d5a", "clauses": [] },
+    { "id": "626000000683", "hash": "5aa7b1dc344a", "clauses": [] },
+    { "id": "626000000684", "hash": "b4380c4daf17", "clauses": [] }
+  ]
+}
