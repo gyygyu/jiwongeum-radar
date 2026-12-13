@@ -1,0 +1,36 @@
+{
+  "key": "임신지원금",
+  "detectedAt": "2026-12-13T00:02:30.634Z",
+  "hosts": [
+    "shinailbo.co.kr",
+    "beyondpost.co.kr",
+    "econonews.co.kr",
+    "view.asiae.co.kr"
+  ],
+  "articles": [
+    {
+      "title": "용인시, 임신 지원금 내년부터 50만원으로 확대",
+      "link": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5094280",
+      "host": "shinailbo.co.kr",
+      "pubDate": "2026-12-12T23:48:00.000Z"
+    },
+    {
+      "title": "이상일 용인시장, 임신 지원금 내년 50만원으로 확대···출산·양육 부...",
+      "link": "http://www.beyondpost.co.kr/view.php?ud=2026121308263946424c878f8fa1_30",
+      "host": "beyondpost.co.kr",
+      "pubDate": "2026-12-12T23:36:00.000Z"
+    },
+    {
+      "title": "용인특례시, 내년 임신 지원금 50만원으로 인상",
+      "link": "http://www.econonews.co.kr/news/articleView.html?idxno=448566",
+      "host": "econonews.co.kr",
+      "pubDate": "2026-12-12T23:34:00.000Z"
+    },
+    {
+      "title": "용인시, 내년 임신지원금 30만→50만원…2029년엔 100만원까지 확대",
+      "link": "https://view.asiae.co.kr/article/2026121308313678408",
+      "host": "view.asiae.co.kr",
+      "pubDate": "2026-12-12T23:31:00.000Z"
+    }
+  ]
+}
