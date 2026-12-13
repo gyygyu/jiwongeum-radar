@@ -1,0 +1,29 @@
+{
+  "key": "농자재바우처",
+  "detectedAt": "2026-12-13T13:22:33.240Z",
+  "hosts": [
+    "sports.donga.com",
+    "kyongbuk.co.kr",
+    "asiatoday.co.kr"
+  ],
+  "articles": [
+    {
+      "title": "봉화군, 2027년부터 농자재 바우처 지급…군비 보조사업 77개 통합",
+      "link": "https://sports.donga.com/region/article/all/20261211/135184024/1",
+      "host": "sports.donga.com",
+      "pubDate": "2026-12-11T05:42:00.000Z"
+    },
+    {
+      "title": "봉화군, 농업 보조사업 77개 통합…농자재 바우처 도입",
+      "link": "https://www.kyongbuk.co.kr/news/articleView.html?idxno=4093992",
+      "host": "kyongbuk.co.kr",
+      "pubDate": "2026-12-12T02:14:00.000Z"
+    },
+    {
+      "title": "봉화군, 내년부터 농자재 바우처 도입…군비 보조사업 77개 통합",
+      "link": "https://www.asiatoday.co.kr/kn/view.php?key=20261213010004895",
+      "host": "asiatoday.co.kr",
+      "pubDate": "2026-12-13T00:38:00.000Z"
+    }
+  ]
+}
