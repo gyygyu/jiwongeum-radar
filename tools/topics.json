@@ -239,7 +239,7 @@
   "agency": "중소벤처기업부",
   "category": "기업 경영",
   "supportType": "경영",
-  "views": 250131,
+  "views": 251911,
   "deadline": "예산 소진시까지"
  },
  {
@@ -347,7 +347,7 @@
   "agency": "중소벤처기업부",
   "category": "기업 경영",
   "supportType": "경영",
-  "views": 187447,
+  "views": 188382,
   "deadline": "세부사업별 상이"
  },
  {
@@ -482,7 +482,7 @@
   "agency": "중소벤처기업부",
   "category": "기업 기술",
   "supportType": "기술",
-  "views": 140888,
+  "views": 141156,
   "deadline": "추후 공지"
  },
  {
@@ -671,7 +671,7 @@
   "agency": "중소벤처기업부",
   "category": "기업 창업",
   "supportType": "창업",
-  "views": 96216,
+  "views": 96485,
   "deadline": "추후 공지"
  },
  {
@@ -815,7 +815,7 @@
   "agency": "중소벤처기업부",
   "category": "기업 인력",
   "supportType": "인력",
-  "views": 78557,
+  "views": 79357,
   "deadline": "예산 소진시까지"
  },
  {
@@ -941,7 +941,7 @@
   "agency": "중소벤처기업부",
   "category": "기업 기술",
   "supportType": "기술",
-  "views": 66313,
+  "views": 66443,
   "deadline": "세부사업별 상이"
  },
  {
@@ -1053,6 +1053,15 @@
   "deadline": "공고 시 별도 안내"
  },
  {
+  "id": "BIZ-PBLN_000000000117059",
+  "name": "2026년 고용창출장려금 및 고용안정장려금 사업 공고",
+  "agency": "고용노동부",
+  "category": "기업 인력",
+  "supportType": "인력",
+  "views": 61499,
+  "deadline": "2026-12-31"
+ },
+ {
   "id": "B55211100001",
   "name": "과학문화바우처",
   "agency": "한국과학창의재단",
@@ -1060,15 +1069,6 @@
   "supportType": "이용권",
   "views": 61284,
   "deadline": "2025-05-08"
- },
- {
-  "id": "BIZ-PBLN_000000000117059",
-  "name": "2026년 고용창출장려금 및 고용안정장려금 사업 공고",
-  "agency": "고용노동부",
-  "category": "기업 인력",
-  "supportType": "인력",
-  "views": 61104,
-  "deadline": "2026-12-31"
  },
  {
   "id": "B01000300002",
@@ -1080,6 +1080,15 @@
   "deadline": "상시"
  },
  {
+  "id": "BIZ-PBLN_000000000119739",
+  "name": "2026년 소상공인 온라인판로 지원사업 참여기업 모집공고",
+  "agency": "중소벤처기업부",
+  "category": "기업 내수",
+  "supportType": "내수",
+  "views": 60503,
+  "deadline": "세부사업별 상이"
+ },
+ {
   "id": "142000000014",
   "name": "중소기업장기근속자주택우선공급",
   "agency": "중소벤처기업부",
@@ -1087,15 +1096,6 @@
   "supportType": "기타",
   "views": 59986,
   "deadline": "개별공고에 따라 신청"
- },
- {
-  "id": "BIZ-PBLN_000000000119739",
-  "name": "2026년 소상공인 온라인판로 지원사업 참여기업 모집공고",
-  "agency": "중소벤처기업부",
-  "category": "기업 내수",
-  "supportType": "내수",
-  "views": 59941,
-  "deadline": "세부사업별 상이"
  },
  {
   "id": "B55145700016",
@@ -1184,8 +1184,17 @@
   "agency": "중소벤처기업부",
   "category": "기업 내수",
   "supportType": "내수",
-  "views": 54166,
+  "views": 54347,
   "deadline": "추후 공지"
+ },
+ {
+  "id": "BIZ-PBLN_000000000117676",
+  "name": "2026년 희망리턴패키지 원스톱폐업지원 소상공인 모집 공고",
+  "agency": "중소벤처기업부",
+  "category": "기업 경영",
+  "supportType": "경영",
+  "views": 53676,
+  "deadline": "세부사업별 상이"
  },
  {
   "id": "WII000001320",
@@ -1204,15 +1213,6 @@
   "supportType": "서비스(일자리)",
   "views": 53315,
   "deadline": "접수기관 별 상이"
- },
- {
-  "id": "BIZ-PBLN_000000000117676",
-  "name": "2026년 희망리턴패키지 원스톱폐업지원 소상공인 모집 공고",
-  "agency": "중소벤처기업부",
-  "category": "기업 경영",
-  "supportType": "경영",
-  "views": 53293,
-  "deadline": "세부사업별 상이"
  },
  {
   "id": "135200005010",
@@ -1269,6 +1269,15 @@
   "deadline": "상시"
  },
  {
+  "id": "BIZ-PBLN_000000000116741",
+  "name": "2026년 중소기업 수출지원사업 통합 공고",
+  "agency": "중소벤처기업부",
+  "category": "기업 수출",
+  "supportType": "수출",
+  "views": 51355,
+  "deadline": "세부사업별 상이"
+ },
+ {
   "id": "629000000189",
   "name": "광주상생카드 지원",
   "agency": "전남광주통합특별시",
@@ -1278,21 +1287,12 @@
   "deadline": "상시"
  },
  {
-  "id": "BIZ-PBLN_000000000116741",
-  "name": "2026년 중소기업 수출지원사업 통합 공고",
-  "agency": "중소벤처기업부",
-  "category": "기업 수출",
-  "supportType": "수출",
-  "views": 51191,
-  "deadline": "세부사업별 상이"
- },
- {
   "id": "BIZ-PBLN_000000000120117",
   "name": "2026년 소상공인 투자연계 지원사업 립스(LIPS) 프로그램 소상공인 모집 공고",
   "agency": "중소벤처기업부",
   "category": "기업 금융",
   "supportType": "금융",
-  "views": 50848,
+  "views": 51150,
   "deadline": "예산 소진시까지"
  },
  {
@@ -1301,7 +1301,7 @@
   "agency": "중소벤처기업부",
   "category": "기업 금융",
   "supportType": "금융",
-  "views": 50573,
+  "views": 50936,
   "deadline": "예산 소진시까지"
  },
  {
