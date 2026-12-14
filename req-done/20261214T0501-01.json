@@ -1,0 +1,8 @@
+{
+  "batch": "20261214T0501-01",
+  "results": [
+    { "id": "641000000882", "hash": "c9c226086a93", "clauses": [
+      { "any": ["disabled"], "quote": "자립 희망 장애인" }
+    ], "income": [] }
+  ]
+}
