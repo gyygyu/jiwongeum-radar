@@ -1,0 +1,12 @@
+{
+  "batch": "20261216T0801-01",
+  "results": [
+    { "id": "374000000135", "hash": "c277460c29ca", "clauses": [
+      { "any": ["singleparent"], "quote": "저소득 법정한부모가족" },
+      { "any": ["student", "parent"], "quote": "고3학년 재학생" }
+    ] },
+    { "id": "454000000115", "hash": "4b2c22242d11", "clauses": [
+      { "any": ["farmer"], "quote": "GAP인증을 유지하고 있는 논산시에 주소를 둔 자" }
+    ] }
+  ]
+}
