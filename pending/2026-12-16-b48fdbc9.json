@@ -1,0 +1,64 @@
+{
+  "key": "내년부터혼인지원금",
+  "detectedAt": "2026-12-16T08:02:13.346Z",
+  "hosts": [
+    "shinailbo.co.kr",
+    "cnbnews.com",
+    "asiatoday.co.kr",
+    "ikbc.co.kr",
+    "sidae.com",
+    "mt.co.kr",
+    "nocutnews.co.kr",
+    "news1.kr"
+  ],
+  "articles": [
+    {
+      "title": "전남광주, 내년부터 혼인지원금 최대 100만원 지급",
+      "link": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5095947",
+      "host": "shinailbo.co.kr",
+      "pubDate": "2026-12-16T06:08:00.000Z"
+    },
+    {
+      "title": "전남광주특별시, 내년부터 혼인지원금 부부당 최대 100만 원",
+      "link": "https://www.cnbnews.com/news/articleView.html?idxno=1028669",
+      "host": "cnbnews.com",
+      "pubDate": "2026-12-16T05:26:00.000Z"
+    },
+    {
+      "title": "전남광주통합특별시, 내년부터 혼인지원금 부부당 최대 100만원 지급",
+      "link": "https://www.asiatoday.co.kr/kn/view.php?key=20261216010006533",
+      "host": "asiatoday.co.kr",
+      "pubDate": "2026-12-16T04:48:00.000Z"
+    },
+    {
+      "title": "내년부터 혼인지원금 부부당 최대 100만 원 받는다",
+      "link": "https://www.ikbc.co.kr/article/view/kbc202612160020",
+      "host": "ikbc.co.kr",
+      "pubDate": "2026-12-16T02:09:00.000Z"
+    },
+    {
+      "title": "[오늘 전남광주] 내년부터 혼인지원금 부부당 최대 100만원 지원",
+      "link": "https://www.sidae.com/article/2026121610214119083",
+      "host": "sidae.com",
+      "pubDate": "2026-12-16T01:30:00.000Z"
+    },
+    {
+      "title": "전남광주시, 내년부터 혼인지원금 부부당 최대 100만원 지원",
+      "link": "https://www.mt.co.kr/policy/2026/12/16/2026121609585984204",
+      "host": "mt.co.kr",
+      "pubDate": "2026-12-16T01:20:00.000Z"
+    },
+    {
+      "title": "전남광주, 내년부터 혼인지원금 부부당 최대 100만원",
+      "link": "https://www.nocutnews.co.kr/news/6622476?utm_source=naver&utm_medium=article&utm_campaign=20261216095323",
+      "host": "nocutnews.co.kr",
+      "pubDate": "2026-12-16T00:54:00.000Z"
+    },
+    {
+      "title": "전남광주시, 내년부터 '혼인지원금' 부부당 최대 100만원",
+      "link": "https://www.news1.kr/local/gwangju-jeonnam/6388247",
+      "host": "news1.kr",
+      "pubDate": "2026-12-15T23:50:00.000Z"
+    }
+  ]
+}

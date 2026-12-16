@@ -1,0 +1,29 @@
+{
+  "key": "원혼인지원금",
+  "detectedAt": "2026-12-16T08:02:13.346Z",
+  "hosts": [
+    "newsworker.co.kr",
+    "thefairnews.co.kr",
+    "kjmbc.co.kr"
+  ],
+  "articles": [
+    {
+      "title": "전남광주시, 내년부터 부부당 최대 100만 원 혼인지원금 지급... 소득·연...",
+      "link": "https://www.newsworker.co.kr/news/articleView.html?idxno=519971",
+      "host": "newsworker.co.kr",
+      "pubDate": "2026-12-16T01:06:00.000Z"
+    },
+    {
+      "title": "전남광주특별시, 내년부터 부부당 최대 100만 원 '혼인지원금' 지급",
+      "link": "https://www.thefairnews.co.kr/news/articleView.html?idxno=97763",
+      "host": "thefairnews.co.kr",
+      "pubDate": "2026-12-16T00:20:00.000Z"
+    },
+    {
+      "title": "광주특별시, 내년부터 부부당 최대 100만 원 혼인지원금",
+      "link": "https://kjmbc.co.kr/NewsArticle/1550478",
+      "host": "kjmbc.co.kr",
+      "pubDate": "2026-12-15T23:59:00.000Z"
+    }
+  ]
+}
