@@ -1,0 +1,15 @@
+{
+  "batch": "20261217T2336-01",
+  "results": [
+    { "id": "119200000056", "hash": "dc490607e97c", "clauses": [
+      { "any": ["farmer"], "quote": "「수산업법」제41조에 따라 연근해어업의 허가를 받은 어업인" }
+    ] },
+    { "id": "O00109100008", "hash": "af9f72fdcbab", "clauses": [
+      { "any": ["patient", "other"], "quote": "석면피해 인정자" }
+    ] },
+    { "id": "306000000224", "hash": "51f2cc04db10", "clauses": [
+      { "any": ["jobseeker"], "quote": "응시일부터 신청일까지 미취업 및 사업자 미등록 청년" }
+    ] },
+    { "id": "306000000228", "hash": "95c593701d31", "clauses": [] }
+  ]
+}
