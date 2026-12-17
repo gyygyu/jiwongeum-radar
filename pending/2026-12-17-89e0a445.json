@@ -1,0 +1,29 @@
+{
+  "key": "보험주해약환급금",
+  "detectedAt": "2026-12-17T07:14:52.863Z",
+  "hosts": [
+    "econonews.co.kr",
+    "econovill.com",
+    "cstimes.com"
+  ],
+  "articles": [
+    {
+      "title": "보험주, 해약환급금준비금 제도 개선 기대감에 강세…현대해상 16%대 급...",
+      "link": "http://www.econonews.co.kr/news/articleView.html?idxno=448806",
+      "host": "econonews.co.kr",
+      "pubDate": "2026-12-17T03:00:00.000Z"
+    },
+    {
+      "title": "배당 족쇄 풀리나?…보험주, 해약환급금준비금 완화에 재평가 기대",
+      "link": "https://www.econovill.com/news/articleView.html?idxno=761243",
+      "host": "econovill.com",
+      "pubDate": "2026-12-17T02:46:00.000Z"
+    },
+    {
+      "title": "[특징주] 보험주, 해약환급금준비금 제도 완화 기대에 '급등'",
+      "link": "https://www.cstimes.com/news/articleView.html?idxno=732323",
+      "host": "cstimes.com",
+      "pubDate": "2026-12-17T00:58:00.000Z"
+    }
+  ]
+}

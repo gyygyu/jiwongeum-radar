@@ -1,0 +1,57 @@
+{
+  "key": "상반기분근로장려금",
+  "detectedAt": "2026-12-17T07:14:52.863Z",
+  "hosts": [
+    "widedaily.com",
+    "busan.com",
+    "ngonews.kr",
+    "taxtimes.co.kr",
+    "newsis.com",
+    "intn.co.kr",
+    "tfmedia.co.kr"
+  ],
+  "articles": [
+    {
+      "title": "상반기분 근로장려금 17일 일괄 조기 지급…110만 가구 평균 49만원",
+      "link": "https://www.widedaily.com/news/articleView.html?idxno=306595",
+      "host": "widedaily.com",
+      "pubDate": "2026-12-17T05:40:00.000Z"
+    },
+    {
+      "title": "국세청, 상반기분 근로장려금 17일 지급…가구당 평균 49만원",
+      "link": "https://www.busan.com/view/busan/view.php?code=2026121713414345066",
+      "host": "busan.com",
+      "pubDate": "2026-12-17T04:44:00.000Z"
+    },
+    {
+      "title": "국세청, 17일 올해 상반기분 근로장려금 5382억원 전국 110만가구 지급",
+      "link": "https://www.ngonews.kr/news/articleView.html?idxno=246357",
+      "host": "ngonews.kr",
+      "pubDate": "2026-12-17T04:20:00.000Z"
+    },
+    {
+      "title": "국세청, 상반기분 근로장려금 가구당 평균 49만원 지급한다",
+      "link": "https://www.taxtimes.co.kr/news/article.html?no=278300",
+      "host": "taxtimes.co.kr",
+      "pubDate": "2026-12-17T03:02:00.000Z"
+    },
+    {
+      "title": "상반기분 근로장려금 17일 조기지급…가구당 평균 49만원",
+      "link": "https://www.newsis.com/view/NISX20261217_0003912624",
+      "host": "newsis.com",
+      "pubDate": "2026-12-17T03:00:00.000Z"
+    },
+    {
+      "title": "국세청, 올 상반기분 근로장려금 110만 가구에 5382억원 지급",
+      "link": "https://www.intn.co.kr/news/articleView.html?idxno=3001054",
+      "host": "intn.co.kr",
+      "pubDate": "2026-12-17T03:00:00.000Z"
+    },
+    {
+      "title": "반기분 근로장려금 5382억원, 오늘 110만 가구에 일괄 지급",
+      "link": "https://www.tfmedia.co.kr/news/article.html?no=209833",
+      "host": "tfmedia.co.kr",
+      "pubDate": "2026-12-17T03:00:00.000Z"
+    }
+  ]
+}

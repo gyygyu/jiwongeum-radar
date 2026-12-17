@@ -1,0 +1,151 @@
+{
+  "key": "맞벌이부부근로장려금",
+  "detectedAt": "2026-12-17T07:14:52.863Z",
+  "hosts": [
+    "biz.sbs.co.kr",
+    "topstarnews.net",
+    "bntnews.co.kr",
+    "mbn.mk.co.kr",
+    "mt.co.kr",
+    "delighti.co.kr",
+    "jemin.com",
+    "fnnews.com",
+    "dt.co.kr",
+    "news.tvchosun.com",
+    "ajunews.com",
+    "kado.net",
+    "segye.com",
+    "mk.co.kr",
+    "getnews.co.kr",
+    "cbci.co.kr",
+    "ggilbo.com",
+    "kyeonggi.com",
+    "biz.heraldcorp.com",
+    "news1.kr",
+    "joseilbo.com",
+    "etoday.co.kr",
+    "yna.co.kr"
+  ],
+  "articles": [
+    {
+      "title": "\"근로장려금 가구당 49만원씩\"…110만 가구에 5400만원 풀린다",
+      "link": "https://www.mt.co.kr/economy/2026/12/17/2026121713400450155",
+      "host": "mt.co.kr",
+      "pubDate": "2026-12-17T06:10:00.000Z"
+    },
+    {
+      "title": "근로장려금 전국 110만가구에 2주 당겨 가구당 평균 49만원 지급",
+      "link": "https://www.delighti.co.kr/news/articleView.html?idxno=126986",
+      "host": "delighti.co.kr",
+      "pubDate": "2026-12-17T06:10:00.000Z"
+    },
+    {
+      "title": "근로장려금 110만 가구에 5,382억원 지급…가구당 평균 49만원",
+      "link": "https://www.jemin.com/news/articleView.html?idxno=852499",
+      "host": "jemin.com",
+      "pubDate": "2026-12-17T06:04:00.000Z"
+    },
+    {
+      "title": "\"통장에 최대 49만원 꽂힌다\"...오늘 110만가구에 근로장려금 지급",
+      "link": "https://www.fnnews.com/news/202612171437181125",
+      "host": "fnnews.com",
+      "pubDate": "2026-12-17T05:55:00.000Z"
+    },
+    {
+      "title": "근로장려금 110만가구에 오늘 지급…가구당 평균 49만원",
+      "link": "https://www.dt.co.kr/article/12101182?ref=naver",
+      "host": "dt.co.kr",
+      "pubDate": "2026-12-17T05:44:00.000Z"
+    },
+    {
+      "title": "오늘 근로장려금 110만 가구에 지급…가구당 평균 49만원",
+      "link": "https://news.tvchosun.com/site/data/html_dir/2026/12/17/2026121790154.html",
+      "host": "news.tvchosun.com",
+      "pubDate": "2026-12-17T05:40:00.000Z"
+    },
+    {
+      "title": "국세청, 110만 가구에 5382억원 근로장려금…가구당 평균 49만원",
+      "link": "https://www.ajunews.com/view/20261217142417338",
+      "host": "ajunews.com",
+      "pubDate": "2026-12-17T05:28:00.000Z"
+    },
+    {
+      "title": "근로장려금 5382억원 조기 지급…110만가구 평균 49만원 받는다",
+      "link": "https://www.kado.net/news/articleView.html?idxno=2092155",
+      "host": "kado.net",
+      "pubDate": "2026-12-17T05:16:00.000Z"
+    },
+    {
+      "title": "[속보] 근로장려금, 법정기한보다 2주 일찍 준다…오늘 110만가구에 평균...",
+      "link": "https://www.segye.com/newsView/20261217510258?OutUrl=naver",
+      "host": "segye.com",
+      "pubDate": "2026-12-17T05:02:00.000Z"
+    },
+    {
+      "title": "근로장려금 오늘 지급…최저임금 올라도 내년 받을 수 있을까",
+      "link": "https://www.topstarnews.net/news/articleView.html?idxno=16303037",
+      "host": "topstarnews.net",
+      "pubDate": "2026-12-17T04:58:00.000Z"
+    },
+    {
+      "title": "국세청, 오늘 근로장려금 110만가구에 지급…가구당 평균 49만원",
+      "link": "https://www.mk.co.kr/article/12236584",
+      "host": "mk.co.kr",
+      "pubDate": "2026-12-17T04:30:00.000Z"
+    },
+    {
+      "title": "17일 근로장려금 110만 세대에 지급... 세대당 평균 49만원",
+      "link": "https://www.getnews.co.kr/news/articleView.html?idxno=891069",
+      "host": "getnews.co.kr",
+      "pubDate": "2026-12-17T04:30:00.000Z"
+    },
+    {
+      "title": "근로장려금 오늘 지급, 110만가구 평균 49만원…내년 소득요건·최대 지...",
+      "link": "https://www.cbci.co.kr/news/articleView.html?idxno=637087",
+      "host": "cbci.co.kr",
+      "pubDate": "2026-12-17T03:52:00.000Z"
+    },
+    {
+      "title": "근로장려금 지급 안 됐다면?... 홈택스에서 '이것' 확인하세요",
+      "link": "https://www.ggilbo.com/news/articleView.html?idxno=1200249",
+      "host": "ggilbo.com",
+      "pubDate": "2026-12-17T03:30:00.000Z"
+    },
+    {
+      "title": "국세청, 오늘 110만가구에 근로장려금 평균 49만원 지급…조건은?",
+      "link": "https://www.kyeonggi.com/article/20261217580177",
+      "host": "kyeonggi.com",
+      "pubDate": "2026-12-17T03:30:00.000Z"
+    },
+    {
+      "title": "오늘 근로장려금 110만가구에 2주 당겨 평균 49만원 지급",
+      "link": "https://biz.heraldcorp.com/article/10972618?ref=naver",
+      "host": "biz.heraldcorp.com",
+      "pubDate": "2026-12-17T03:15:00.000Z"
+    },
+    {
+      "title": "근로장려금 상반기분 110만 가구에 5382억 지급…가구당 평균 49만원",
+      "link": "https://www.news1.kr/economy/trend/6390072",
+      "host": "news1.kr",
+      "pubDate": "2026-12-17T03:05:00.000Z"
+    },
+    {
+      "title": "근로장려금 110만 가구에 5382억원 지급... 수급 가능 대상자는?",
+      "link": "http://www.joseilbo.com/news/news_read.php?uid=582046&class=7&grp=",
+      "host": "joseilbo.com",
+      "pubDate": "2026-12-17T03:02:00.000Z"
+    },
+    {
+      "title": "근로장려금 평균 49만원 지급⋯안내액보다 적다면 재산·체납액 확인",
+      "link": "https://www.etoday.co.kr/news/view/2661901",
+      "host": "etoday.co.kr",
+      "pubDate": "2026-12-17T03:02:00.000Z"
+    },
+    {
+      "title": "오늘 근로장려금 110만가구에 지급…가구당 평균 49만원",
+      "link": "https://www.yna.co.kr/view/AKR20261217063100002?input=1195m",
+      "host": "yna.co.kr",
+      "pubDate": "2026-12-17T03:00:00.000Z"
+    }
+  ]
+}
