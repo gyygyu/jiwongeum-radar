@@ -1,0 +1,36 @@
+{
+  "key": "건설재해근로자지원금",
+  "detectedAt": "2026-12-18T05:15:35.808Z",
+  "hosts": [
+    "businessplus.kr",
+    "cstimes.com",
+    "lawissue.co.kr",
+    "yna.co.kr"
+  ],
+  "articles": [
+    {
+      "title": "반도건설, 건설재해근로자 지원금 1억원 기탁…10년간 누적 10억원",
+      "link": "https://www.businessplus.kr/news/articleView.html?idxno=121710",
+      "host": "businessplus.kr",
+      "pubDate": "2026-12-18T05:14:00.000Z"
+    },
+    {
+      "title": "반도건설, 건설재해근로자 지원금 1억 원 기탁…다자녀 장학금까지 확대",
+      "link": "https://www.cstimes.com/news/articleView.html?idxno=732566",
+      "host": "cstimes.com",
+      "pubDate": "2026-12-18T05:08:00.000Z"
+    },
+    {
+      "title": "반도건설, 건설재해근로자 지원금 1억원 기탁…10년간 누적 10억원",
+      "link": "https://www.lawissue.co.kr/view.php?ud=20261218103931359167191f6c6e_12",
+      "host": "lawissue.co.kr",
+      "pubDate": "2026-12-18T01:42:00.000Z"
+    },
+    {
+      "title": "반도건설, 재해근로자 지원금 10년간 누적 10억원 기탁",
+      "link": "https://www.yna.co.kr/view/AKR20261218065000003?input=1195m",
+      "host": "yna.co.kr",
+      "pubDate": "2026-12-18T01:44:00.000Z"
+    }
+  ]
+}
