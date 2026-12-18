@@ -1,0 +1,57 @@
+{
+  "key": "겨울나기지원금",
+  "detectedAt": "2026-12-18T11:21:01.942Z",
+  "hosts": [
+    "gukjenews.com",
+    "gw.newdaily.co.kr",
+    "cstimes.com",
+    "getnews.co.kr",
+    "pressian.com",
+    "etoday.co.kr",
+    "kado.net"
+  ],
+  "articles": [
+    {
+      "title": "강원랜드 사회공헌재단, 5,703명에 겨울나기 지원금 26억 8,775만 원",
+      "link": "https://www.gukjenews.com/news/articleView.html?idxno=3786651",
+      "host": "gukjenews.com",
+      "pubDate": "2026-12-18T09:44:00.000Z"
+    },
+    {
+      "title": "강원랜드 사회공헌재단, 진폐 재해자 등 5703명에 겨울나기 지원금 26억...",
+      "link": "https://gw.newdaily.co.kr/site/data/html/2026/12/18/2026121850295.html",
+      "host": "gw.newdaily.co.kr",
+      "pubDate": "2026-12-18T08:38:00.000Z"
+    },
+    {
+      "title": "강원랜드 사회공헌재단, 진폐 재해자·유가족에 겨울나기 지원금 전달",
+      "link": "https://www.cstimes.com/news/articleView.html?idxno=732596",
+      "host": "cstimes.com",
+      "pubDate": "2026-12-18T07:38:00.000Z"
+    },
+    {
+      "title": "강원랜드 사회공헌재단, 겨울나기 지원금 약 27억원 전달",
+      "link": "https://www.getnews.co.kr/news/articleView.html?idxno=891271",
+      "host": "getnews.co.kr",
+      "pubDate": "2026-12-18T07:02:00.000Z"
+    },
+    {
+      "title": "강원랜드 사회공헌재단, 겨울나기 지원금 26억8775만원 전달",
+      "link": "https://www.pressian.com/pages/articles/2026121814070173172?utm_source=naver&utm_medium=search",
+      "host": "pressian.com",
+      "pubDate": "2026-12-18T06:34:00.000Z"
+    },
+    {
+      "title": "강원랜드 사회공헌재단, 진폐 재해자 등 5703명에 겨울나기 지원금 27억...",
+      "link": "https://www.etoday.co.kr/news/view/2662758",
+      "host": "etoday.co.kr",
+      "pubDate": "2026-12-18T05:46:00.000Z"
+    },
+    {
+      "title": "강원랜드 사회공헌재단, 겨울나기 지원금 26억8775만원 전달",
+      "link": "https://www.kado.net/news/articleView.html?idxno=2092442",
+      "host": "kado.net",
+      "pubDate": "2026-12-18T05:29:00.000Z"
+    }
+  ]
+}
