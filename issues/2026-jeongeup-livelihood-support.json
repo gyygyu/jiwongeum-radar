@@ -1,33 +1,99 @@
 {
   "slug": "2026-jeongeup-livelihood-support",
   "name": "정읍시 민생지원금",
-  "aliases": ["시민에 민생지원금", "정읍 민생지원금", "정읍시민 민생지원금"],
-  "summary": "전북 정읍시가 행정·재정 혁신으로 남긴 예산을 시민에게 되돌려 주겠다며 모든 시민에게 한 사람당 30만원씩 주겠다고 발표한 지원금이다. 시장은 물가 상승과 경기 침체, 겨울 난방비로 커진 시민 부담을 줄이고 소상공인을 돕는 것이 목적이라고 설명했다. 정읍시는 올해 1월에도 전 시민에게 30만원을 지급한 적이 있으며, 이번 지원은 그와 별개로 추가되는 것이다. 언제 어떤 방식으로 주는지와 필요한 예산은 아직 정해지지 않았고, 시가 확정되는 대로 안내하겠다고 밝혔다.",
-  "stage": "reviewing",
+  "aliases": [
+    "시민에 민생지원금",
+    "정읍 민생지원금",
+    "정읍시민 민생지원금",
+    "시민에게 민생지원금"
+  ],
+  "summary": "전북 정읍시가 행정·재정 혁신으로 남긴 예산을 시민에게 되돌려 주겠다며 모든 시민에게 한 사람당 30만원씩 주는 지원금이다. 2026년 12월 31일부터 신청일까지 계속 정읍시에 주소를 둔 시민이 대상이며 결혼이민자와 영주권자도 포함된다. 신청은 2027년 1월 11일부터 2월 5일까지 기준일 당시 주소지 읍·면·동 행정복지센터를 찾아가서 하고, 무기명 선불카드로 받는다. 받은 지원금은 2027년 5월 31일까지 정읍사랑상품권 가맹점에서 쓸 수 있고 남은 돈은 환수된다.",
+  "stage": "confirmed",
   "hidden": false,
   "agency": "정읍시",
-  "region": { "sido": "전북", "sigungu": "정읍시" },
+  "region": {
+    "sido": "전북",
+    "sigungu": "정읍시"
+  },
   "targetGroup": "personal",
-  "target": "정읍시 모든 시민",
+  "target": "2026년 12월 31일부터 신청일까지 계속 정읍시에 주소를 둔 시민 (결혼이민자·영주권자 포함)",
   "amount": "1인당 30만원",
-  "applyStart": null,
-  "applyEnd": null,
-  "applyMethod": null,
+  "applyStart": "2027-01-11",
+  "applyEnd": "2027-02-05",
+  "applyMethod": "기준일 당시 주소지 관할 읍·면·동 행정복지센터 방문 신청 (무기명 선불카드 지급)",
   "ageMin": null,
   "ageMax": null,
   "gov24Id": null,
   "applyUrl": null,
   "evidence": {
-    "agency": [{ "source": 0, "quote": "전북 정읍시가 행정·재정 혁신을 통해 절감한 예산을 시민에게 돌려주기 위해" }],
-    "target": [{ "source": 2, "quote": "모든 시민에게 1인당 30만원의 민생지원금을 지급한다" }],
-    "amount": [{ "source": 2, "quote": "모든 시민에게 1인당 30만원의 민생지원금을 지급한다" }]
+    "agency": [
+      {
+        "source": 0,
+        "quote": "정읍시가 행정·재정 혁신으로 아낀 예산을 활용해 모든 시민에게 민생지원금을 1인당 30만원씩 지급한다"
+      }
+    ],
+    "target": [
+      {
+        "source": 4,
+        "quote": "이번 정읍시 민생지원금 지급 대상은 오는 31일부터 신청일까지 계속해서 정읍시에 주소를 두고 있는 시민으로, 결혼이민자(F-6)와 영주권자(F-5)도 포함된다."
+      }
+    ],
+    "amount": [
+      {
+        "source": 0,
+        "quote": "모든 시민에게 민생지원금을 1인당 30만원씩 지급한다"
+      }
+    ],
+    "applyStart": [
+      {
+        "source": 4,
+        "quote": "신청 기간은 내년 1월 11일부터 2월 5일까지로"
+      }
+    ],
+    "applyEnd": [
+      {
+        "source": 4,
+        "quote": "신청 기간은 내년 1월 11일부터 2월 5일까지로"
+      }
+    ],
+    "applyMethod": [
+      {
+        "source": 4,
+        "quote": "지급 기준일 당시 주소지 관할 읍·면·동 행정복지센터를 방문해 신청하면 된다. 지원금은 신청 시 무기명 선불카드로 지급되며"
+      }
+    ]
   },
-  "req": { "clauses": [], "income": [] },
+  "req": {
+    "clauses": [],
+    "income": []
+  },
   "sources": [
-    { "url": "https://www.asiatoday.co.kr/kn/view.php?key=20261216010006710", "title": "정읍시, 모든 시민에 민생지원금 30만원 지급…아낀 예산 시민에게 환원", "publisher": "아시아투데이" },
-    { "url": "https://www.pressian.com/pages/articles/2026121613163494958", "title": "정읍시, 전 시민에 민생지원금 30만 원 지급…1980억 재정안정화기금은 미래산업 활용", "publisher": "프레시안" },
-    { "url": "https://www.etoday.co.kr/news/view/2661726", "title": "정읍시, 전 시민에 민생지원금 30만원 지급…1980억원 미래산업 투자", "publisher": "이투데이" }
+    {
+      "url": "https://www.jeongeup.go.kr/board/view.jeongeup?menuCd=DOM_000000101002001000&boardId=BBS_0000019&contentsSid=2698&paging=ok&startPage=1&dataSid=1424275",
+      "title": "정읍시, 민생에 30만원씩·미래에 1980억원 재정안정화기금 활용…재정운용 방향 발표",
+      "publisher": "정읍시"
+    },
+    {
+      "url": "https://www.asiatoday.co.kr/kn/view.php?key=20261216010006710",
+      "title": "정읍시, 모든 시민에 민생지원금 30만원 지급…아낀 예산 시민에게 환원",
+      "publisher": "아시아투데이"
+    },
+    {
+      "url": "https://www.pressian.com/pages/articles/2026121613163494958",
+      "title": "정읍시, 전 시민에 민생지원금 30만 원 지급…1980억 재정안정화기금은 미래산업 활용",
+      "publisher": "프레시안"
+    },
+    {
+      "url": "https://www.etoday.co.kr/news/view/2661726",
+      "title": "정읍시, 전 시민에 민생지원금 30만원 지급…1980억원 미래산업 투자",
+      "publisher": "이투데이"
+    },
+    {
+      "url": "https://www.topstarnews.net/news/articleView.html?idxno=16303470",
+      "title": "2027년 민생지원금 또 나온다…1인 30만 원 지급-신청 방법?",
+      "publisher": "톱스타뉴스"
+    }
   ],
   "createdAt": "2026-12-16T08:03:43Z",
-  "updatedAt": "2026-12-16T08:03:43Z"
+  "updatedAt": "2026-12-18T05:18:50Z"
 }
