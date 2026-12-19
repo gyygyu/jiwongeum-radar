@@ -5,7 +5,7 @@
   "agency": "고용노동부",
   "category": "고용·창업",
   "supportType": "서비스(일자리)",
-  "views": 5255026,
+  "views": 5236356,
   "deadline": "상시"
  },
  {
@@ -14,7 +14,7 @@
   "agency": "국세청",
   "category": "주거·자립",
   "supportType": "현금",
-  "views": 2469299,
+  "views": 2461064,
   "deadline": "○ 정기신청 : 5.1.~5.31.○ 반기신청 - 상반기분 신청 : 9.1.~9.15. - 하반기분 신청 : 3.1.~3.15."
  },
  {
@@ -23,7 +23,7 @@
   "agency": "고용노동부",
   "category": "고용·창업",
   "supportType": "현금",
-  "views": 1359225,
+  "views": 1348174,
   "deadline": "상시"
  },
  {
@@ -32,7 +32,7 @@
   "agency": "국토교통부",
   "category": "주거·자립",
   "supportType": "현금(융자)",
-  "views": 1090416,
+  "views": 1079343,
   "deadline": "접수기관 별 상이"
  },
  {
@@ -41,7 +41,7 @@
   "agency": "고용노동부",
   "category": "고용·창업",
   "supportType": "현금",
-  "views": 854777,
+  "views": 816410,
   "deadline": "이직 후 지체없이 신청(이직일 다음 날부터 12개월 내 본인의 소정급여일수 한도로 지급)"
  },
  {
@@ -50,7 +50,7 @@
   "agency": "국토교통부",
   "category": "주거·자립",
   "supportType": "현금",
-  "views": 754641,
+  "views": 746732,
   "deadline": "상시"
  },
  {
@@ -59,7 +59,7 @@
   "agency": "보건복지부",
   "category": "생활안정",
   "supportType": "현금",
-  "views": 705886,
+  "views": 700397,
   "deadline": "상시"
  },
  {
@@ -68,7 +68,7 @@
   "agency": "국토교통부",
   "category": "주거·자립",
   "supportType": "기타",
-  "views": 676250,
+  "views": 673195,
   "deadline": "접수기관 별 상이"
  },
  {
@@ -77,7 +77,7 @@
   "agency": "국토교통부",
   "category": "주거·자립",
   "supportType": "현금(융자)",
-  "views": 649462,
+  "views": 645746,
   "deadline": "접수기관 별 상이"
  },
  {
@@ -86,17 +86,8 @@
   "agency": "보건복지부",
   "category": "주거·자립",
   "supportType": "현금",
-  "views": 616332,
+  "views": 615116,
   "deadline": "2026-05-20"
- },
- {
-  "id": "999000000008",
-  "name": "육아휴직급여",
-  "agency": "고용노동부",
-  "category": "보육·교육",
-  "supportType": "현금",
-  "views": 595404,
-  "deadline": "육아휴직을 시작한 날 이후 1개월부터 육아휴직이 끝난 날 이후 12개월 이내에 신청(고용보험법 제70조제2항)"
  },
  {
   "id": "161300000088",
@@ -104,8 +95,17 @@
   "agency": "국토교통부",
   "category": "주거·자립",
   "supportType": "현금·현금(감면)",
-  "views": 580165,
+  "views": 578381,
   "deadline": "상시"
+ },
+ {
+  "id": "999000000008",
+  "name": "육아휴직급여",
+  "agency": "고용노동부",
+  "category": "보육·교육",
+  "supportType": "현금",
+  "views": 577047,
+  "deadline": "육아휴직을 시작한 날 이후 1개월부터 육아휴직이 끝난 날 이후 12개월 이내에 신청(고용보험법 제70조제2항)"
  },
  {
   "id": "135200000115",
@@ -113,7 +113,7 @@
   "agency": "질병관리청",
   "category": "보건·의료",
   "supportType": "서비스(의료)·의료지원",
-  "views": 560301,
+  "views": 557242,
   "deadline": "접종 대상자 및 연령별 지원 기간 상이"
  },
  {
@@ -122,7 +122,7 @@
   "agency": "고용노동부",
   "category": "고용·창업",
   "supportType": "현금",
-  "views": 556391,
+  "views": 554758,
   "deadline": "-"
  },
  {
@@ -131,7 +131,7 @@
   "agency": "보건복지부",
   "category": "보육·교육",
   "supportType": "기타(교육)",
-  "views": 552698,
+  "views": 550615,
   "deadline": "상시"
  },
  {
@@ -140,7 +140,7 @@
   "agency": "보건복지부",
   "category": "생활안정",
   "supportType": "현금",
-  "views": 495582,
+  "views": 490260,
   "deadline": "자세한 날짜는 읍면동 주민센터에 따라 다를 수 있음"
  },
  {
@@ -149,7 +149,7 @@
   "agency": "경기도",
   "category": "보육·교육",
   "supportType": "현금",
-  "views": 450662,
+  "views": 439801,
   "deadline": "수시 접수"
  },
  {
@@ -158,7 +158,7 @@
   "agency": "기후에너지환경부",
   "category": "주거·자립",
   "supportType": "현물",
-  "views": 432193,
+  "views": 431401,
   "deadline": "접수기관 별 상이"
  },
  {
@@ -167,7 +167,7 @@
   "agency": "국토교통부",
   "category": "주거·자립",
   "supportType": "현금(융자)",
-  "views": 428277,
+  "views": 428121,
   "deadline": "접수기관 별 상이"
  },
  {
@@ -176,7 +176,7 @@
   "agency": "과학기술정보통신부",
   "category": "생활안정",
   "supportType": "현금(보험)",
-  "views": 421824,
+  "views": 421504,
   "deadline": "자세한 날짜는 우체국에 따라 다를 수 있음"
  },
  {
@@ -185,7 +185,7 @@
   "agency": "국토교통부",
   "category": "주거·자립",
   "supportType": "현금",
-  "views": 374652,
+  "views": 373150,
   "deadline": "상시"
  },
  {
@@ -194,7 +194,7 @@
   "agency": "고용노동부",
   "category": "고용·창업",
   "supportType": "현금",
-  "views": 345144,
+  "views": 341333,
   "deadline": "2026-12-31"
  },
  {
@@ -203,7 +203,7 @@
   "agency": "국토교통부",
   "category": "주거·자립",
   "supportType": "현금(융자)",
-  "views": 330994,
+  "views": 328857,
   "deadline": "접수기관 별 상이"
  },
  {
@@ -212,7 +212,7 @@
   "agency": "보건복지부",
   "category": "보건·의료",
   "supportType": "이용권",
-  "views": 305288,
+  "views": 303540,
   "deadline": "접수기관 별 상이"
  },
  {
@@ -221,7 +221,7 @@
   "agency": "중소벤처기업부",
   "category": "생활안정",
   "supportType": "기타",
-  "views": 283415,
+  "views": 282826,
   "deadline": "2025-12-31"
  },
  {
@@ -230,7 +230,7 @@
   "agency": "보건복지부",
   "category": "고용·창업",
   "supportType": "기타",
-  "views": 259901,
+  "views": 258051,
   "deadline": "구직급여종료일이 속하는 달의 다음달 15일 이내 신청 가능"
  },
  {
@@ -239,7 +239,7 @@
   "agency": "산림청",
   "category": "문화·환경",
   "supportType": "문화/여가지원·이용권",
-  "views": 245676,
+  "views": 244879,
   "deadline": "매년 12월 신청시기 알림"
  },
  {
@@ -248,7 +248,7 @@
   "agency": "기후에너지환경부",
   "category": "생활안정",
   "supportType": "이용권",
-  "views": 240227,
+  "views": 232458,
   "deadline": "2026-12-31"
  },
  {
@@ -257,7 +257,7 @@
   "agency": "경찰청",
   "category": "행정·안전",
   "supportType": "현금(감면)",
-  "views": 227199,
+  "views": 226668,
   "deadline": "적성검사(갱신) 기간 내"
  },
  {
@@ -266,7 +266,7 @@
   "agency": "고용노동부",
   "category": "임신·출산",
   "supportType": "현금",
-  "views": 226652,
+  "views": 221973,
   "deadline": "휴가를 시작한 날 이후 1개월부터 휴가가 끝난 날 이후 12개월 이내"
  },
  {
@@ -275,7 +275,7 @@
   "agency": "고용노동부",
   "category": "생활안정",
   "supportType": "현금(융자)",
-  "views": 222747,
+  "views": 221494,
   "deadline": "상시"
  },
  {
@@ -284,7 +284,7 @@
   "agency": "교육부",
   "category": "보육·교육",
   "supportType": "이용권",
-  "views": 218992,
+  "views": 218508,
   "deadline": "접수기관 별 상이"
  },
  {
@@ -293,7 +293,7 @@
   "agency": "고용노동부",
   "category": "고용·창업",
   "supportType": "상담/법률지원·서비스(일자리)",
-  "views": 210071,
+  "views": 209993,
   "deadline": "채용행사와 프로그램의 종류 및 일정 등은 고용센터마다 상이하므로 고용24에서 일정 및 신청시기 등 직접 확인"
  },
  {
@@ -302,26 +302,8 @@
   "agency": "국토교통부",
   "category": "생활안정",
   "supportType": "현금",
-  "views": 208317,
+  "views": 204284,
   "deadline": "2026년 상반기"
- },
- {
-  "id": "SSE000000170",
-  "name": "기초연금",
-  "agency": "보건복지부",
-  "category": "행정·안전",
-  "supportType": "현금",
-  "views": 199753,
-  "deadline": "만 65세 생일이 속하는 달의 1개월 전부터 신청 가능"
- },
- {
-  "id": "611000000127",
-  "name": "서울시 청년 월세 지원",
-  "agency": "서울특별시",
-  "category": "주거·자립",
-  "supportType": "현금",
-  "views": 199139,
-  "deadline": "2025-06-24"
  },
  {
   "id": "SD0000004508",
@@ -329,17 +311,17 @@
   "agency": "교육부",
   "category": "보육·교육",
   "supportType": "현금(장학금)",
-  "views": 198876,
+  "views": 198063,
   "deadline": "2026-09-09"
  },
  {
-  "id": "BIZ-PBLN_000000000117016",
-  "name": "2026년 중소벤처기업부 소상공인 지원사업 통합 공고",
-  "agency": "중소벤처기업부",
-  "category": "기업 경영",
-  "supportType": "경영",
-  "views": 198317,
-  "deadline": "세부사업별 상이"
+  "id": "611000000127",
+  "name": "서울시 청년 월세 지원",
+  "agency": "서울특별시",
+  "category": "주거·자립",
+  "supportType": "현금",
+  "views": 196841,
+  "deadline": "2025-06-24"
  },
  {
   "id": "135200005004",
@@ -347,8 +329,17 @@
   "agency": "보건복지부",
   "category": "생활안정",
   "supportType": "현금",
-  "views": 187826,
+  "views": 187099,
   "deadline": "상시"
+ },
+ {
+  "id": "SSE000000170",
+  "name": "기초연금",
+  "agency": "보건복지부",
+  "category": "행정·안전",
+  "supportType": "현금",
+  "views": 186931,
+  "deadline": "만 65세 생일이 속하는 달의 1개월 전부터 신청 가능"
  },
  {
   "id": "999000000023",
@@ -356,7 +347,7 @@
   "agency": "국토교통부",
   "category": "주거·자립",
   "supportType": "기타",
-  "views": 186798,
+  "views": 186343,
   "deadline": "접수기관 별 상이"
  },
  {
@@ -365,17 +356,8 @@
   "agency": "국토교통부",
   "category": "주거·자립",
   "supportType": "현금(융자)",
-  "views": 183649,
+  "views": 181992,
   "deadline": "입주자요건에 따름"
- },
- {
-  "id": "B41000200003",
-  "name": "전기 요금 복지할인",
-  "agency": "한국전력공사",
-  "category": "생활안정",
-  "supportType": "현금(감면)",
-  "views": 183032,
-  "deadline": "상시"
  },
  {
   "id": "WII000000300",
@@ -383,8 +365,26 @@
   "agency": "보건복지부",
   "category": "생활안정",
   "supportType": "현금(융자)",
-  "views": 172406,
+  "views": 171942,
   "deadline": "○ 용도별 신청기한 - 전월세보조금 : (신규)임차개시일로부터 전후 3개월 이내, (갱신)갱신계약일로부터 3개월 / - 의료비 : 진료일로부터 6개월 이내 / - 배우자장제비 : 사망일로부터 3개월 이내 / - 재해복구비 : 재해발생일 또는 재난지역선포일로부터 6개월 이내"
+ },
+ {
+  "id": "BIZ-PBLN_000000000117016",
+  "name": "2026년 중소벤처기업부 소상공인 지원사업 통합 공고",
+  "agency": "중소벤처기업부",
+  "category": "기업 경영",
+  "supportType": "경영",
+  "views": 164114,
+  "deadline": "세부사업별 상이"
+ },
+ {
+  "id": "B41000200003",
+  "name": "전기 요금 복지할인",
+  "agency": "한국전력공사",
+  "category": "생활안정",
+  "supportType": "현금(감면)",
+  "views": 163949,
+  "deadline": "상시"
  },
  {
   "id": "135200000120",
@@ -392,7 +392,7 @@
   "agency": "보건복지부",
   "category": "보육·교육",
   "supportType": "현금",
-  "views": 164485,
+  "views": 162800,
   "deadline": "상시"
  },
  {
@@ -401,7 +401,7 @@
   "agency": "행정안전부",
   "category": "행정·안전",
   "supportType": "민원·현금",
-  "views": 163495,
+  "views": 162723,
   "deadline": "출생신고 시 또는 출생신고 이후(※ 개별 서비스별 신청 기간은 \"지원대상\" 참조)"
  },
  {
@@ -410,7 +410,7 @@
   "agency": "인천광역시",
   "category": "임신·출산",
   "supportType": "현금",
-  "views": 160895,
+  "views": 159467,
   "deadline": "상시"
  },
  {
@@ -419,7 +419,7 @@
   "agency": "과학기술정보통신부",
   "category": "생활안정",
   "supportType": "현물",
-  "views": 158115,
+  "views": 157853,
   "deadline": "매년 수혜자 선정을 위해 5월초~6월중 약 1.5개월간 지정된 접수처에서 신청접수 실시(※ 자세한 내용은 홈페이지(www.at4u.or.kr) 참조)"
  },
  {
@@ -428,7 +428,7 @@
   "agency": "고용노동부",
   "category": "고용·창업",
   "supportType": "서비스(일자리)",
-  "views": 155508,
+  "views": 153669,
   "deadline": "중장년내일센터 서비스담당자 확인필요"
  },
  {
@@ -437,7 +437,7 @@
   "agency": "인천광역시",
   "category": "보호·돌봄",
   "supportType": "기타",
-  "views": 152927,
+  "views": 151422,
   "deadline": "상시"
  },
  {
@@ -446,7 +446,7 @@
   "agency": "보건복지부",
   "category": "보호·돌봄",
   "supportType": "이용권",
-  "views": 149564,
+  "views": 148501,
   "deadline": "접수기관 별 상이"
  },
  {
@@ -455,17 +455,8 @@
   "agency": "기후에너지환경부",
   "category": "문화·환경",
   "supportType": "현금",
-  "views": 143727,
+  "views": 143506,
   "deadline": "상시"
- },
- {
-  "id": "BIZ-PBLN_000000000116943",
-  "name": "2026년 중소기업 기술개발 지원사업 통합 공고",
-  "agency": "중소벤처기업부",
-  "category": "기업 기술",
-  "supportType": "기술",
-  "views": 143265,
-  "deadline": "추후 공지"
  },
  {
   "id": "405000000678",
@@ -482,7 +473,7 @@
   "agency": "질병관리청",
   "category": "보건·의료",
   "supportType": "서비스(의료)·의료지원",
-  "views": 137984,
+  "views": 137938,
   "deadline": "상시"
  },
  {
@@ -491,7 +482,7 @@
   "agency": "세종특별자치시",
   "category": "보호·돌봄",
   "supportType": "현금",
-  "views": 137967,
+  "views": 137847,
   "deadline": "명절기간"
  },
  {
@@ -500,7 +491,7 @@
   "agency": "보건복지부",
   "category": "보건·의료",
   "supportType": "기타(상담)·상담/법률지원",
-  "views": 137795,
+  "views": 137752,
   "deadline": "상시"
  },
  {
@@ -509,8 +500,17 @@
   "agency": "인천광역시",
   "category": "행정·안전",
   "supportType": "이용권",
-  "views": 136771,
+  "views": 136150,
   "deadline": "상시"
+ },
+ {
+  "id": "BIZ-PBLN_000000000116943",
+  "name": "2026년 중소기업 기술개발 지원사업 통합 공고",
+  "agency": "중소벤처기업부",
+  "category": "기업 기술",
+  "supportType": "기술",
+  "views": 129433,
+  "deadline": "추후 공지"
  },
  {
   "id": "GKE000000070",
@@ -518,7 +518,7 @@
   "agency": "기후에너지환경부",
   "category": "생활안정",
   "supportType": "현물",
-  "views": 128843,
+  "views": 128339,
   "deadline": "자세한 날짜는 시군구청에 따라 다를 수 있음"
  },
  {
@@ -527,7 +527,7 @@
   "agency": "보건복지부",
   "category": "보건·의료",
   "supportType": "현금",
-  "views": 128788,
+  "views": 123334,
   "deadline": "임신·유산(사산)·출산 사실이 확인이 된 날 ~ 분만예정일·출산(유·사산)일로부터 2년까지  ※ 신청 당시 분만예정일이 지난 경우 ‘임신’으로 신청 불가하며, ‘출산 등’으로 확인받아 신청하여야 함"
  },
  {
@@ -536,7 +536,7 @@
   "agency": "보건복지부",
   "category": "보건·의료",
   "supportType": "의료지원·현금",
-  "views": 121544,
+  "views": 120504,
   "deadline": "상시"
  },
  {
@@ -545,7 +545,7 @@
   "agency": "경기도 화성시",
   "category": "보호·돌봄",
   "supportType": "현금",
-  "views": 114682,
+  "views": 114595,
   "deadline": "신청 불필요"
  },
  {
@@ -554,7 +554,7 @@
   "agency": "경기도",
   "category": "생활안정",
   "supportType": "이용권",
-  "views": 113072,
+  "views": 112463,
   "deadline": "(26년 1분기) 3.3. ~ 4.1. (2분기) 6.1. ~ 6.30. (3분기) 9.1. ~ 10.2. (4분기) 11.2. ~ 12.01."
  },
  {
@@ -563,7 +563,7 @@
   "agency": "성평등가족부",
   "category": "보육·교육",
   "supportType": "현금",
-  "views": 109333,
+  "views": 108596,
   "deadline": "자세한 날짜는 읍면동 주민센터에 따라 다를 수 있음"
  },
  {
@@ -572,7 +572,7 @@
   "agency": "보건복지부",
   "category": "보건·의료",
   "supportType": "서비스(의료)",
-  "views": 109308,
+  "views": 105497,
   "deadline": "상시"
  },
  {
@@ -581,7 +581,7 @@
   "agency": "국토교통부",
   "category": "주거·자립",
   "supportType": "기타",
-  "views": 105186,
+  "views": 104962,
   "deadline": "접수기관 별 상이"
  },
  {
@@ -590,8 +590,17 @@
   "agency": "행정안전부",
   "category": "행정·안전",
   "supportType": "현금(감면)",
-  "views": 105070,
+  "views": 104206,
   "deadline": "자세한 날짜는 시군구청에 따라 다를 수 있음"
+ },
+ {
+  "id": "137100000033",
+  "name": "지역맞춤형 생활체육 활성화(어르신 스포츠강좌 프로그램 지원)",
+  "agency": "문화체육관광부",
+  "category": "문화·환경",
+  "supportType": "기타(교육)·문화/여가지원",
+  "views": 102109,
+  "deadline": "접수기관 별 상이"
  },
  {
   "id": "SME000000100",
@@ -599,7 +608,7 @@
   "agency": "보건복지부",
   "category": "임신·출산",
   "supportType": "서비스(의료)·의료지원",
-  "views": 104749,
+  "views": 101989,
   "deadline": "상시"
  },
  {
@@ -608,17 +617,8 @@
   "agency": "고용노동부",
   "category": "임신·출산",
   "supportType": "현금",
-  "views": 104591,
+  "views": 101439,
   "deadline": "휴가가 끝난 날 이후 12개월 이내에 신청"
- },
- {
-  "id": "137100000033",
-  "name": "지역맞춤형 생활체육 활성화(어르신 스포츠강좌 프로그램 지원)",
-  "agency": "문화체육관광부",
-  "category": "문화·환경",
-  "supportType": "기타(교육)·문화/여가지원",
-  "views": 102397,
-  "deadline": "접수기관 별 상이"
  },
  {
   "id": "PTR000051706",
@@ -626,44 +626,8 @@
   "agency": "국토교통부",
   "category": "주거·자립",
   "supportType": "현금(융자)",
-  "views": 100931,
+  "views": 100436,
   "deadline": "접수기관 별 상이"
- },
- {
-  "id": "999000000092",
-  "name": "양곡할인",
-  "agency": "농림축산식품부",
-  "category": "농림축산어업",
-  "supportType": "현물",
-  "views": 99632,
-  "deadline": "매월 1일부터 10일까지"
- },
- {
-  "id": "BIZ-PBLN_000000000116904",
-  "name": "2026년 중앙부처 및 지자체 창업지원사업 통합 공고",
-  "agency": "중소벤처기업부",
-  "category": "기업 창업",
-  "supportType": "창업",
-  "views": 99084,
-  "deadline": "추후 공지"
- },
- {
-  "id": "172100000012",
-  "name": "취약계층 통신요금감면",
-  "agency": "과학기술정보통신부",
-  "category": "생활안정",
-  "supportType": "현금(감면)",
-  "views": 98543,
-  "deadline": "상시"
- },
- {
-  "id": "611000000126",
-  "name": "서울 청년수당 지원",
-  "agency": "서울특별시",
-  "category": "고용·창업",
-  "supportType": "현금",
-  "views": 98412,
-  "deadline": "매년 공고문 참고"
  },
  {
   "id": "138300000017",
@@ -671,8 +635,17 @@
   "agency": "성평등가족부",
   "category": "주거·자립",
   "supportType": "기타·상담/법률지원",
-  "views": 97198,
+  "views": 97120,
   "deadline": "LH공사 서비스담당자 확인필요"
+ },
+ {
+  "id": "999000000092",
+  "name": "양곡할인",
+  "agency": "농림축산식품부",
+  "category": "농림축산어업",
+  "supportType": "현물",
+  "views": 96452,
+  "deadline": "매월 1일부터 10일까지"
  },
  {
   "id": "135200005001",
@@ -680,17 +653,17 @@
   "agency": "보건복지부",
   "category": "생활안정",
   "supportType": "현금",
-  "views": 95867,
+  "views": 95698,
   "deadline": "상시"
  },
  {
-  "id": "B55370100044",
-  "name": "청년미래적금",
-  "agency": "서민금융진흥원",
+  "id": "172100000012",
+  "name": "취약계층 통신요금감면",
+  "agency": "과학기술정보통신부",
   "category": "생활안정",
-  "supportType": "현금",
-  "views": 91196,
-  "deadline": "'26.6월 출시"
+  "supportType": "현금(감면)",
+  "views": 94266,
+  "deadline": "상시"
  },
  {
   "id": "149200000020",
@@ -698,8 +671,44 @@
   "agency": "고용노동부",
   "category": "보건·의료",
   "supportType": "현물",
-  "views": 89731,
+  "views": 89661,
   "deadline": "예산의 범위에서 수시 모집"
+ },
+ {
+  "id": "611000000126",
+  "name": "서울 청년수당 지원",
+  "agency": "서울특별시",
+  "category": "고용·창업",
+  "supportType": "현금",
+  "views": 88763,
+  "deadline": "매년 공고문 참고"
+ },
+ {
+  "id": "GFO000000030",
+  "name": "산림서비스도우미(산림복지일자리)",
+  "agency": "산림청",
+  "category": "고용·창업",
+  "supportType": "서비스(일자리)",
+  "views": 88496,
+  "deadline": "수행기관 공고일에 따름"
+ },
+ {
+  "id": "B55370100044",
+  "name": "청년미래적금",
+  "agency": "서민금융진흥원",
+  "category": "생활안정",
+  "supportType": "현금",
+  "views": 88492,
+  "deadline": "'26.6월 출시"
+ },
+ {
+  "id": "171000000009",
+  "name": "의료급여 수급권자 우체국 실손 의료보험료 할인",
+  "agency": "과학기술정보통신부",
+  "category": "행정·안전",
+  "supportType": "의료지원·현금(보험)",
+  "views": 87874,
+  "deadline": "보험계약기간 중(신청일 이전소급적용가능)"
  },
  {
   "id": "SD0000008743",
@@ -707,7 +716,7 @@
   "agency": "보건복지부",
   "category": "보건·의료",
   "supportType": "서비스(의료)·의료지원",
-  "views": 89593,
+  "views": 87267,
   "deadline": "접수기관 별 상이"
  },
  {
@@ -716,44 +725,8 @@
   "agency": "인천광역시",
   "category": "임신·출산",
   "supportType": "이용권",
-  "views": 88755,
+  "views": 85775,
   "deadline": "상시"
- },
- {
-  "id": "BIZ-PBLN_000000000117022",
-  "name": "2026년 소상공인 고용보험료 지원사업 공고",
-  "agency": "중소벤처기업부",
-  "category": "기업 인력",
-  "supportType": "인력",
-  "views": 88694,
-  "deadline": "예산 소진시까지"
- },
- {
-  "id": "GFO000000030",
-  "name": "산림서비스도우미(산림복지일자리)",
-  "agency": "산림청",
-  "category": "고용·창업",
-  "supportType": "서비스(일자리)",
-  "views": 88681,
-  "deadline": "수행기관 공고일에 따름"
- },
- {
-  "id": "171000000009",
-  "name": "의료급여 수급권자 우체국 실손 의료보험료 할인",
-  "agency": "과학기술정보통신부",
-  "category": "행정·안전",
-  "supportType": "의료지원·현금(보험)",
-  "views": 87954,
-  "deadline": "보험계약기간 중(신청일 이전소급적용가능)"
- },
- {
-  "id": "999000000026",
-  "name": "행복주택 공급",
-  "agency": "국토교통부",
-  "category": "주거·자립",
-  "supportType": "기타",
-  "views": 87946,
-  "deadline": "접수기관 별 상이"
  },
  {
   "id": "149200005002",
@@ -761,17 +734,26 @@
   "agency": "고용노동부",
   "category": "고용·창업",
   "supportType": "현금",
-  "views": 85133,
+  "views": 85105,
   "deadline": "광역구직활동을 종료한 날부터 14일 이내 가능"
  },
  {
-  "id": "999000000090",
-  "name": "다자녀(세 자녀 이상) 국가장학금",
-  "agency": "교육부",
-  "category": "보육·교육",
-  "supportType": "현금(장학금)",
-  "views": 84613,
-  "deadline": "2026-09-09"
+  "id": "999000000026",
+  "name": "행복주택 공급",
+  "agency": "국토교통부",
+  "category": "주거·자립",
+  "supportType": "기타",
+  "views": 84875,
+  "deadline": "접수기관 별 상이"
+ },
+ {
+  "id": "BIZ-PBLN_000000000116904",
+  "name": "2026년 중앙부처 및 지자체 창업지원사업 통합 공고",
+  "agency": "중소벤처기업부",
+  "category": "기업 창업",
+  "supportType": "창업",
+  "views": 84414,
+  "deadline": "추후 공지"
  },
  {
   "id": "134200000003",
@@ -779,16 +761,7 @@
   "agency": "교육부",
   "category": "보육·교육",
   "supportType": "이용권",
-  "views": 83771,
-  "deadline": "상시"
- },
- {
-  "id": "SBA000000100",
-  "name": "자활근로(기초, 차상위)",
-  "agency": "보건복지부",
-  "category": "고용·창업",
-  "supportType": "서비스(일자리)",
-  "views": 82938,
+  "views": 82927,
   "deadline": "상시"
  },
  {
@@ -797,8 +770,26 @@
   "agency": "보건복지부",
   "category": "보건·의료",
   "supportType": "현금",
-  "views": 82641,
+  "views": 82586,
   "deadline": "의료급여 및 급여비용을 받을 권리, 대지급금을 상환받을 권리 발생일로부터 3년이내 신청, 이후 소멸"
+ },
+ {
+  "id": "SBA000000100",
+  "name": "자활근로(기초, 차상위)",
+  "agency": "보건복지부",
+  "category": "고용·창업",
+  "supportType": "서비스(일자리)",
+  "views": 81856,
+  "deadline": "상시"
+ },
+ {
+  "id": "999000000090",
+  "name": "다자녀(세 자녀 이상) 국가장학금",
+  "agency": "교육부",
+  "category": "보육·교육",
+  "supportType": "현금(장학금)",
+  "views": 80604,
+  "deadline": "2026-09-09"
  },
  {
   "id": "134200005002",
@@ -806,17 +797,8 @@
   "agency": "교육부",
   "category": "보육·교육",
   "supportType": "현금(장학금)",
-  "views": 80025,
+  "views": 79852,
   "deadline": "2026-09-09"
- },
- {
-  "id": "B55121000003",
-  "name": "사회적 배려대상자 도시가스요금 경감",
-  "agency": "한국가스공사",
-  "category": "생활안정",
-  "supportType": "현금(감면)",
-  "views": 78870,
-  "deadline": "상시"
  },
  {
   "id": "650000000326",
@@ -824,35 +806,8 @@
   "agency": "제주특별자치도",
   "category": "농림축산어업",
   "supportType": "이용권",
-  "views": 76712,
+  "views": 76129,
   "deadline": "2026-03-31"
- },
- {
-  "id": "135200005015",
-  "name": "첫만남이용권 지원",
-  "agency": "보건복지부",
-  "category": "임신·출산",
-  "supportType": "이용권·현금",
-  "views": 74356,
-  "deadline": "상시"
- },
- {
-  "id": "SD0000007429",
-  "name": "소상공인 정책자금 융자 지원(일반경영안정자금, 특별경영안정자금, 성장기반자금 등)",
-  "agency": "중소벤처기업부",
-  "category": "고용·창업",
-  "supportType": "현금",
-  "views": 74114,
-  "deadline": "자금별 상이"
- },
- {
-  "id": "SSE000000100",
-  "name": "노인일자리 및 사회활동 지원",
-  "agency": "보건복지부",
-  "category": "고용·창업",
-  "supportType": "봉사/기부·서비스(일자리)",
-  "views": 74004,
-  "deadline": "상시"
  },
  {
   "id": "148000000007",
@@ -860,8 +815,17 @@
   "agency": "기후에너지환경부",
   "category": "문화·환경",
   "supportType": "현금",
-  "views": 73857,
+  "views": 73750,
   "deadline": "각 지자체 공고 참조"
+ },
+ {
+  "id": "SD0000007429",
+  "name": "소상공인 정책자금 융자 지원(일반경영안정자금, 특별경영안정자금, 성장기반자금 등)",
+  "agency": "중소벤처기업부",
+  "category": "고용·창업",
+  "supportType": "현금",
+  "views": 73484,
+  "deadline": "자금별 상이"
  },
  {
   "id": "645000000114",
@@ -869,16 +833,25 @@
   "agency": "전북특별자치도",
   "category": "행정·안전",
   "supportType": "현금(보험)",
-  "views": 73552,
+  "views": 73447,
   "deadline": "상시"
  },
  {
-  "id": "135200000015",
-  "name": "노인실명예방사업",
+  "id": "135200005015",
+  "name": "첫만남이용권 지원",
   "agency": "보건복지부",
-  "category": "보건·의료",
-  "supportType": "서비스(의료)·의료지원",
-  "views": 71444,
+  "category": "임신·출산",
+  "supportType": "이용권·현금",
+  "views": 73175,
+  "deadline": "상시"
+ },
+ {
+  "id": "B55121000003",
+  "name": "사회적 배려대상자 도시가스요금 경감",
+  "agency": "한국가스공사",
+  "category": "생활안정",
+  "supportType": "현금(감면)",
+  "views": 73135,
   "deadline": "상시"
  },
  {
@@ -887,7 +860,16 @@
   "agency": "인천광역시",
   "category": "주거·자립",
   "supportType": "현금",
-  "views": 71160,
+  "views": 71095,
+  "deadline": "상시"
+ },
+ {
+  "id": "135200000015",
+  "name": "노인실명예방사업",
+  "agency": "보건복지부",
+  "category": "보건·의료",
+  "supportType": "서비스(의료)·의료지원",
+  "views": 70972,
   "deadline": "상시"
  },
  {
@@ -896,7 +878,7 @@
   "agency": "성평등가족부",
   "category": "보육·교육",
   "supportType": "서비스(돌봄)",
-  "views": 71048,
+  "views": 69773,
   "deadline": "상시"
  },
  {
@@ -905,26 +887,8 @@
   "agency": "고용노동부",
   "category": "고용·창업",
   "supportType": "현금",
-  "views": 69689,
+  "views": 69563,
   "deadline": "조기 재취업하여 12개월 이상 고용(또는 사업 개시)된 날 다음 날부터 3년 이내 신청 가능"
- },
- {
-  "id": "999000000007",
-  "name": "육아기 근로시간 단축 급여",
-  "agency": "고용노동부",
-  "category": "보육·교육",
-  "supportType": "현금",
-  "views": 69491,
-  "deadline": "육아기 근로시간 단축을 시작한 날 이후 1개월부터 끝난 날 이후 12개월 이내에 신청"
- },
- {
-  "id": "BIZ-PBLN_000000000115994",
-  "name": "2026년 스마트 제조혁신 지원사업 통합 공고",
-  "agency": "중소벤처기업부",
-  "category": "기업 기술",
-  "supportType": "기술",
-  "views": 67885,
-  "deadline": "세부사업별 상이"
  },
  {
   "id": "999000000027",
@@ -932,43 +896,25 @@
   "agency": "금융위원회",
   "category": "생활안정",
   "supportType": "현금",
-  "views": 67538,
+  "views": 67313,
   "deadline": "상시"
  },
  {
-  "id": "SSE000000050",
-  "name": "노인맞춤돌봄서비스",
-  "agency": "보건복지부",
-  "category": "보호·돌봄",
-  "supportType": "서비스(돌봄)",
-  "views": 66990,
-  "deadline": "상시"
- },
- {
-  "id": "BIZ-PBLN_000000000119739",
-  "name": "2026년 소상공인 온라인판로 지원사업 참여기업 모집공고",
-  "agency": "중소벤처기업부",
-  "category": "기업 내수",
-  "supportType": "내수",
-  "views": 66525,
-  "deadline": "세부사업별 상이"
- },
- {
-  "id": "WII000001060",
-  "name": "출산육아기 고용안정장려금",
+  "id": "999000000007",
+  "name": "육아기 근로시간 단축 급여",
   "agency": "고용노동부",
-  "category": "임신·출산",
+  "category": "보육·교육",
   "supportType": "현금",
-  "views": 66519,
-  "deadline": "출산전후휴가, 유산·사산휴가, 육아휴직, 육아기 근로시간 단축, 배우자 출산휴가의 종료일로부터 12개월 이내 신청"
+  "views": 66574,
+  "deadline": "육아기 근로시간 단축을 시작한 날 이후 1개월부터 끝난 날 이후 12개월 이내에 신청"
  },
  {
-  "id": "630000000660",
-  "name": "대전시 다자녀가정 수도 요금 감면 신청",
-  "agency": "대전광역시",
-  "category": "보육·교육",
-  "supportType": "현금(감면)",
-  "views": 66200,
+  "id": "SSE000000100",
+  "name": "노인일자리 및 사회활동 지원",
+  "agency": "보건복지부",
+  "category": "고용·창업",
+  "supportType": "봉사/기부·서비스(일자리)",
+  "views": 65982,
   "deadline": "상시"
  },
  {
@@ -977,7 +923,7 @@
   "agency": "보건복지부",
   "category": "보건·의료",
   "supportType": "서비스(의료)",
-  "views": 65982,
+  "views": 65961,
   "deadline": "검진대상자로 통보받은 당해 연도 내"
  },
  {
@@ -986,7 +932,7 @@
   "agency": "문화체육관광부",
   "category": "문화·환경",
   "supportType": "문화/여가지원·이용권",
-  "views": 65601,
+  "views": 65484,
   "deadline": "2026-11-30"
  },
  {
@@ -995,34 +941,25 @@
   "agency": "고용노동부",
   "category": "고용·창업",
   "supportType": "현금",
-  "views": 65371,
+  "views": 65306,
   "deadline": "정확한 날짜는 개인별 수급기간 등에 따라 달라짐"
  },
  {
-  "id": "B55201500202",
-  "name": "4대사회보험 가입자 가입내역 확인서",
-  "agency": "국민연금공단",
-  "category": "생활안정",
-  "supportType": "기타",
-  "views": 64686,
+  "id": "630000000660",
+  "name": "대전시 다자녀가정 수도 요금 감면 신청",
+  "agency": "대전광역시",
+  "category": "보육·교육",
+  "supportType": "현금(감면)",
+  "views": 65232,
   "deadline": "상시"
  },
  {
-  "id": "BIZ-PBLN_000000000117059",
-  "name": "2026년 고용창출장려금 및 고용안정장려금 사업 공고",
-  "agency": "고용노동부",
-  "category": "기업 인력",
-  "supportType": "인력",
-  "views": 64666,
-  "deadline": "2026-12-31"
- },
- {
-  "id": "135200005005",
-  "name": "긴급복지 의료지원",
+  "id": "SSE000000050",
+  "name": "노인맞춤돌봄서비스",
   "agency": "보건복지부",
-  "category": "생활안정",
-  "supportType": "서비스(의료)",
-  "views": 64635,
+  "category": "보호·돌봄",
+  "supportType": "서비스(돌봄)",
+  "views": 64391,
   "deadline": "상시"
  },
  {
@@ -1031,7 +968,16 @@
   "agency": "충청북도",
   "category": "행정·안전",
   "supportType": "현금(보험)",
-  "views": 64496,
+  "views": 64373,
+  "deadline": "상시"
+ },
+ {
+  "id": "135200005005",
+  "name": "긴급복지 의료지원",
+  "agency": "보건복지부",
+  "category": "생활안정",
+  "supportType": "서비스(의료)",
+  "views": 64134,
   "deadline": "상시"
  },
  {
@@ -1040,7 +986,7 @@
   "agency": "국토교통부",
   "category": "주거·자립",
   "supportType": "기타",
-  "views": 64280,
+  "views": 64045,
   "deadline": "접수기관 별 상이"
  },
  {
@@ -1049,17 +995,17 @@
   "agency": "전북특별자치도 임실군",
   "category": "생활안정",
   "supportType": "현물",
-  "views": 64041,
+  "views": 64016,
   "deadline": "설,추석 명절기간"
  },
  {
-  "id": "641000000192",
-  "name": "경기도 청년 노동자 통장",
-  "agency": "경기도",
-  "category": "주거·자립",
+  "id": "WII000001060",
+  "name": "출산육아기 고용안정장려금",
+  "agency": "고용노동부",
+  "category": "임신·출산",
   "supportType": "현금",
-  "views": 63843,
-  "deadline": "공고 시 별도 안내"
+  "views": 63702,
+  "deadline": "출산전후휴가, 유산·사산휴가, 육아휴직, 육아기 근로시간 단축, 배우자 출산휴가의 종료일로부터 12개월 이내 신청"
  },
  {
   "id": "137100000006",
@@ -1067,17 +1013,17 @@
   "agency": "문화체육관광부",
   "category": "문화·환경",
   "supportType": "이용권",
-  "views": 63520,
+  "views": 63477,
   "deadline": "자세한 날짜는 읍면동 주민센터에 따라 다를 수 있음"
  },
  {
-  "id": "B01000300002",
-  "name": "국민행복기금 소액대출",
-  "agency": "한국자산관리공사",
-  "category": "생활안정",
-  "supportType": "현금(융자)",
-  "views": 61446,
-  "deadline": "상시"
+  "id": "641000000192",
+  "name": "경기도 청년 노동자 통장",
+  "agency": "경기도",
+  "category": "주거·자립",
+  "supportType": "현금",
+  "views": 61602,
+  "deadline": "공고 시 별도 안내"
  },
  {
   "id": "B55211100001",
@@ -1085,35 +1031,8 @@
   "agency": "한국과학창의재단",
   "category": "문화·환경",
   "supportType": "이용권",
-  "views": 61298,
+  "views": 61174,
   "deadline": "2025-05-08"
- },
- {
-  "id": "BIZ-PBLN_000000000128098",
-  "name": "2026년 중소벤처기업부 소상공인 정책자금 융자사업 변경 공고",
-  "agency": "중소벤처기업부",
-  "category": "기업 금융",
-  "supportType": "금융",
-  "views": 60700,
-  "deadline": "예산 소진시까지"
- },
- {
-  "id": "BIZ-PBLN_000000000128398",
-  "name": "소상공인 경영안정 바우처 지원사업 시행 수정 공고",
-  "agency": "중소벤처기업부",
-  "category": "기업 경영",
-  "supportType": "경영",
-  "views": 60345,
-  "deadline": "예산 소진시까지"
- },
- {
-  "id": "B55145700016",
-  "name": "맘편한 코레일",
-  "agency": "한국철도공사",
-  "category": "임신·출산",
-  "supportType": "현금(감면)",
-  "views": 60302,
-  "deadline": "상시"
  },
  {
   "id": "142000000014",
@@ -1121,16 +1040,43 @@
   "agency": "중소벤처기업부",
   "category": "주거·자립",
   "supportType": "기타",
-  "views": 60018,
+  "views": 59984,
   "deadline": "개별공고에 따라 신청"
  },
  {
-  "id": "B27000100005",
-  "name": "무료 법률상담 서비스(국민)",
-  "agency": "대한법률구조공단",
-  "category": "행정·안전",
-  "supportType": "기타(상담)",
-  "views": 59549,
+  "id": "BIZ-PBLN_000000000115994",
+  "name": "2026년 스마트 제조혁신 지원사업 통합 공고",
+  "agency": "중소벤처기업부",
+  "category": "기업 기술",
+  "supportType": "기술",
+  "views": 59960,
+  "deadline": "세부사업별 상이"
+ },
+ {
+  "id": "BIZ-PBLN_000000000117022",
+  "name": "2026년 소상공인 고용보험료 지원사업 공고",
+  "agency": "중소벤처기업부",
+  "category": "기업 인력",
+  "supportType": "인력",
+  "views": 59189,
+  "deadline": "예산 소진시까지"
+ },
+ {
+  "id": "B01000300002",
+  "name": "국민행복기금 소액대출",
+  "agency": "한국자산관리공사",
+  "category": "생활안정",
+  "supportType": "현금(융자)",
+  "views": 58773,
+  "deadline": "상시"
+ },
+ {
+  "id": "B55145700016",
+  "name": "맘편한 코레일",
+  "agency": "한국철도공사",
+  "category": "임신·출산",
+  "supportType": "현금(감면)",
+  "views": 58601,
   "deadline": "상시"
  },
  {
@@ -1139,16 +1085,7 @@
   "agency": "보건복지부",
   "category": "보건·의료",
   "supportType": "의료지원·현금(감면)",
-  "views": 58534,
-  "deadline": "상시"
- },
- {
-  "id": "VOU000000020",
-  "name": "장애인 활동지원",
-  "agency": "보건복지부",
-  "category": "보호·돌봄",
-  "supportType": "이용권",
-  "views": 58153,
+  "views": 58101,
   "deadline": "상시"
  },
  {
@@ -1157,17 +1094,17 @@
   "agency": "보건복지부",
   "category": "보건·의료",
   "supportType": "현물",
-  "views": 57902,
+  "views": 57745,
   "deadline": "자세한 날짜는 보건소에 따라 다를 수 있음"
  },
  {
-  "id": "BIZ-PBLN_000000000117676",
-  "name": "2026년 희망리턴패키지 원스톱폐업지원 소상공인 모집 공고",
-  "agency": "중소벤처기업부",
-  "category": "기업 경영",
-  "supportType": "경영",
-  "views": 57853,
-  "deadline": "세부사업별 상이"
+  "id": "VOU000000020",
+  "name": "장애인 활동지원",
+  "agency": "보건복지부",
+  "category": "보호·돌봄",
+  "supportType": "이용권",
+  "views": 57615,
+  "deadline": "상시"
  },
  {
   "id": "B46001400003",
@@ -1175,7 +1112,16 @@
   "agency": "한국사회복지협의회",
   "category": "보호·돌봄",
   "supportType": "현물",
-  "views": 57706,
+  "views": 57571,
+  "deadline": "상시"
+ },
+ {
+  "id": "B27000100005",
+  "name": "무료 법률상담 서비스(국민)",
+  "agency": "대한법률구조공단",
+  "category": "행정·안전",
+  "supportType": "기타(상담)",
+  "views": 57432,
   "deadline": "상시"
  },
  {
@@ -1184,17 +1130,8 @@
   "agency": "보건복지부",
   "category": "주거·자립",
   "supportType": "현금(융자)",
-  "views": 56031,
+  "views": 55649,
   "deadline": "자세한 날짜는 읍면동 주민센터에 따라 다를 수 있음"
- },
- {
-  "id": "BIZ-PBLN_000000000117928",
-  "name": "2026년 중소기업 마케팅지원사업 통합 공고",
-  "agency": "중소벤처기업부",
-  "category": "기업 내수",
-  "supportType": "내수",
-  "views": 55992,
-  "deadline": "추후 공지"
  },
  {
   "id": "SPE000000060",
@@ -1202,17 +1139,8 @@
   "agency": "보건복지부",
   "category": "보건·의료",
   "supportType": "현금(감면)",
-  "views": 55183,
+  "views": 54959,
   "deadline": "상시"
- },
- {
-  "id": "BIZ-PBLN_000000000119801",
-  "name": "2026년 소상공인(개인사업자) 비즈플러스카드 지원사업 시행 공고",
-  "agency": "중소벤처기업부",
-  "category": "기업 금융",
-  "supportType": "금융",
-  "views": 54901,
-  "deadline": "예산 소진시까지"
  },
  {
   "id": "SD0000005037",
@@ -1220,53 +1148,8 @@
   "agency": "국토교통부",
   "category": "주거·자립",
   "supportType": "기타",
-  "views": 54899,
+  "views": 54402,
   "deadline": "접수기관 별 상이"
- },
- {
-  "id": "BIZ-PBLN_000000000120117",
-  "name": "2026년 소상공인 투자연계 지원사업 립스(LIPS) 프로그램 소상공인 모집 공고",
-  "agency": "중소벤처기업부",
-  "category": "기업 금융",
-  "supportType": "금융",
-  "views": 54401,
-  "deadline": "예산 소진시까지"
- },
- {
-  "id": "WII000001320",
-  "name": "국가보훈대상자 취업지원",
-  "agency": "국가보훈부",
-  "category": "생활안정",
-  "supportType": "서비스(일자리)·의료지원",
-  "views": 53508,
-  "deadline": "상시"
- },
- {
-  "id": "641000000137",
-  "name": "경기도산후조리비지원",
-  "agency": "경기도",
-  "category": "임신·출산",
-  "supportType": "현물",
-  "views": 53481,
-  "deadline": "상시"
- },
- {
-  "id": "B41000200041",
-  "name": "복지할인 고효율가전 구매비용 지원사업",
-  "agency": "한국전력공사",
-  "category": "생활안정",
-  "supportType": "현금",
-  "views": 53445,
-  "deadline": "2026-12-31"
- },
- {
-  "id": "BIZ-PBLN_000000000128365",
-  "name": "2026년 6차 상세페이지 제작지원사업 참여기업 모집 공고",
-  "agency": "중소벤처기업부",
-  "category": "기업 내수",
-  "supportType": "내수",
-  "views": 53413,
-  "deadline": "2026-12-23"
  },
  {
   "id": "149200000147",
@@ -1274,7 +1157,7 @@
   "agency": "고용노동부",
   "category": "고용·창업",
   "supportType": "서비스(일자리)",
-  "views": 53335,
+  "views": 53313,
   "deadline": "접수기관 별 상이"
  },
  {
@@ -1283,7 +1166,7 @@
   "agency": "보건복지부",
   "category": "주거·자립",
   "supportType": "현금",
-  "views": 53313,
+  "views": 53114,
   "deadline": "24년 3월, 4월, 6월, 8월, 10월 모집 예정  *세부 모집일정은 주민센터 통해 문의"
  },
  {
@@ -1292,25 +1175,25 @@
   "agency": "보건복지부",
   "category": "임신·출산",
   "supportType": "의료지원·현금",
-  "views": 53209,
+  "views": 53032,
   "deadline": "분만일로부터 6개월 이내"
  },
  {
-  "id": "BIZ-PBLN_000000000116741",
-  "name": "2026년 중소기업 수출지원사업 통합 공고",
-  "agency": "중소벤처기업부",
-  "category": "기업 수출",
-  "supportType": "수출",
-  "views": 53175,
-  "deadline": "세부사업별 상이"
+  "id": "WII000001320",
+  "name": "국가보훈대상자 취업지원",
+  "agency": "국가보훈부",
+  "category": "생활안정",
+  "supportType": "서비스(일자리)·의료지원",
+  "views": 52863,
+  "deadline": "상시"
  },
  {
-  "id": "646000000122",
-  "name": "청년부부 결혼축하금 지원",
-  "agency": "전남광주통합특별시",
-  "category": "주거·자립",
-  "supportType": "현금",
-  "views": 52226,
+  "id": "B55201500202",
+  "name": "4대사회보험 가입자 가입내역 확인서",
+  "agency": "국민연금공단",
+  "category": "생활안정",
+  "supportType": "기타",
+  "views": 52608,
   "deadline": "상시"
  },
  {
@@ -1319,8 +1202,26 @@
   "agency": "보건복지부",
   "category": "보건·의료",
   "supportType": "의료지원·현금",
-  "views": 52220,
+  "views": 52011,
   "deadline": "접수기관 별 상이"
+ },
+ {
+  "id": "BIZ-PBLN_000000000117059",
+  "name": "2026년 고용창출장려금 및 고용안정장려금 사업 공고",
+  "agency": "고용노동부",
+  "category": "기업 인력",
+  "supportType": "인력",
+  "views": 51314,
+  "deadline": "2026-12-31"
+ },
+ {
+  "id": "646000000122",
+  "name": "청년부부 결혼축하금 지원",
+  "agency": "전남광주통합특별시",
+  "category": "주거·자립",
+  "supportType": "현금",
+  "views": 51070,
+  "deadline": "상시"
  },
  {
   "id": "629000000189",
@@ -1328,16 +1229,16 @@
   "agency": "전남광주통합특별시",
   "category": "행정·안전",
   "supportType": "기타",
-  "views": 51301,
+  "views": 51047,
   "deadline": "상시"
  },
  {
-  "id": "B55271100008",
-  "name": "건설근로자 퇴직공제금 지급",
-  "agency": "건설근로자공제회",
-  "category": "생활안정",
-  "supportType": "현금",
-  "views": 50717,
+  "id": "641000000137",
+  "name": "경기도산후조리비지원",
+  "agency": "경기도",
+  "category": "임신·출산",
+  "supportType": "현물",
+  "views": 50466,
   "deadline": "상시"
  },
  {
@@ -1346,7 +1247,106 @@
   "agency": "서울특별시 강남구",
   "category": "행정·안전",
   "supportType": "이용권",
-  "views": 50380,
+  "views": 50287,
+  "deadline": "상시"
+ },
+ {
+  "id": "B55271100008",
+  "name": "건설근로자 퇴직공제금 지급",
+  "agency": "건설근로자공제회",
+  "category": "생활안정",
+  "supportType": "현금",
+  "views": 49344,
+  "deadline": "상시"
+ },
+ {
+  "id": "B41000200041",
+  "name": "복지할인 고효율가전 구매비용 지원사업",
+  "agency": "한국전력공사",
+  "category": "생활안정",
+  "supportType": "현금",
+  "views": 49162,
+  "deadline": "2026-12-31"
+ },
+ {
+  "id": "507000000642",
+  "name": "농업인 건강보험료 지원",
+  "agency": "농림축산식품부",
+  "category": "농림축산어업",
+  "supportType": "현금(보험)",
+  "views": 48755,
+  "deadline": "상시"
+ },
+ {
+  "id": "SCY000000080",
+  "name": "아동발달지원계좌(디딤씨앗통장) 지원",
+  "agency": "보건복지부",
+  "category": "주거·자립",
+  "supportType": "현금",
+  "views": 48688,
+  "deadline": "상시"
+ },
+ {
+  "id": "SD0000016119",
+  "name": "장애인연금",
+  "agency": "보건복지부",
+  "category": "생활안정",
+  "supportType": "현금",
+  "views": 48389,
+  "deadline": "상시"
+ },
+ {
+  "id": "BIZ-PBLN_000000000117928",
+  "name": "2026년 중소기업 마케팅지원사업 통합 공고",
+  "agency": "중소벤처기업부",
+  "category": "기업 내수",
+  "supportType": "내수",
+  "views": 47663,
+  "deadline": "추후 공지"
+ },
+ {
+  "id": "149200000037",
+  "name": "직업훈련 생계비대부사업",
+  "agency": "고용노동부",
+  "category": "고용·창업",
+  "supportType": "현금(융자)",
+  "views": 47504,
+  "deadline": "상시"
+ },
+ {
+  "id": "149200000153",
+  "name": "고용보험 미적용자 출산급여",
+  "agency": "고용노동부",
+  "category": "임신·출산",
+  "supportType": "현금",
+  "views": 47281,
+  "deadline": "출산일로부터 1년 이내(기간내 미신청시 소멸)"
+ },
+ {
+  "id": "641000000193",
+  "name": "경기도 청년 면접수당",
+  "agency": "경기도",
+  "category": "생활안정",
+  "supportType": "기타",
+  "views": 46428,
+  "deadline": "6~7월, 10~12월"
+ },
+ {
+  "id": "116010000001",
+  "name": "주택금융공사 월세자금보증",
+  "agency": "한국주택금융공사",
+  "category": "주거·자립",
+  "supportType": "기타·상담/법률지원",
+  "views": 45694,
+  "deadline": "주택도시기금 주거안정 월세대출 규정에 따름"
+ },
+ {
+  "id": "B55037300001",
+  "name": "에너지복지요금 지원",
+  "agency": "한국지역난방공사",
+  "category": "보호·돌봄",
+  "supportType": "현금",
+  "views": 45584,
   "deadline": "상시"
  }
 ]
