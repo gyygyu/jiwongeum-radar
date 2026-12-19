@@ -1,0 +1,79 @@
+{
+  "slug": "2027-gijang-livelihood-vitality",
+  "name": "기장군 민생활력지원금",
+  "aliases": [
+    "민생활력지원금",
+    "기장 민생활력지원금"
+  ],
+  "summary": "부산 기장군이 군민 살림을 돕고 지역 상권을 살리려고 모든 군민에게 나눠 주는 지원금이다. 군의회가 지급 조례를 통과시켰고, 2027년 본예산에 534억원이 반영돼 확정됐다. 군은 2027년 2월에 한 사람당 30만원을 주는 것을 목표로 준비하고 있으며, 기장군 안에서만 쓸 수 있는 선불카드 형태로 줄 예정이다. 기준일에 기장군에 주민등록을 둔 주민과 체류지를 둔 결혼이민자·영주자격 취득자가 대상이며, 신청 기간과 방법은 아직 발표되지 않았다.",
+  "stage": "confirmed",
+  "hidden": false,
+  "agency": "기장군",
+  "region": {
+    "sido": "부산",
+    "sigungu": "기장군"
+  },
+  "targetGroup": "personal",
+  "target": "기준일 현재 기장군에 주민등록을 둔 주민과 체류지를 둔 결혼이민자·영주자격 취득자",
+  "amount": "1인당 30만원 (기장군 내 사용 선불카드)",
+  "applyStart": null,
+  "applyEnd": null,
+  "applyMethod": null,
+  "ageMin": null,
+  "ageMax": null,
+  "gov24Id": null,
+  "applyUrl": null,
+  "evidence": {
+    "agency": [
+      {
+        "source": 2,
+        "quote": "기장군은 18일 내년도 본예산이 총 8459억원 규모로 확정됐다고 밝혔다."
+      }
+    ],
+    "target": [
+      {
+        "source": 4,
+        "quote": "지급 대상은 기준일 현재 군에 주민등록을 둔 주민과 체류지를 둔 결혼이민자, 영주자격 취득자다."
+      }
+    ],
+    "amount": [
+      {
+        "source": 0,
+        "quote": "군은 내년 2월 군민 1인당 30만원 지급을 목표로 준비하고 있다."
+      }
+    ]
+  },
+  "req": {
+    "clauses": [],
+    "income": []
+  },
+  "sources": [
+    {
+      "url": "https://www.ajunews.com/view/20261218224855914",
+      "title": "기장군, 내년 예산 8459억원 확정...민생활력지원금 534억원",
+      "publisher": "아주경제"
+    },
+    {
+      "url": "https://www.sentv.co.kr/article/view/sentv202612190022",
+      "title": "기장군 내년 예산 8459억 원 확정…민생활력지원금 534억 원 편성",
+      "publisher": "서울경제TV"
+    },
+    {
+      "url": "https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065598648164413",
+      "title": "부산 기장군, 2027년 본예산 8459억원 확정…민생활력지원금 534억 등 4대 핵심 분야 집중",
+      "publisher": "메가경제"
+    },
+    {
+      "url": "https://www.pressian.com/pages/articles/2026120215200541842",
+      "title": "우성빈 기장군수 겨눈 '1800억 재정 부담론?'…실제는 재정자주도 부산 1위·채무 0원",
+      "publisher": "프레시안"
+    },
+    {
+      "url": "https://www.sidae.com/article/2026090608451534198",
+      "title": "기장군, 내년 군민 1인당 30만원 민생지원금 지급 추진",
+      "publisher": "시대일보"
+    }
+  ],
+  "createdAt": "2026-12-19T12:20:00Z",
+  "updatedAt": "2026-12-19T12:20:00Z"
+}
