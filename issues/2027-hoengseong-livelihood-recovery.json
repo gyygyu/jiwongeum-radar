@@ -1,0 +1,86 @@
+{
+  "slug": "2027-hoengseong-livelihood-recovery",
+  "name": "횡성군 민생회복지원금",
+  "aliases": [
+    "횡성 민생회복지원금",
+    "전 군민에 민생회복지원금",
+    "군민에민생회복지원금"
+  ],
+  "summary": "강원 횡성군이 고물가·고금리로 살림이 빠듯해진 군민을 돕고 동네 상권을 살리려고 모든 군민에게 1인당 20만원을 횡성사랑상품권으로 나눠 줄 계획이다. 소득·재산·나이는 따지지 않으며, 약 92억원의 예산은 12월 18일 군의회에서 통과됐다. 2027년 1월에 주소지 읍·면 행정복지센터나 지역화폐 '그리고' 앱으로 신청받을 예정이다. 받은 돈은 연 매출 30억원 이하 횡성사랑카드 가맹점에서 쓸 수 있고, 정확한 신청 기간은 군청 누리집에 따로 공지된다.",
+  "stage": "confirmed",
+  "hidden": false,
+  "agency": "횡성군",
+  "region": {
+    "sido": "강원",
+    "sigungu": "횡성군"
+  },
+  "targetGroup": "personal",
+  "target": "소득·재산·연령과 관계없이 전 군민",
+  "amount": "1인당 20만원 (횡성사랑상품권)",
+  "applyStart": null,
+  "applyEnd": null,
+  "applyMethod": "주소지 관할 읍·면 행정복지센터 방문 또는 지역화폐 '그리고' 앱",
+  "ageMin": null,
+  "ageMax": null,
+  "gov24Id": null,
+  "applyUrl": null,
+  "evidence": {
+    "agency": [
+      {
+        "source": 3,
+        "quote": "횡성군은 전 군민에게 1인당 20만원의 민생회복지원금을 내년 1월 중 횡성사랑상품권으로 나눠 줄 계획이다."
+      }
+    ],
+    "target": [
+      {
+        "source": 2,
+        "quote": "소득과 재산, 연령에 관계없이 모든 군민에게 1인당 20만원의 민생회복지원금을"
+      }
+    ],
+    "amount": [
+      {
+        "source": 3,
+        "quote": "횡성군은 전 군민에게 1인당 20만원의 민생회복지원금을 내년 1월 중 횡성사랑상품권으로 나눠 줄 계획이다."
+      }
+    ],
+    "applyMethod": [
+      {
+        "source": 2,
+        "quote": "지원금은 주소지 관할 읍·면 행정복지센터를 방문하거나 지역화폐 앱"
+      }
+    ]
+  },
+  "req": {
+    "clauses": [],
+    "income": []
+  },
+  "sources": [
+    {
+      "url": "https://www.yna.co.kr/view/AKR20261221038000062",
+      "title": "횡성군, 내년 1월 전 군민에 민생회복지원금 20만원 지급 추진",
+      "publisher": "연합뉴스"
+    },
+    {
+      "url": "https://www.aflnews.co.kr/news/articleView.html?idxno=334153",
+      "title": "횡성군, 전 군민에 민생회복지원금 20만 원 지급 추진",
+      "publisher": "농수축산신문"
+    },
+    {
+      "url": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5097570",
+      "title": "횡성군, 내년 1월 전 군민에 민생회복지원금 20만원 지급",
+      "publisher": "신아일보"
+    },
+    {
+      "url": "https://www.newsis.com/view/NISX20261220_0003916345",
+      "title": "진통 끝 통과한 횡성 민생지원금…1월 중 1인 20만원",
+      "publisher": "뉴시스"
+    },
+    {
+      "url": "https://www.khan.co.kr/article/202612211024001",
+      "title": "횡성군, 내년 1월 중 민생회복지원금 지급 계획…주민 1인당 20만 원",
+      "publisher": "경향신문"
+    }
+  ],
+  "createdAt": "2026-12-21T15:08:11Z",
+  "updatedAt": "2026-12-21T15:08:11Z"
+}
