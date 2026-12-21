@@ -1,0 +1,29 @@
+{
+  "key": "원주시성장바우처",
+  "detectedAt": "2026-12-21T05:32:08.197Z",
+  "hosts": [
+    "biz.heraldcorp.com",
+    "asiatoday.co.kr",
+    "shinailbo.co.kr"
+  ],
+  "articles": [
+    {
+      "title": "원주시, 성장바우처 중고생까지 지급..3.7만명으로 확대",
+      "link": "https://biz.heraldcorp.com/article/10975394?ref=naver",
+      "host": "biz.heraldcorp.com",
+      "pubDate": "2026-12-20T22:52:00.000Z"
+    },
+    {
+      "title": "원주시, 성장바우처 18세까지 확대…월 최대 7만원 지원",
+      "link": "https://www.asiatoday.co.kr/kn/view.php?key=20261221010008495",
+      "host": "asiatoday.co.kr",
+      "pubDate": "2026-12-21T01:50:00.000Z"
+    },
+    {
+      "title": "원주시, 성장바우처 지원 대상 18세까지 확대…월 최대 7만원",
+      "link": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5097404",
+      "host": "shinailbo.co.kr",
+      "pubDate": "2026-12-21T01:20:00.000Z"
+    }
+  ]
+}
