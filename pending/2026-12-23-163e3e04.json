@@ -1,0 +1,29 @@
+{
+  "key": "난방비지원금",
+  "detectedAt": "2026-12-22T19:16:36.901Z",
+  "hosts": [
+    "thefairnews.co.kr",
+    "daily.hankooki.com",
+    "paxetv.com"
+  ],
+  "articles": [
+    {
+      "title": "취약계층 난방비 지원금 한달 더 빨리 푼다…한국지역난방공사, 내년에...",
+      "link": "https://www.thefairnews.co.kr/news/articleView.html?idxno=98464",
+      "host": "thefairnews.co.kr",
+      "pubDate": "2026-12-22T00:36:00.000Z"
+    },
+    {
+      "title": "지역난방공사, 취약계층 난방비 지원금 내년 4월부터 지급",
+      "link": "https://daily.hankooki.com/news/articleView.html?idxno=1438127",
+      "host": "daily.hankooki.com",
+      "pubDate": "2026-12-22T08:28:00.000Z"
+    },
+    {
+      "title": "하동근의 한국지역난방공사, 취약계층 난방비 지원금 내년 4월부터 지급",
+      "link": "http://www.paxetv.com/news/articleView.html?idxno=290116",
+      "host": "paxetv.com",
+      "pubDate": "2026-12-22T14:18:00.000Z"
+    }
+  ]
+}
