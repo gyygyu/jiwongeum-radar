@@ -27,25 +27,25 @@
   "evidence": {
     "agency": [
       {
-        "source": 3,
+        "source": 4,
         "quote": "횡성군은 전 군민에게 1인당 20만원의 민생회복지원금을 내년 1월 중 횡성사랑상품권으로 나눠 줄 계획이다."
       }
     ],
     "target": [
       {
-        "source": 2,
+        "source": 3,
         "quote": "소득과 재산, 연령에 관계없이 모든 군민에게 1인당 20만원의 민생회복지원금을"
       }
     ],
     "amount": [
       {
-        "source": 3,
+        "source": 4,
         "quote": "횡성군은 전 군민에게 1인당 20만원의 민생회복지원금을 내년 1월 중 횡성사랑상품권으로 나눠 줄 계획이다."
       }
     ],
     "applyMethod": [
       {
-        "source": 2,
+        "source": 3,
         "quote": "지원금은 주소지 관할 읍·면 행정복지센터를 방문하거나 지역화폐 앱"
       }
     ]
@@ -55,6 +55,11 @@
     "income": []
   },
   "sources": [
+    {
+      "url": "https://www.hsg.go.kr/www/selectBbsNttView.do?key=821&bbsNo=65&nttNo=427202",
+      "title": "횡성군 민생회복지원금 심의위원회 회의록 공고",
+      "publisher": "횡성군"
+    },
     {
       "url": "https://www.yna.co.kr/view/AKR20261221038000062",
       "title": "횡성군, 내년 1월 전 군민에 민생회복지원금 20만원 지급 추진",
@@ -82,5 +87,5 @@
     }
   ],
   "createdAt": "2026-12-21T15:08:11Z",
-  "updatedAt": "2026-12-21T15:08:11Z"
+  "updatedAt": "2026-12-22T21:40:00Z"
 }
