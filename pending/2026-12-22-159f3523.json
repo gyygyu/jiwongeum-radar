@@ -1,0 +1,29 @@
+{
+  "key": "산업부수출바우처",
+  "detectedAt": "2026-12-22T11:30:45.231Z",
+  "hosts": [
+    "weeklytrade.co.kr",
+    "m-economynews.com",
+    "polinews.co.kr"
+  ],
+  "articles": [
+    {
+      "title": "산업부 수출바우처 참여기업 21일부터 모집",
+      "link": "https://weeklytrade.co.kr/news/view.html?section=1&category=3&item=&no=102851",
+      "host": "weeklytrade.co.kr",
+      "pubDate": "2026-12-20T07:38:00.000Z"
+    },
+    {
+      "title": "산업부, 수출바우처 1천300개사 모집…21일부터 접수",
+      "link": "https://www.m-economynews.com/news/article.html?no=74622",
+      "host": "m-economynews.com",
+      "pubDate": "2026-12-20T04:32:00.000Z"
+    },
+    {
+      "title": "산업부 수출바우처 949억원 투입···지원 확대, 중소기업 수출 성장으...",
+      "link": "https://www.polinews.co.kr/news/articleView.html?idxno=751386",
+      "host": "polinews.co.kr",
+      "pubDate": "2026-12-22T07:07:00.000Z"
+    }
+  ]
+}

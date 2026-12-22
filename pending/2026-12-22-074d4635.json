@@ -1,0 +1,29 @@
+{
+  "key": "원주성장바우처",
+  "detectedAt": "2026-12-22T11:30:45.231Z",
+  "hosts": [
+    "weeklytoday.com",
+    "pressian.com",
+    "news1.kr"
+  ],
+  "articles": [
+    {
+      "title": "[위클리오늘] 원주 성장바우처, 중·고생까지 확대",
+      "link": "http://www.weeklytoday.com/news/articleView.html?idxno=806253",
+      "host": "weeklytoday.com",
+      "pubDate": "2026-12-21T01:50:00.000Z"
+    },
+    {
+      "title": "중·고등학생도 받는다…원주 ‘성장바우처’, 서점·요리학원까지 확대",
+      "link": "https://www.pressian.com/pages/articles/2026122110513619215?utm_source=naver&utm_medium=search",
+      "host": "pressian.com",
+      "pubDate": "2026-12-21T05:49:00.000Z"
+    },
+    {
+      "title": "원주 '성장바우처' 내년 1월 시행…초등 월 5만원·중고생까지 확대",
+      "link": "https://www.news1.kr/local/kangwon/6395375",
+      "host": "news1.kr",
+      "pubDate": "2026-12-22T07:02:00.000Z"
+    }
+  ]
+}
