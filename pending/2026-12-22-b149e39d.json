@@ -1,0 +1,36 @@
+{
+  "key": "삼양그룹수당",
+  "detectedAt": "2026-12-22T03:54:46.617Z",
+  "hosts": [
+    "koreastocknews.com",
+    "finomy.com",
+    "etoday.co.kr",
+    "ibabynews.com"
+  ],
+  "articles": [
+    {
+      "title": "삼양그룹 수당재단, 영케어러 장학금 연 4억5000만원으로",
+      "link": "http://www.koreastocknews.com/news/articleView.html?idxno=123013",
+      "host": "koreastocknews.com",
+      "pubDate": "2026-12-22T02:56:00.000Z"
+    },
+    {
+      "title": "삼양그룹 수당재단, '영케어러' 장학금 50% 확대",
+      "link": "http://www.finomy.com/news/articleView.html?idxno=270651",
+      "host": "finomy.com",
+      "pubDate": "2026-12-22T02:44:00.000Z"
+    },
+    {
+      "title": "삼양그룹 수당재단, 가족돌봄청소년 장학금 4억5000만원으로 확대",
+      "link": "https://www.etoday.co.kr/news/view/2663953",
+      "host": "etoday.co.kr",
+      "pubDate": "2026-12-22T02:14:00.000Z"
+    },
+    {
+      "title": "[청소년뉴스] 삼양그룹 수당재단, 가족돌봄청소년 지원 장학금 4억 5,000...",
+      "link": "https://www.ibabynews.com/news/articleView.html?idxno=158684",
+      "host": "ibabynews.com",
+      "pubDate": "2026-12-22T01:32:00.000Z"
+    }
+  ]
+}

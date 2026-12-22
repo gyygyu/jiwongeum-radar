@@ -1,0 +1,29 @@
+{
+  "key": "태안군출산장려금",
+  "detectedAt": "2026-12-22T03:54:46.617Z",
+  "hosts": [
+    "shinailbo.co.kr",
+    "khan.co.kr",
+    "goodmorningcc.com"
+  ],
+  "articles": [
+    {
+      "title": "태안군, 출산장려금 6배 인상",
+      "link": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5097966",
+      "host": "shinailbo.co.kr",
+      "pubDate": "2026-12-22T03:14:00.000Z"
+    },
+    {
+      "title": "“첫째 낳으면 300만원, 셋째는 1000만원”···태안군, 출산장려금 최...",
+      "link": "https://www.khan.co.kr/article/202612221123001",
+      "host": "khan.co.kr",
+      "pubDate": "2026-12-22T02:23:00.000Z"
+    },
+    {
+      "title": "태안군 출산장려금 최대 6배 인상…셋째 1000만 원",
+      "link": "https://www.goodmorningcc.com/news/articleView.html?idxno=458153",
+      "host": "goodmorningcc.com",
+      "pubDate": "2026-12-22T00:16:00.000Z"
+    }
+  ]
+}
