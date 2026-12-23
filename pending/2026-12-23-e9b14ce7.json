@@ -1,0 +1,29 @@
+{
+  "key": "양식어가재난지원금",
+  "detectedAt": "2026-12-23T05:56:39.156Z",
+  "hosts": [
+    "samdailbo.com",
+    "jibs.co.kr",
+    "newsis.com"
+  ],
+  "articles": [
+    {
+      "title": "제주도 올해 고수온 피해 양식어가 재난지원금 지급",
+      "link": "https://www.samdailbo.com/news/articleView.html?idxno=300285",
+      "host": "samdailbo.com",
+      "pubDate": "2026-12-23T05:32:00.000Z"
+    },
+    {
+      "title": "제주도, 고수온 피해 양식어가 재난지원금 지급",
+      "link": "https://www.jibs.co.kr/news/articles/articlesDetail/69049?feed=na",
+      "host": "jibs.co.kr",
+      "pubDate": "2026-12-23T02:17:00.000Z"
+    },
+    {
+      "title": "제주도, 고수온 피해 양식어가 재난지원금 지급 완료",
+      "link": "https://www.newsis.com/view/NISX20261223_0003920581",
+      "host": "newsis.com",
+      "pubDate": "2026-12-23T00:37:00.000Z"
+    }
+  ]
+}
