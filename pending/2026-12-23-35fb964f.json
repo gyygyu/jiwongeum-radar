@@ -1,0 +1,29 @@
+{
+  "key": "디지털온누리상품권",
+  "detectedAt": "2026-12-23T13:42:04.737Z",
+  "hosts": [
+    "cbci.co.kr",
+    "mediafine.co.kr",
+    "delighti.co.kr"
+  ],
+  "articles": [
+    {
+      "title": "내년 디지털 온누리상품권 5% 할인 구매…전통시장 쓰면 5% 더 돌려받는...",
+      "link": "https://www.cbci.co.kr/news/articleView.html?idxno=638675",
+      "host": "cbci.co.kr",
+      "pubDate": "2026-12-23T05:52:00.000Z"
+    },
+    {
+      "title": "디지털 온누리상품권 내년 할인율 5%로 조정…전통시장 명절 최대 15% 혜...",
+      "link": "https://www.mediafine.co.kr/news/articleView.html?idxno=97315",
+      "host": "mediafine.co.kr",
+      "pubDate": "2026-12-23T04:28:00.000Z"
+    },
+    {
+      "title": "내년 전통시장서 디지털 온누리상품권 쓰면 10% 혜택… 명절엔 최대 15%",
+      "link": "https://www.delighti.co.kr/news/articleView.html?idxno=127291",
+      "host": "delighti.co.kr",
+      "pubDate": "2026-12-23T07:16:00.000Z"
+    }
+  ]
+}
