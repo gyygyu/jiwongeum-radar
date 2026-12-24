@@ -1,0 +1,29 @@
+{
+  "key": "행안부지역사랑상품권",
+  "detectedAt": "2026-12-24T13:53:39.652Z",
+  "hosts": [
+    "megaeconomy.co.kr",
+    "sedaily.com",
+    "breaknews.com"
+  ],
+  "articles": [
+    {
+      "title": "부산시, 행안부 지역사랑상품권 평가 광역 유일 ‘최우수’…특별교부...",
+      "link": "https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065564952028766",
+      "host": "megaeconomy.co.kr",
+      "pubDate": "2026-12-21T22:18:00.000Z"
+    },
+    {
+      "title": "부산시, 행안부 지역사랑상품권 평가 광역 유일 ‘최우수’",
+      "link": "https://www.sedaily.com/article/20129497?ref=naver",
+      "host": "sedaily.com",
+      "pubDate": "2026-12-21T23:13:00.000Z"
+    },
+    {
+      "title": "음성군, 행안부 지역사랑상품권 우수 지자체 선정…특교세 2억5천만원 ...",
+      "link": "http://www.breaknews.com/1263928",
+      "host": "breaknews.com",
+      "pubDate": "2026-12-24T07:54:00.000Z"
+    }
+  ]
+}

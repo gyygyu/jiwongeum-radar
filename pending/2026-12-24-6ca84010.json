@@ -1,0 +1,36 @@
+{
+  "key": "음성군전입지원금",
+  "detectedAt": "2026-12-24T13:53:39.652Z",
+  "hosts": [
+    "gukjenews.com",
+    "ccreview.co.kr",
+    "newsis.com",
+    "breaknews.com"
+  ],
+  "articles": [
+    {
+      "title": "음성군 전입지원금 2027년 개편…대상별 유리한 전입 시기 달라",
+      "link": "https://www.gukjenews.com/news/articleView.html?idxno=3791611",
+      "host": "gukjenews.com",
+      "pubDate": "2026-12-24T00:12:00.000Z"
+    },
+    {
+      "title": "음성군, 전입지원금 2027년 신설·확대 개편",
+      "link": "https://www.ccreview.co.kr/news/articleView.html?idxno=365981",
+      "host": "ccreview.co.kr",
+      "pubDate": "2026-12-24T03:46:00.000Z"
+    },
+    {
+      "title": "음성군 전입지원금 손질…청년 신설·일부 대상 지원 축소",
+      "link": "https://www.newsis.com/view/NISX20261224_0003922424",
+      "host": "newsis.com",
+      "pubDate": "2026-12-24T06:37:00.000Z"
+    },
+    {
+      "title": "음성군, 내년 전입지원금 개편...최대 110만원→40만원 축소",
+      "link": "http://www.breaknews.com/1263926",
+      "host": "breaknews.com",
+      "pubDate": "2026-12-24T07:54:00.000Z"
+    }
+  ]
+}
