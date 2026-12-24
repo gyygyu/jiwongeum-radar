@@ -1,0 +1,29 @@
+{
+  "key": "지역화폐전주사랑상품권",
+  "detectedAt": "2026-12-24T06:15:03.208Z",
+  "hosts": [
+    "news1.kr",
+    "newsis.com",
+    "yna.co.kr"
+  ],
+  "articles": [
+    {
+      "title": "전주시, 지역화폐 '전주사랑상품권' 확대…2000억→2500억 발행",
+      "link": "https://www.news1.kr/local/jeonbuk/6397958",
+      "host": "news1.kr",
+      "pubDate": "2026-12-24T05:02:00.000Z"
+    },
+    {
+      "title": "전주사랑상품권, 내년 2500억 발행…올해보다 500억↑",
+      "link": "https://www.newsis.com/view/NISX20261224_0003922726",
+      "host": "newsis.com",
+      "pubDate": "2026-12-24T02:02:00.000Z"
+    },
+    {
+      "title": "전주사랑상품권 내년 2천500억으로 500억 ↑…월 한도 20만원",
+      "link": "https://www.yna.co.kr/view/AKR20261224055100055?input=1195m",
+      "host": "yna.co.kr",
+      "pubDate": "2026-12-24T01:24:00.000Z"
+    }
+  ]
+}
