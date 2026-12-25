@@ -311,7 +311,7 @@
   "agency": "중소벤처기업부",
   "category": "기업 경영",
   "supportType": "경영",
-  "views": 207383,
+  "views": 207555,
   "deadline": "세부사업별 상이"
  },
  {
@@ -446,7 +446,7 @@
   "agency": "중소벤처기업부",
   "category": "기업 기술",
   "supportType": "기술",
-  "views": 145310,
+  "views": 145362,
   "deadline": "추후 공지"
  },
  {
@@ -522,6 +522,15 @@
   "deadline": "임신·유산(사산)·출산 사실이 확인이 된 날 ~ 분만예정일·출산(유·사산)일로부터 2년까지  ※ 신청 당시 분만예정일이 지난 경우 ‘임신’으로 신청 불가하며, ‘출산 등’으로 확인받아 신청하여야 함"
  },
  {
+  "id": "BIZ-PBLN_000000000128398",
+  "name": "소상공인 경영안정 바우처 지원사업 시행 수정 공고",
+  "agency": "중소벤처기업부",
+  "category": "기업 경영",
+  "supportType": "경영",
+  "views": 123094,
+  "deadline": "예산 소진시까지"
+ },
+ {
   "id": "135200000125",
   "name": "치매 치료관리비 지원",
   "agency": "보건복지부",
@@ -529,15 +538,6 @@
   "supportType": "의료지원·현금",
   "views": 121544,
   "deadline": "상시"
- },
- {
-  "id": "BIZ-PBLN_000000000128398",
-  "name": "소상공인 경영안정 바우처 지원사업 시행 수정 공고",
-  "agency": "중소벤처기업부",
-  "category": "기업 경영",
-  "supportType": "경영",
-  "views": 120430,
-  "deadline": "예산 소진시까지"
  },
  {
   "id": "553000000116",
@@ -626,7 +626,7 @@
   "agency": "중소벤처기업부",
   "category": "기업 창업",
   "supportType": "창업",
-  "views": 101663,
+  "views": 101729,
   "deadline": "추후 공지"
  },
  {
@@ -671,7 +671,7 @@
   "agency": "중소벤처기업부",
   "category": "기업 인력",
   "supportType": "인력",
-  "views": 97954,
+  "views": 98174,
   "deadline": "예산 소진시까지"
  },
  {
@@ -824,7 +824,7 @@
   "agency": "중소벤처기업부",
   "category": "기업 금융",
   "supportType": "금융",
-  "views": 78475,
+  "views": 78837,
   "deadline": "예산 소진시까지"
  },
  {
@@ -887,7 +887,7 @@
   "agency": "중소벤처기업부",
   "category": "기업 내수",
   "supportType": "내수",
-  "views": 72110,
+  "views": 72289,
   "deadline": "세부사업별 상이"
  },
  {
@@ -941,7 +941,7 @@
   "agency": "중소벤처기업부",
   "category": "기업 기술",
   "supportType": "기술",
-  "views": 68798,
+  "views": 68833,
   "deadline": "세부사업별 상이"
  },
  {
@@ -959,7 +959,7 @@
   "agency": "고용노동부",
   "category": "기업 인력",
   "supportType": "인력",
-  "views": 67181,
+  "views": 67271,
   "deadline": "2026-12-31"
  },
  {
@@ -1085,7 +1085,7 @@
   "agency": "중소벤처기업부",
   "category": "기업 수출",
   "supportType": "수출",
-  "views": 62756,
+  "views": 63150,
   "deadline": "세부사업별 상이"
  },
  {
@@ -1094,7 +1094,7 @@
   "agency": "중소벤처기업부",
   "category": "기업 경영",
   "supportType": "경영",
-  "views": 61690,
+  "views": 61815,
   "deadline": "세부사업별 상이"
  },
  {
@@ -1148,7 +1148,7 @@
   "agency": "중소벤처기업부",
   "category": "기업 금융",
   "supportType": "금융",
-  "views": 59182,
+  "views": 59297,
   "deadline": "예산 소진시까지"
  },
  {
@@ -1161,6 +1161,15 @@
   "deadline": "상시"
  },
  {
+  "id": "BIZ-PBLN_000000000120117",
+  "name": "2026년 소상공인 투자연계 지원사업 립스(LIPS) 프로그램 소상공인 모집 공고",
+  "agency": "중소벤처기업부",
+  "category": "기업 금융",
+  "supportType": "금융",
+  "views": 58174,
+  "deadline": "예산 소진시까지"
+ },
+ {
   "id": "VOU000000020",
   "name": "장애인 활동지원",
   "agency": "보건복지부",
@@ -1168,15 +1177,6 @@
   "supportType": "이용권",
   "views": 58153,
   "deadline": "상시"
- },
- {
-  "id": "BIZ-PBLN_000000000120117",
-  "name": "2026년 소상공인 투자연계 지원사업 립스(LIPS) 프로그램 소상공인 모집 공고",
-  "agency": "중소벤처기업부",
-  "category": "기업 금융",
-  "supportType": "금융",
-  "views": 58078,
-  "deadline": "예산 소진시까지"
  },
  {
   "id": "135200000005",
@@ -1202,7 +1202,7 @@
   "agency": "중소벤처기업부",
   "category": "기업 내수",
   "supportType": "내수",
-  "views": 57279,
+  "views": 57324,
   "deadline": "추후 공지"
  },
  {
@@ -1238,7 +1238,7 @@
   "agency": "중소벤처기업부",
   "category": "기업 수출",
   "supportType": "수출",
-  "views": 54348,
+  "views": 54381,
   "deadline": "세부사업별 상이"
  },
  {
@@ -1301,7 +1301,7 @@
   "agency": "중소벤처기업부",
   "category": "기업 인력",
   "supportType": "인력",
-  "views": 53139,
+  "views": 53207,
   "deadline": "예산 소진시까지"
  },
  {
@@ -1328,7 +1328,7 @@
   "agency": "중소벤처기업부",
   "category": "기업 기술",
   "supportType": "기술",
-  "views": 51544,
+  "views": 51702,
   "deadline": "세부사업별 상이"
  },
  {
