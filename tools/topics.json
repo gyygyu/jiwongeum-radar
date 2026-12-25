@@ -311,7 +311,7 @@
   "agency": "중소벤처기업부",
   "category": "기업 경영",
   "supportType": "경영",
-  "views": 207098,
+  "views": 207383,
   "deadline": "세부사업별 상이"
  },
  {
@@ -446,7 +446,7 @@
   "agency": "중소벤처기업부",
   "category": "기업 기술",
   "supportType": "기술",
-  "views": 145210,
+  "views": 145310,
   "deadline": "추후 공지"
  },
  {
@@ -536,7 +536,7 @@
   "agency": "중소벤처기업부",
   "category": "기업 경영",
   "supportType": "경영",
-  "views": 116845,
+  "views": 120430,
   "deadline": "예산 소진시까지"
  },
  {
@@ -626,7 +626,7 @@
   "agency": "중소벤처기업부",
   "category": "기업 창업",
   "supportType": "창업",
-  "views": 101533,
+  "views": 101663,
   "deadline": "추후 공지"
  },
  {
@@ -671,7 +671,7 @@
   "agency": "중소벤처기업부",
   "category": "기업 인력",
   "supportType": "인력",
-  "views": 97489,
+  "views": 97954,
   "deadline": "예산 소진시까지"
  },
  {
@@ -824,7 +824,7 @@
   "agency": "중소벤처기업부",
   "category": "기업 금융",
   "supportType": "금융",
-  "views": 77915,
+  "views": 78475,
   "deadline": "예산 소진시까지"
  },
  {
@@ -887,7 +887,7 @@
   "agency": "중소벤처기업부",
   "category": "기업 내수",
   "supportType": "내수",
-  "views": 71846,
+  "views": 72110,
   "deadline": "세부사업별 상이"
  },
  {
@@ -941,7 +941,7 @@
   "agency": "중소벤처기업부",
   "category": "기업 기술",
   "supportType": "기술",
-  "views": 68733,
+  "views": 68798,
   "deadline": "세부사업별 상이"
  },
  {
@@ -959,7 +959,7 @@
   "agency": "고용노동부",
   "category": "기업 인력",
   "supportType": "인력",
-  "views": 67027,
+  "views": 67181,
   "deadline": "2026-12-31"
  },
  {
@@ -1085,7 +1085,16 @@
   "agency": "중소벤처기업부",
   "category": "기업 수출",
   "supportType": "수출",
-  "views": 61685,
+  "views": 62756,
+  "deadline": "세부사업별 상이"
+ },
+ {
+  "id": "BIZ-PBLN_000000000117676",
+  "name": "2026년 희망리턴패키지 원스톱폐업지원 소상공인 모집 공고",
+  "agency": "중소벤처기업부",
+  "category": "기업 경영",
+  "supportType": "경영",
+  "views": 61690,
   "deadline": "세부사업별 상이"
  },
  {
@@ -1096,15 +1105,6 @@
   "supportType": "현금(융자)",
   "views": 61446,
   "deadline": "상시"
- },
- {
-  "id": "BIZ-PBLN_000000000117676",
-  "name": "2026년 희망리턴패키지 원스톱폐업지원 소상공인 모집 공고",
-  "agency": "중소벤처기업부",
-  "category": "기업 경영",
-  "supportType": "경영",
-  "views": 61420,
-  "deadline": "세부사업별 상이"
  },
  {
   "id": "B55211100001",
@@ -1148,7 +1148,7 @@
   "agency": "중소벤처기업부",
   "category": "기업 금융",
   "supportType": "금융",
-  "views": 58990,
+  "views": 59182,
   "deadline": "예산 소진시까지"
  },
  {
@@ -1170,6 +1170,15 @@
   "deadline": "상시"
  },
  {
+  "id": "BIZ-PBLN_000000000120117",
+  "name": "2026년 소상공인 투자연계 지원사업 립스(LIPS) 프로그램 소상공인 모집 공고",
+  "agency": "중소벤처기업부",
+  "category": "기업 금융",
+  "supportType": "금융",
+  "views": 58078,
+  "deadline": "예산 소진시까지"
+ },
+ {
   "id": "135200000005",
   "name": "임산부 및 영유아 영양플러스",
   "agency": "보건복지부",
@@ -1177,15 +1186,6 @@
   "supportType": "현물",
   "views": 57902,
   "deadline": "자세한 날짜는 보건소에 따라 다를 수 있음"
- },
- {
-  "id": "BIZ-PBLN_000000000120117",
-  "name": "2026년 소상공인 투자연계 지원사업 립스(LIPS) 프로그램 소상공인 모집 공고",
-  "agency": "중소벤처기업부",
-  "category": "기업 금융",
-  "supportType": "금융",
-  "views": 57867,
-  "deadline": "예산 소진시까지"
  },
  {
   "id": "B46001400003",
@@ -1202,7 +1202,7 @@
   "agency": "중소벤처기업부",
   "category": "기업 내수",
   "supportType": "내수",
-  "views": 57207,
+  "views": 57279,
   "deadline": "추후 공지"
  },
  {
@@ -1238,7 +1238,7 @@
   "agency": "중소벤처기업부",
   "category": "기업 수출",
   "supportType": "수출",
-  "views": 54294,
+  "views": 54348,
   "deadline": "세부사업별 상이"
  },
  {
@@ -1301,7 +1301,7 @@
   "agency": "중소벤처기업부",
   "category": "기업 인력",
   "supportType": "인력",
-  "views": 52905,
+  "views": 53139,
   "deadline": "예산 소진시까지"
  },
  {
@@ -1323,6 +1323,15 @@
   "deadline": "접수기관 별 상이"
  },
  {
+  "id": "BIZ-PBLN_000000000127589",
+  "name": "2027년 스마트 제조혁신 지원사업 통합 공고",
+  "agency": "중소벤처기업부",
+  "category": "기업 기술",
+  "supportType": "기술",
+  "views": 51544,
+  "deadline": "세부사업별 상이"
+ },
+ {
   "id": "629000000189",
   "name": "광주상생카드 지원",
   "agency": "전남광주통합특별시",
@@ -1330,15 +1339,6 @@
   "supportType": "기타",
   "views": 51301,
   "deadline": "상시"
- },
- {
-  "id": "BIZ-PBLN_000000000127589",
-  "name": "2027년 스마트 제조혁신 지원사업 통합 공고",
-  "agency": "중소벤처기업부",
-  "category": "기업 기술",
-  "supportType": "기술",
-  "views": 51186,
-  "deadline": "세부사업별 상이"
  },
  {
   "id": "B55271100008",
