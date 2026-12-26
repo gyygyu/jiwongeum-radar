@@ -1,0 +1,29 @@
+{
+  "key": "농가에재난지원금",
+  "detectedAt": "2026-12-26T12:57:27.056Z",
+  "hosts": [
+    "yna.co.kr",
+    "ikbc.co.kr",
+    "viva100.com"
+  ],
+  "articles": [
+    {
+      "title": "나주시, 강우 피해 농가에 재난지원금 5억원 지원",
+      "link": "https://www.yna.co.kr/view/AKR20261224099800054?input=1195m",
+      "host": "yna.co.kr",
+      "pubDate": "2026-12-24T05:14:00.000Z"
+    },
+    {
+      "title": "나주시, 잦은 강우 피해 농가에 재난지원금 5억 원 지원",
+      "link": "https://www.ikbc.co.kr/article/view/kbc202612250014",
+      "host": "ikbc.co.kr",
+      "pubDate": "2026-12-25T00:53:00.000Z"
+    },
+    {
+      "title": "경남도, 시금치·사과 피해 농가에 재난지원금 37억원 지급",
+      "link": "https://www.viva100.com/article/20261226500227",
+      "host": "viva100.com",
+      "pubDate": "2026-12-26T06:24:00.000Z"
+    }
+  ]
+}
