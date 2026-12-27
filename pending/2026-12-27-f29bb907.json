@@ -1,0 +1,43 @@
+{
+  "key": "지방세환급금",
+  "detectedAt": "2026-12-27T08:47:05.294Z",
+  "hosts": [
+    "chungnamilbo.co.kr",
+    "gukjenews.com",
+    "inews365.com",
+    "cctimes.kr",
+    "ggilbo.com"
+  ],
+  "articles": [
+    {
+      "title": "제천시, 2027년 지방세 환급금 민간 앱 서비스 개시 추진",
+      "link": "http://www.chungnamilbo.co.kr/news/articleView.html?idxno=929036",
+      "host": "chungnamilbo.co.kr",
+      "pubDate": "2026-12-27T01:28:00.000Z"
+    },
+    {
+      "title": "제천시, 민간 앱 지방세 환급금 조회·신청 서비스 2027년 도입 추진",
+      "link": "https://www.gukjenews.com/news/articleView.html?idxno=3793529",
+      "host": "gukjenews.com",
+      "pubDate": "2026-12-27T00:04:00.000Z"
+    },
+    {
+      "title": "제천시, 2027년부터 민간 앱 연계 '지방세 환급금 조회·신청 서비스' 도...",
+      "link": "https://www.inews365.com/news/article.html?no=949412",
+      "host": "inews365.com",
+      "pubDate": "2026-12-27T05:30:00.000Z"
+    },
+    {
+      "title": "제천시, 민간 앱으로 지방세 환급금 조회·신청… 2027년 도입 추진",
+      "link": "http://www.cctimes.kr/news/articleView.html?idxno=944258",
+      "host": "cctimes.kr",
+      "pubDate": "2026-12-27T03:32:00.000Z"
+    },
+    {
+      "title": "제천시, 민간 앱 활용한 '지방세 환급금 조회·신청 서비스' 2027년 도입...",
+      "link": "https://www.ggilbo.com/news/articleView.html?idxno=1201716",
+      "host": "ggilbo.com",
+      "pubDate": "2026-12-27T01:51:00.000Z"
+    }
+  ]
+}

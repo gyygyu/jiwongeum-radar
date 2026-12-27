@@ -1,0 +1,29 @@
+{
+  "key": "복지바우처",
+  "detectedAt": "2026-12-27T08:47:05.294Z",
+  "hosts": [
+    "gukjenews.com",
+    "inews365.com",
+    "ccdn.co.kr"
+  ],
+  "articles": [
+    {
+      "title": "745명 뽑는 '월 18만 원' 복지 바우처 나도 대상일까?",
+      "link": "https://www.gukjenews.com/news/articleView.html?idxno=3792990",
+      "host": "gukjenews.com",
+      "pubDate": "2026-12-25T04:14:00.000Z"
+    },
+    {
+      "title": "충주시, 내년 상반기 복지 바우처 730명 모집",
+      "link": "https://www.inews365.com/news/article.html?no=949526",
+      "host": "inews365.com",
+      "pubDate": "2026-12-27T05:14:00.000Z"
+    },
+    {
+      "title": "충주시, '복지 바우처' 730명 모집, 내년 1월 4~12일까지",
+      "link": "https://www.ccdn.co.kr/news/articleView.html?idxno=1119795",
+      "host": "ccdn.co.kr",
+      "pubDate": "2026-12-27T05:14:00.000Z"
+    }
+  ]
+}
