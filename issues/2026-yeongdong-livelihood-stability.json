@@ -1,0 +1,81 @@
+{
+  "slug": "2026-yeongdong-livelihood-stability",
+  "name": "영동군 민생안정지원금",
+  "aliases": [
+    "영동 민생안정지원금",
+    "영동군 2차 민생안정지원금",
+    "영동군 민생지원금",
+    "영동군민생안정지원금"
+  ],
+  "summary": "충북 영동군이 군민 살림을 돕고 지역 소비를 늘리려고 올해 두 번째로 모든 군민에게 나눠 준 지원금이다. 2026년 7월 1일부터 신청일까지 영동군에 주민등록을 계속 둔 군민과 요건을 갖춘 영주권자·결혼이민자가 한 사람당 30만원을 받았다. 지원금은 9월부터 레인보우영동페이 카드·모바일이나 정책수당 선불카드로 지급됐고 신청은 이미 끝났다. 12월 31일까지 군 안의 레인보우영동페이 가맹점에서 쓰지 않으면 남은 금액은 자동으로 없어진다.",
+  "stage": "confirmed",
+  "hidden": false,
+  "agency": "영동군",
+  "region": {
+    "sido": "충북",
+    "sigungu": "영동군"
+  },
+  "targetGroup": "personal",
+  "target": "2026년 7월 1일부터 신청일까지 영동군에 계속 주민등록을 둔 군민과 지급 요건을 충족한 영주권자·결혼이민자",
+  "amount": "1인당 30만원 (레인보우영동페이 또는 정책수당 선불카드)",
+  "applyStart": null,
+  "applyEnd": null,
+  "applyMethod": null,
+  "ageMin": null,
+  "ageMax": null,
+  "gov24Id": null,
+  "applyUrl": null,
+  "evidence": {
+    "agency": [
+      {
+        "source": 0,
+        "quote": "충북 영동군은 민생안정지원금 사용기한이 31일로 다가옴에 따라"
+      }
+    ],
+    "target": [
+      {
+        "source": 0,
+        "quote": "올해 7월 1일부터 신청일까지 영동군에 계속 주민등록을 둔 군민과 지급 요건을 충족한 영주권자·결혼이민자가 지급 대상이었다."
+      }
+    ],
+    "amount": [
+      {
+        "source": 1,
+        "quote": "영동군이 군민 1인당 30만 원씩 지급한 민생안정지원금의 사용기한이 오는 31일 종료된다."
+      }
+    ]
+  },
+  "req": {
+    "clauses": [],
+    "income": []
+  },
+  "sources": [
+    {
+      "url": "http://www.chungnamilbo.co.kr/news/articleView.html?idxno=929065",
+      "title": "오는 31일 사용기한 종료... 영동군 민생안정지원금 서둘러 사용하세요",
+      "publisher": "충남일보"
+    },
+    {
+      "url": "https://www.inews365.com/news/article.html?no=949426",
+      "title": "영동군 민생안정지원금 4억 원 미사용… 31일 지나면 자동 소멸",
+      "publisher": "충북일보"
+    },
+    {
+      "url": "https://m.anewsa.com/article_sub3.php?number=3179256",
+      "title": "영동군, 130억 원 규모 민생안정지원금 예산 확정",
+      "publisher": "아시아뉴스통신"
+    },
+    {
+      "url": "https://www.ytn.co.kr/_ln/0115_202608041113008978",
+      "title": "충북 영동군, 지역민에게 민생지원금 30만 원 지급",
+      "publisher": "YTN"
+    },
+    {
+      "url": "https://www.ggilbo.com/news/articleView.html?idxno=1201735",
+      "title": "영동군, 민생안정지원금 오는 31일 사용기한 종료 ··· “서둘러 사용하세요!”",
+      "publisher": "금강일보"
+    }
+  ],
+  "createdAt": "2026-12-27T08:49:02Z",
+  "updatedAt": "2026-12-27T08:49:02Z"
+}
