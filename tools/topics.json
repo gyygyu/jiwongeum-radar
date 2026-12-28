@@ -297,6 +297,15 @@
   "deadline": "채용행사와 프로그램의 종류 및 일정 등은 고용센터마다 상이하므로 고용24에서 일정 및 신청시기 등 직접 확인"
  },
  {
+  "id": "BIZ-PBLN_000000000117016",
+  "name": "2026년 중소벤처기업부 소상공인 지원사업 통합 공고",
+  "agency": "중소벤처기업부",
+  "category": "기업 경영",
+  "supportType": "경영",
+  "views": 208488,
+  "deadline": "세부사업별 상이"
+ },
+ {
   "id": "161300000099",
   "name": "청년월세 지원",
   "agency": "국토교통부",
@@ -304,15 +313,6 @@
   "supportType": "현금",
   "views": 208317,
   "deadline": "2026년 상반기"
- },
- {
-  "id": "BIZ-PBLN_000000000117016",
-  "name": "2026년 중소벤처기업부 소상공인 지원사업 통합 공고",
-  "agency": "중소벤처기업부",
-  "category": "기업 경영",
-  "supportType": "경영",
-  "views": 208305,
-  "deadline": "세부사업별 상이"
  },
  {
   "id": "SSE000000170",
@@ -446,7 +446,7 @@
   "agency": "중소벤처기업부",
   "category": "기업 기술",
   "supportType": "기술",
-  "views": 145615,
+  "views": 145656,
   "deadline": "추후 공지"
  },
  {
@@ -495,6 +495,15 @@
   "deadline": "상시"
  },
  {
+  "id": "BIZ-PBLN_000000000128398",
+  "name": "소상공인 경영안정 바우처 지원사업 시행 수정 공고",
+  "agency": "중소벤처기업부",
+  "category": "기업 경영",
+  "supportType": "경영",
+  "views": 137195,
+  "deadline": "예산 소진시까지"
+ },
+ {
   "id": "628000000139",
   "name": "지역사랑상품권(인천사랑상품권)",
   "agency": "인천광역시",
@@ -502,15 +511,6 @@
   "supportType": "이용권",
   "views": 136771,
   "deadline": "상시"
- },
- {
-  "id": "BIZ-PBLN_000000000128398",
-  "name": "소상공인 경영안정 바우처 지원사업 시행 수정 공고",
-  "agency": "중소벤처기업부",
-  "category": "기업 경영",
-  "supportType": "경영",
-  "views": 133558,
-  "deadline": "예산 소진시까지"
  },
  {
   "id": "GKE000000070",
@@ -626,7 +626,7 @@
   "agency": "중소벤처기업부",
   "category": "기업 창업",
   "supportType": "창업",
-  "views": 102112,
+  "views": 102183,
   "deadline": "추후 공지"
  },
  {
@@ -653,7 +653,7 @@
   "agency": "중소벤처기업부",
   "category": "기업 인력",
   "supportType": "인력",
-  "views": 99308,
+  "views": 99571,
   "deadline": "예산 소진시까지"
  },
  {
@@ -806,7 +806,7 @@
   "agency": "중소벤처기업부",
   "category": "기업 금융",
   "supportType": "금융",
-  "views": 80403,
+  "views": 80834,
   "deadline": "예산 소진시까지"
  },
  {
@@ -887,7 +887,7 @@
   "agency": "중소벤처기업부",
   "category": "기업 내수",
   "supportType": "내수",
-  "views": 73008,
+  "views": 73199,
   "deadline": "세부사업별 상이"
  },
  {
@@ -941,7 +941,7 @@
   "agency": "중소벤처기업부",
   "category": "기업 기술",
   "supportType": "기술",
-  "views": 68996,
+  "views": 69032,
   "deadline": "세부사업별 상이"
  },
  {
@@ -950,7 +950,7 @@
   "agency": "고용노동부",
   "category": "기업 인력",
   "supportType": "인력",
-  "views": 67636,
+  "views": 67739,
   "deadline": "2026-12-31"
  },
  {
@@ -999,6 +999,15 @@
   "deadline": "검진대상자로 통보받은 당해 연도 내"
  },
  {
+  "id": "BIZ-PBLN_000000000128349",
+  "name": "2027년 중소기업 수출지원사업 통합공고",
+  "agency": "중소벤처기업부",
+  "category": "기업 수출",
+  "supportType": "수출",
+  "views": 65817,
+  "deadline": "세부사업별 상이"
+ },
+ {
   "id": "137100000236",
   "name": "통합문화이용권(문화누리카드)",
   "agency": "문화체육관광부",
@@ -1006,15 +1015,6 @@
   "supportType": "문화/여가지원·이용권",
   "views": 65601,
   "deadline": "2026-11-30"
- },
- {
-  "id": "BIZ-PBLN_000000000128349",
-  "name": "2027년 중소기업 수출지원사업 통합공고",
-  "agency": "중소벤처기업부",
-  "category": "기업 수출",
-  "supportType": "수출",
-  "views": 65401,
-  "deadline": "세부사업별 상이"
  },
  {
   "id": "149200005001",
@@ -1094,7 +1094,7 @@
   "agency": "중소벤처기업부",
   "category": "기업 경영",
   "supportType": "경영",
-  "views": 62518,
+  "views": 62659,
   "deadline": "세부사업별 상이"
  },
  {
@@ -1139,7 +1139,7 @@
   "agency": "중소벤처기업부",
   "category": "기업 금융",
   "supportType": "금융",
-  "views": 59757,
+  "views": 59897,
   "deadline": "예산 소진시까지"
  },
  {
@@ -1157,7 +1157,7 @@
   "agency": "중소벤처기업부",
   "category": "기업 금융",
   "supportType": "금융",
-  "views": 58650,
+  "views": 58777,
   "deadline": "예산 소진시까지"
  },
  {
@@ -1202,7 +1202,7 @@
   "agency": "중소벤처기업부",
   "category": "기업 내수",
   "supportType": "내수",
-  "views": 57539,
+  "views": 57581,
   "deadline": "추후 공지"
  },
  {
@@ -1238,7 +1238,7 @@
   "agency": "중소벤처기업부",
   "category": "기업 수출",
   "supportType": "수출",
-  "views": 54551,
+  "views": 54582,
   "deadline": "세부사업별 상이"
  },
  {
@@ -1247,7 +1247,7 @@
   "agency": "중소벤처기업부",
   "category": "기업 인력",
   "supportType": "인력",
-  "views": 53630,
+  "views": 53704,
   "deadline": "예산 소진시까지"
  },
  {
@@ -1310,7 +1310,7 @@
   "agency": "중소벤처기업부",
   "category": "기업 기술",
   "supportType": "기술",
-  "views": 52544,
+  "views": 52683,
   "deadline": "세부사업별 상이"
  },
  {
@@ -1332,21 +1332,21 @@
   "deadline": "접수기관 별 상이"
  },
  {
-  "id": "BIZ-PBLN_000000000120474",
-  "name": "2026년 판판셀러 지원사업 온라인쇼핑몰 통합관리시스템 모집 공고",
-  "agency": "중소벤처기업부",
-  "category": "기업 내수",
-  "supportType": "내수",
-  "views": 51371,
-  "deadline": "2026-12-27"
- },
- {
   "id": "629000000189",
   "name": "광주상생카드 지원",
   "agency": "전남광주통합특별시",
   "category": "행정·안전",
   "supportType": "기타",
   "views": 51301,
+  "deadline": "상시"
+ },
+ {
+  "id": "B55271100008",
+  "name": "건설근로자 퇴직공제금 지급",
+  "agency": "건설근로자공제회",
+  "category": "생활안정",
+  "supportType": "현금",
+  "views": 50717,
   "deadline": "상시"
  }
 ]
