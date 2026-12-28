@@ -1,0 +1,36 @@
+{
+  "key": "풀린다해약환급금",
+  "detectedAt": "2026-12-28T08:03:53.362Z",
+  "hosts": [
+    "newsfc.co.kr",
+    "fnnews.com",
+    "edaily.co.kr",
+    "news1.kr"
+  ],
+  "articles": [
+    {
+      "title": "보험사 묶인 돈 39조 풀린다…해약환급금 적립 기준 완화",
+      "link": "http://www.newsfc.co.kr/news/articleView.html?idxno=83484",
+      "host": "newsfc.co.kr",
+      "pubDate": "2026-12-28T07:04:00.000Z"
+    },
+    {
+      "title": "보험사 배당 빗장 풀린다…해약환급금준비금 39조원 감소",
+      "link": "https://www.fnnews.com/news/202612281431140768",
+      "host": "fnnews.com",
+      "pubDate": "2026-12-28T06:05:00.000Z"
+    },
+    {
+      "title": "보험사 묶인 돈 39조 풀린다…해약환급금 적립 기준 완화",
+      "link": "https://www.edaily.co.kr/News/Read?newsId=03037286645683112&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+      "host": "edaily.co.kr",
+      "pubDate": "2026-12-28T05:02:00.000Z"
+    },
+    {
+      "title": "보험사 배당 빗장 풀린다…해약환급금준비금 39조 줄이고 수수료 규제 ...",
+      "link": "https://www.news1.kr/finance/insurance-card/6400285",
+      "host": "news1.kr",
+      "pubDate": "2026-12-28T05:00:00.000Z"
+    }
+  ]
+}
