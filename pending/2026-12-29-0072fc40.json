@@ -1,0 +1,50 @@
+{
+  "key": "청년신혼부부정착장려금",
+  "detectedAt": "2026-12-29T02:23:45.073Z",
+  "hosts": [
+    "newstnt.com",
+    "ggilbo.com",
+    "yna.co.kr",
+    "news1.kr",
+    "news.mbccb.co.kr",
+    "gukjenews.com"
+  ],
+  "articles": [
+    {
+      "title": "괴산군, 청년신혼부부 정착장려금 지원 대상 확대",
+      "link": "https://www.newstnt.com/news/articleView.html?idxno=736162",
+      "host": "newstnt.com",
+      "pubDate": "2026-12-29T01:44:00.000Z"
+    },
+    {
+      "title": "괴산군, 청년신혼부부 정착장려금 외국인까지 확대",
+      "link": "https://www.ggilbo.com/news/articleView.html?idxno=1202161",
+      "host": "ggilbo.com",
+      "pubDate": "2026-12-29T01:44:00.000Z"
+    },
+    {
+      "title": "괴산군 \"배우자가 외국인이어도 청년신혼부부 정착장려금 지원\"",
+      "link": "https://www.yna.co.kr/view/AKR20261229058300064?input=1195m",
+      "host": "yna.co.kr",
+      "pubDate": "2026-12-29T01:25:00.000Z"
+    },
+    {
+      "title": "괴산군 청년신혼부부 정착장려금 지원 확대…외국인 배우자 등 추가",
+      "link": "https://www.news1.kr/local/sejong-chungbuk/6401219",
+      "host": "news1.kr",
+      "pubDate": "2026-12-29T00:49:00.000Z"
+    },
+    {
+      "title": "괴산군, 청년 신혼부부 정착장려금 확대..외국인 배우자도 지원",
+      "link": "http://news.mbccb.co.kr/home/sub.php?menukey=61&mod=view&RECEIVE_DATE=20261229&SEQUENCE=0103",
+      "host": "news.mbccb.co.kr",
+      "pubDate": "2026-12-29T02:22:00.000Z"
+    },
+    {
+      "title": "괴산군, 신혼부부 정착장려금 외국인 배우자까지 확대",
+      "link": "https://www.gukjenews.com/news/articleView.html?idxno=3795068",
+      "host": "gukjenews.com",
+      "pubDate": "2026-12-29T00:00:00.000Z"
+    }
+  ]
+}

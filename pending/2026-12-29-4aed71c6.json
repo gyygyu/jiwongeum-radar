@@ -1,0 +1,29 @@
+{
+  "key": "건보공단건강생활실천지원금",
+  "detectedAt": "2026-12-29T02:23:45.073Z",
+  "hosts": [
+    "lawissue.co.kr",
+    "bokuennews.com",
+    "cstimes.com"
+  ],
+  "articles": [
+    {
+      "title": "건보공단, 건강생활실천지원금제 '예방형' 참여지역 50개→100개로 확대",
+      "link": "https://www.lawissue.co.kr/view.php?ud=202612281944214216f34b3b3f63_12",
+      "host": "lawissue.co.kr",
+      "pubDate": "2026-12-28T10:46:00.000Z"
+    },
+    {
+      "title": "건보공단, 건강생활실천지원금제 '예방형' 지역 2배 확대",
+      "link": "http://www.bokuennews.com/news/article.html?no=289336",
+      "host": "bokuennews.com",
+      "pubDate": "2026-12-28T09:42:00.000Z"
+    },
+    {
+      "title": "건보공단, 건강생활실천지원금제 '예방형' 100개 지역으로 확대",
+      "link": "https://www.cstimes.com/news/articleView.html?idxno=733572",
+      "host": "cstimes.com",
+      "pubDate": "2026-12-28T22:26:00.000Z"
+    }
+  ]
+}

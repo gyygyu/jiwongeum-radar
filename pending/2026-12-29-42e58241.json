@@ -1,0 +1,36 @@
+{
+  "key": "숨은환급금",
+  "detectedAt": "2026-12-29T02:23:45.073Z",
+  "hosts": [
+    "news.bbsi.co.kr",
+    "mk.co.kr",
+    "tjb.co.kr",
+    "yna.co.kr"
+  ],
+  "articles": [
+    {
+      "title": "숨은 환급금 조회부터 출산지원금 자동신청까지…새해 알뜰혜택 3선",
+      "link": "https://news.bbsi.co.kr/news/articleView.html?idxno=4127618",
+      "host": "news.bbsi.co.kr",
+      "pubDate": "2026-12-29T02:14:00.000Z"
+    },
+    {
+      "title": "숨은 환급금 찾고 출산지원금 자동신청…새해 알뜰혜택 받아볼까",
+      "link": "https://www.mk.co.kr/article/12244923",
+      "host": "mk.co.kr",
+      "pubDate": "2026-12-29T02:08:00.000Z"
+    },
+    {
+      "title": "숨은 환급금 찾고 출산지원금 자동 신청...새해 알뜰혜택 3선",
+      "link": "https://www.tjb.co.kr/news05/bodo/view/id/107762",
+      "host": "tjb.co.kr",
+      "pubDate": "2026-12-29T02:04:00.000Z"
+    },
+    {
+      "title": "숨은 환급금 찾고 출산지원금 자동 신청…새해 알뜰혜택 3선",
+      "link": "https://www.yna.co.kr/view/AKR20261228107800530?input=1195m",
+      "host": "yna.co.kr",
+      "pubDate": "2026-12-29T01:00:00.000Z"
+    }
+  ]
+}
