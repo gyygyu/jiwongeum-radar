@@ -1,0 +1,29 @@
+{
+  "key": "임실군농식품바우처",
+  "detectedAt": "2026-12-30T16:03:42.137Z",
+  "hosts": [
+    "news.mtn.co.kr",
+    "gukjenews.com",
+    "newstnt.com"
+  ],
+  "articles": [
+    {
+      "title": "[영상] 임실군 농식품바우처 지원 확대...지원금 25% 상향",
+      "link": "https://news.mtn.co.kr/article/2026123015335686720",
+      "host": "news.mtn.co.kr",
+      "pubDate": "2026-12-30T06:38:00.000Z"
+    },
+    {
+      "title": "임실군 농식품바우처, 1인 가구 월 5만원…구매 품목 확대",
+      "link": "https://www.gukjenews.com/news/articleView.html?idxno=3796916",
+      "host": "gukjenews.com",
+      "pubDate": "2026-12-30T08:48:00.000Z"
+    },
+    {
+      "title": "임실군, 농식품바우처 지원 좋아졌다... 수산물 구매 가능",
+      "link": "https://www.newstnt.com/news/articleView.html?idxno=736552",
+      "host": "newstnt.com",
+      "pubDate": "2026-12-30T15:28:00.000Z"
+    }
+  ]
+}

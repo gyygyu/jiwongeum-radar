@@ -302,7 +302,7 @@
   "agency": "중소벤처기업부",
   "category": "기업 경영",
   "supportType": "경영",
-  "views": 209505,
+  "views": 209713,
   "deadline": "세부사업별 상이"
  },
  {
@@ -423,6 +423,15 @@
   "deadline": "매년 수혜자 선정을 위해 5월초~6월중 약 1.5개월간 지정된 접수처에서 신청접수 실시(※ 자세한 내용은 홈페이지(www.at4u.or.kr) 참조)"
  },
  {
+  "id": "BIZ-PBLN_000000000128398",
+  "name": "소상공인 경영안정 바우처 지원사업 시행 수정 공고",
+  "agency": "중소벤처기업부",
+  "category": "기업 경영",
+  "supportType": "경영",
+  "views": 157159,
+  "deadline": "예산 소진시까지"
+ },
+ {
   "id": "149200000041",
   "name": "중장년내일센터",
   "agency": "고용노동부",
@@ -430,15 +439,6 @@
   "supportType": "서비스(일자리)",
   "views": 155508,
   "deadline": "중장년내일센터 서비스담당자 확인필요"
- },
- {
-  "id": "BIZ-PBLN_000000000128398",
-  "name": "소상공인 경영안정 바우처 지원사업 시행 수정 공고",
-  "agency": "중소벤처기업부",
-  "category": "기업 경영",
-  "supportType": "경영",
-  "views": 154251,
-  "deadline": "예산 소진시까지"
  },
  {
   "id": "999000000044",
@@ -455,7 +455,7 @@
   "agency": "중소벤처기업부",
   "category": "기업 기술",
   "supportType": "기술",
-  "views": 146101,
+  "views": 146213,
   "deadline": "추후 공지"
  },
  {
@@ -617,7 +617,7 @@
   "agency": "중소벤처기업부",
   "category": "기업 창업",
   "supportType": "창업",
-  "views": 102661,
+  "views": 102816,
   "deadline": "추후 공지"
  },
  {
@@ -635,7 +635,7 @@
   "agency": "중소벤처기업부",
   "category": "기업 인력",
   "supportType": "인력",
-  "views": 101639,
+  "views": 102311,
   "deadline": "예산 소진시까지"
  },
  {
@@ -788,7 +788,7 @@
   "agency": "중소벤처기업부",
   "category": "기업 금융",
   "supportType": "금융",
-  "views": 83146,
+  "views": 83518,
   "deadline": "예산 소진시까지"
  },
  {
@@ -837,6 +837,15 @@
   "deadline": "2026-03-31"
  },
  {
+  "id": "BIZ-PBLN_000000000119739",
+  "name": "2026년 소상공인 온라인판로 지원사업 참여기업 모집공고",
+  "agency": "중소벤처기업부",
+  "category": "기업 내수",
+  "supportType": "내수",
+  "views": 74535,
+  "deadline": "세부사업별 상이"
+ },
+ {
   "id": "135200005015",
   "name": "첫만남이용권 지원",
   "agency": "보건복지부",
@@ -844,15 +853,6 @@
   "supportType": "이용권·현금",
   "views": 74356,
   "deadline": "상시"
- },
- {
-  "id": "BIZ-PBLN_000000000119739",
-  "name": "2026년 소상공인 온라인판로 지원사업 참여기업 모집공고",
-  "agency": "중소벤처기업부",
-  "category": "기업 내수",
-  "supportType": "내수",
-  "views": 74268,
-  "deadline": "세부사업별 상이"
  },
  {
   "id": "SD0000007429",
@@ -900,6 +900,15 @@
   "deadline": "상시"
  },
  {
+  "id": "BIZ-PBLN_000000000128349",
+  "name": "2027년 중소기업 수출지원사업 통합공고",
+  "agency": "중소벤처기업부",
+  "category": "기업 수출",
+  "supportType": "수출",
+  "views": 71372,
+  "deadline": "세부사업별 상이"
+ },
+ {
   "id": "423000000362",
   "name": "아이돌봄 서비스",
   "agency": "성평등가족부",
@@ -907,15 +916,6 @@
   "supportType": "서비스(돌봄)",
   "views": 71048,
   "deadline": "상시"
- },
- {
-  "id": "BIZ-PBLN_000000000128349",
-  "name": "2027년 중소기업 수출지원사업 통합공고",
-  "agency": "중소벤처기업부",
-  "category": "기업 수출",
-  "supportType": "수출",
-  "views": 70355,
-  "deadline": "세부사업별 상이"
  },
  {
   "id": "149200000063",
@@ -941,7 +941,7 @@
   "agency": "중소벤처기업부",
   "category": "기업 기술",
   "supportType": "기술",
-  "views": 69262,
+  "views": 69337,
   "deadline": "세부사업별 상이"
  },
  {
@@ -950,7 +950,7 @@
   "agency": "고용노동부",
   "category": "기업 인력",
   "supportType": "인력",
-  "views": 68399,
+  "views": 68597,
   "deadline": "2026-12-31"
  },
  {
@@ -1062,6 +1062,15 @@
   "deadline": "설,추석 명절기간"
  },
  {
+  "id": "BIZ-PBLN_000000000117676",
+  "name": "2026년 희망리턴패키지 원스톱폐업지원 소상공인 모집 공고",
+  "agency": "중소벤처기업부",
+  "category": "기업 경영",
+  "supportType": "경영",
+  "views": 63991,
+  "deadline": "세부사업별 상이"
+ },
+ {
   "id": "641000000192",
   "name": "경기도 청년 노동자 통장",
   "agency": "경기도",
@@ -1069,15 +1078,6 @@
   "supportType": "현금",
   "views": 63843,
   "deadline": "공고 시 별도 안내"
- },
- {
-  "id": "BIZ-PBLN_000000000117676",
-  "name": "2026년 희망리턴패키지 원스톱폐업지원 소상공인 모집 공고",
-  "agency": "중소벤처기업부",
-  "category": "기업 경영",
-  "supportType": "경영",
-  "views": 63713,
-  "deadline": "세부사업별 상이"
  },
  {
   "id": "137100000006",
@@ -1112,7 +1112,7 @@
   "agency": "중소벤처기업부",
   "category": "기업 금융",
   "supportType": "금융",
-  "views": 60597,
+  "views": 60749,
   "deadline": "예산 소진시까지"
  },
  {
@@ -1134,6 +1134,15 @@
   "deadline": "개별공고에 따라 신청"
  },
  {
+  "id": "BIZ-PBLN_000000000120117",
+  "name": "2026년 소상공인 투자연계 지원사업 립스(LIPS) 프로그램 소상공인 모집 공고",
+  "agency": "중소벤처기업부",
+  "category": "기업 금융",
+  "supportType": "금융",
+  "views": 59696,
+  "deadline": "예산 소진시까지"
+ },
+ {
   "id": "B27000100005",
   "name": "무료 법률상담 서비스(국민)",
   "agency": "대한법률구조공단",
@@ -1141,15 +1150,6 @@
   "supportType": "기타(상담)",
   "views": 59549,
   "deadline": "상시"
- },
- {
-  "id": "BIZ-PBLN_000000000120117",
-  "name": "2026년 소상공인 투자연계 지원사업 립스(LIPS) 프로그램 소상공인 모집 공고",
-  "agency": "중소벤처기업부",
-  "category": "기업 금융",
-  "supportType": "금융",
-  "views": 59495,
-  "deadline": "예산 소진시까지"
  },
  {
   "id": "WLU000000020",
@@ -1175,7 +1175,7 @@
   "agency": "중소벤처기업부",
   "category": "기업 내수",
   "supportType": "내수",
-  "views": 57939,
+  "views": 58031,
   "deadline": "추후 공지"
  },
  {
@@ -1229,7 +1229,16 @@
   "agency": "중소벤처기업부",
   "category": "기업 수출",
   "supportType": "수출",
-  "views": 54786,
+  "views": 54852,
+  "deadline": "세부사업별 상이"
+ },
+ {
+  "id": "BIZ-PBLN_000000000127589",
+  "name": "2027년 스마트 제조혁신 지원사업 통합 공고",
+  "agency": "중소벤처기업부",
+  "category": "기업 기술",
+  "supportType": "기술",
+  "views": 54814,
   "deadline": "세부사업별 상이"
  },
  {
@@ -1238,17 +1247,8 @@
   "agency": "중소벤처기업부",
   "category": "기업 인력",
   "supportType": "인력",
-  "views": 54377,
+  "views": 54557,
   "deadline": "예산 소진시까지"
- },
- {
-  "id": "BIZ-PBLN_000000000127589",
-  "name": "2027년 스마트 제조혁신 지원사업 통합 공고",
-  "agency": "중소벤처기업부",
-  "category": "기업 기술",
-  "supportType": "기술",
-  "views": 54311,
-  "deadline": "세부사업별 상이"
  },
  {
   "id": "WII000001320",
@@ -1332,21 +1332,21 @@
   "deadline": "상시"
  },
  {
+  "id": "BIZ-PBLN_000000000128288",
+  "name": "2027년 신성장 분야 혁신기업 육성  참여기업 모집 공고",
+  "agency": "중소벤처기업부",
+  "category": "기업 경영",
+  "supportType": "경영",
+  "views": 51220,
+  "deadline": "2026-12-30"
+ },
+ {
   "id": "BIZ-PBLN_000000000118209",
   "name": "2026년 중소기업 연구인력지원사업 공고",
   "agency": "중소벤처기업부",
   "category": "기업 인력",
   "supportType": "인력",
-  "views": 50801,
+  "views": 50933,
   "deadline": "세부사업별 상이"
- },
- {
-  "id": "B55271100008",
-  "name": "건설근로자 퇴직공제금 지급",
-  "agency": "건설근로자공제회",
-  "category": "생활안정",
-  "supportType": "현금",
-  "views": 50717,
-  "deadline": "상시"
  }
 ]
