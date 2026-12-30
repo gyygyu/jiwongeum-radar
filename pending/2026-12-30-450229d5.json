@@ -1,0 +1,29 @@
+{
+  "key": "구미형온누리페이백",
+  "detectedAt": "2026-12-30T07:53:26.863Z",
+  "hosts": [
+    "kbmaeil.com",
+    "hidomin.com",
+    "news1.kr"
+  ],
+  "articles": [
+    {
+      "title": "구미형 온누리페이백 종료…환급금 6억3000만원, 소비 39억원 유발",
+      "link": "https://www.kbmaeil.com/article/20261230500287",
+      "host": "kbmaeil.com",
+      "pubDate": "2026-12-30T04:48:00.000Z"
+    },
+    {
+      "title": "구미형 온누리페이백 성료…6억3000만원 전액 환급",
+      "link": "https://www.hidomin.com/news/articleView.html?idxno=735985",
+      "host": "hidomin.com",
+      "pubDate": "2026-12-30T02:16:00.000Z"
+    },
+    {
+      "title": "6억 지원이 39억 소비 견인…구미형 온누리페이백 6배 효과",
+      "link": "https://www.news1.kr/local/daegu-gyeongbuk/6402838",
+      "host": "news1.kr",
+      "pubDate": "2026-12-30T01:56:00.000Z"
+    }
+  ]
+}
