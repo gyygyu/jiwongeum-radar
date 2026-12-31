@@ -1,0 +1,29 @@
+{
+  "key": "프리랜서도육아수당",
+  "detectedAt": "2026-12-31T10:46:42.080Z",
+  "hosts": [
+    "joongang.co.kr",
+    "yna.co.kr",
+    "newstree.kr"
+  ],
+  "articles": [
+    {
+      "title": "새해 혼인신고 부부에 100만원…프리랜서도 육아수당 150만원",
+      "link": "https://www.joongang.co.kr/article/25492357",
+      "host": "joongang.co.kr",
+      "pubDate": "2026-12-31T01:01:00.000Z"
+    },
+    {
+      "title": "[새해 달라지는 것] 자영업자·프리랜서도 육아수당…고용보험 개편",
+      "link": "https://www.yna.co.kr/view/AKR20261230126500530?input=1195m",
+      "host": "yna.co.kr",
+      "pubDate": "2026-12-31T01:00:00.000Z"
+    },
+    {
+      "title": "새해부터는②…프리랜서도 육아수당·음주운전 동승자도 처벌",
+      "link": "https://www.newstree.kr/article/view/ntr202612310013",
+      "host": "newstree.kr",
+      "pubDate": "2026-12-31T05:22:00.000Z"
+    }
+  ]
+}
