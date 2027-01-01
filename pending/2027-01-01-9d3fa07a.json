@@ -1,0 +1,36 @@
+{
+  "key": "자진반납지원금",
+  "detectedAt": "2027-01-01T08:12:38.606Z",
+  "hosts": [
+    "nongmin.com",
+    "newsis.com",
+    "newspim.com",
+    "kookje.co.kr"
+  ],
+  "articles": [
+    {
+      "title": "경남 거창군, 고령운전자 면허 자진반납 지원금 최대 60만원",
+      "link": "https://www.nongmin.com/article/20261231500412",
+      "host": "nongmin.com",
+      "pubDate": "2027-01-01T03:01:00.000Z"
+    },
+    {
+      "title": "거창군, 65세 이상 운전면허 반납 지원금 최대 60만원",
+      "link": "https://www.newsis.com/view/NISX20261231_0003931490",
+      "host": "newsis.com",
+      "pubDate": "2026-12-31T06:26:00.000Z"
+    },
+    {
+      "title": "거창군, 고령운전자 면허 반납 지원금 최대 60만 원 상당 확대",
+      "link": "https://www.newspim.com/news/view/20261231000683",
+      "host": "newspim.com",
+      "pubDate": "2026-12-31T06:11:00.000Z"
+    },
+    {
+      "title": "거창군, 고령운전자 면허 반납 지원금 최대 60만 원으로 확대",
+      "link": "http://www.kookje.co.kr/news2011/asp/newsbody.asp?code=0300&key=20270101.99099000008",
+      "host": "kookje.co.kr",
+      "pubDate": "2027-01-01T01:36:00.000Z"
+    }
+  ]
+}
