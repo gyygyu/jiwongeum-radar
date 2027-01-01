@@ -1,0 +1,49 @@
+{
+  "batch": "20270101T0028-01",
+  "results": [
+    { "id": "628000000735", "hash": "14e343b2414b", "clauses": [
+      { "any": ["pregnant"], "quote": "신청대상 : 임산부" }
+    ] },
+    { "id": "650000001101", "hash": "3c82c6ca66f5", "clauses": [
+      { "any": ["student", "parent"], "quote": "12세 이하(초등학생) 중 중위소득 120% 이하 가구의 아동" }
+    ], "income": [
+      { "any": [{ "kind": "median", "pct": 120 }], "quote": "중위소득 120% 이하 가구" }
+    ] },
+    { "id": "403000000105", "hash": "fd5ec7d2e8c9", "clauses": [
+      { "any": ["pregnant"], "quote": "부 또는 모가 자녀를 시에 출생신고하면서 동일세대원이 되는 경우" }
+    ] },
+    { "id": "403000000130", "hash": "c17df53a3b9b", "clauses": [
+      { "any": ["pregnant"], "quote": "의왕시에 주민등록이 된 임신부" }
+    ] },
+    { "id": "403000000151", "hash": "df50704a13f1", "clauses": [
+      { "any": ["pregnant"], "quote": "산모 1인당 현금 50만원 지원" }
+    ] },
+    { "id": "402000000122", "hash": "79a97b0845a4", "clauses": [
+      { "any": ["student", "parent"], "quote": "군포시 주민등록이 되어 있는 초,중,고등학생" },
+      { "any": ["basic", "singleparent"], "quote": "국민기초생활수급자, 차상위계층, 한부모가족" }
+    ] },
+    { "id": "337000000484", "hash": "02dc3d4509d3", "clauses": [
+      { "any": ["jobseeker"], "quote": "「고용24」에 구직등록한 자" }
+    ] },
+    { "id": "403000000144", "hash": "6423b3f7f04f", "clauses": [
+      { "any": ["pregnant"], "quote": "자녀를 출산한 가정의 부 또는 모" }
+    ] },
+    { "id": "315000000261", "hash": "970a1e0ff680", "clauses": [] },
+    { "id": "421100000005", "hash": "2997d64e2a1f", "clauses": [
+      { "any": ["pregnant"], "quote": "출산한 산모 가정(소득 제한 없음)" }
+    ] },
+    { "id": "301000000141", "hash": "9bfc4f577312", "clauses": [] },
+    { "id": "378000000186", "hash": "ab4cad381b1a", "clauses": [
+      { "any": ["student", "parent"], "quote": "초등학교 등 1학년 과정 신입생" }
+    ] },
+    { "id": "430000000156", "hash": "92e268867fa4", "clauses": [
+      { "any": ["farmer"], "quote": "관내 인삼재배 농가" }
+    ] },
+    { "id": "631000000726", "hash": "d8ca5199ddeb", "clauses": [
+      { "any": ["pregnant"], "quote": "임신 27~36주, 분만 1개월 이내 임산부 및 배우자" }
+    ] },
+    { "id": "401000000503", "hash": "1ae7a1bd5a5a", "clauses": [
+      { "any": ["other"], "quote": "자활참여자 중 일정요건충족 자" }
+    ] }
+  ]
+}
