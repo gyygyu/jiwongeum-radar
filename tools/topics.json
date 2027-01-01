@@ -302,7 +302,7 @@
   "agency": "중소벤처기업부",
   "category": "기업 경영",
   "supportType": "경영",
-  "views": 209945,
+  "views": 210018,
   "deadline": "세부사업별 상이"
  },
  {
@@ -410,7 +410,7 @@
   "agency": "중소벤처기업부",
   "category": "기업 경영",
   "supportType": "경영",
-  "views": 162208,
+  "views": 162931,
   "deadline": "예산 소진시까지"
  },
  {
@@ -455,7 +455,7 @@
   "agency": "중소벤처기업부",
   "category": "기업 기술",
   "supportType": "기술",
-  "views": 146339,
+  "views": 146373,
   "deadline": "추후 공지"
  },
  {
@@ -617,7 +617,7 @@
   "agency": "중소벤처기업부",
   "category": "기업 창업",
   "supportType": "창업",
-  "views": 103022,
+  "views": 103078,
   "deadline": "추후 공지"
  },
  {
@@ -626,7 +626,7 @@
   "agency": "중소벤처기업부",
   "category": "기업 인력",
   "supportType": "인력",
-  "views": 102816,
+  "views": 102972,
   "deadline": "예산 소진시까지"
  },
  {
@@ -779,7 +779,7 @@
   "agency": "중소벤처기업부",
   "category": "기업 금융",
   "supportType": "금융",
-  "views": 83921,
+  "views": 84073,
   "deadline": "예산 소진시까지"
  },
  {
@@ -842,7 +842,7 @@
   "agency": "중소벤처기업부",
   "category": "기업 내수",
   "supportType": "내수",
-  "views": 74849,
+  "views": 74938,
   "deadline": "세부사업별 상이"
  },
  {
@@ -896,7 +896,7 @@
   "agency": "중소벤처기업부",
   "category": "기업 수출",
   "supportType": "수출",
-  "views": 72412,
+  "views": 72699,
   "deadline": "세부사업별 상이"
  },
  {
@@ -941,17 +941,8 @@
   "agency": "중소벤처기업부",
   "category": "기업 기술",
   "supportType": "기술",
-  "views": 69436,
+  "views": 69468,
   "deadline": "세부사업별 상이"
- },
- {
-  "id": "BIZ-PBLN_000000000117059",
-  "name": "2026년 고용창출장려금 및 고용안정장려금 사업 공고",
-  "agency": "고용노동부",
-  "category": "기업 인력",
-  "supportType": "인력",
-  "views": 68902,
-  "deadline": "2026-12-31"
  },
  {
   "id": "999000000027",
@@ -1035,6 +1026,15 @@
   "deadline": "상시"
  },
  {
+  "id": "BIZ-PBLN_000000000117676",
+  "name": "2026년 희망리턴패키지 원스톱폐업지원 소상공인 모집 공고",
+  "agency": "중소벤처기업부",
+  "category": "기업 경영",
+  "supportType": "경영",
+  "views": 64527,
+  "deadline": "세부사업별 상이"
+ },
+ {
   "id": "643000000105",
   "name": "도민안전보험 지원",
   "agency": "충청북도",
@@ -1042,15 +1042,6 @@
   "supportType": "현금(보험)",
   "views": 64496,
   "deadline": "상시"
- },
- {
-  "id": "BIZ-PBLN_000000000117676",
-  "name": "2026년 희망리턴패키지 원스톱폐업지원 소상공인 모집 공고",
-  "agency": "중소벤처기업부",
-  "category": "기업 경영",
-  "supportType": "경영",
-  "views": 64358,
-  "deadline": "세부사업별 상이"
  },
  {
   "id": "161300000101",
@@ -1112,7 +1103,7 @@
   "agency": "중소벤처기업부",
   "category": "기업 금융",
   "supportType": "금융",
-  "views": 60946,
+  "views": 61014,
   "deadline": "예산 소진시까지"
  },
  {
@@ -1139,7 +1130,7 @@
   "agency": "중소벤처기업부",
   "category": "기업 금융",
   "supportType": "금융",
-  "views": 59949,
+  "views": 59998,
   "deadline": "예산 소진시까지"
  },
  {
@@ -1166,7 +1157,7 @@
   "agency": "중소벤처기업부",
   "category": "기업 내수",
   "supportType": "내수",
-  "views": 58173,
+  "views": 58204,
   "deadline": "추후 공지"
  },
  {
@@ -1211,7 +1202,7 @@
   "agency": "중소벤처기업부",
   "category": "기업 기술",
   "supportType": "기술",
-  "views": 55373,
+  "views": 55550,
   "deadline": "세부사업별 상이"
  },
  {
@@ -1229,7 +1220,7 @@
   "agency": "중소벤처기업부",
   "category": "기업 수출",
   "supportType": "수출",
-  "views": 54933,
+  "views": 54957,
   "deadline": "세부사업별 상이"
  },
  {
@@ -1247,7 +1238,7 @@
   "agency": "중소벤처기업부",
   "category": "기업 인력",
   "supportType": "인력",
-  "views": 54769,
+  "views": 54859,
   "deadline": "예산 소진시까지"
  },
  {
@@ -1323,6 +1314,15 @@
   "deadline": "접수기관 별 상이"
  },
  {
+  "id": "BIZ-PBLN_000000000128485",
+  "name": "2027년 수출지원기반활용사업 참여기업 모집 공고(산업통상부 소관 산업(패키지)바우처)",
+  "agency": "산업통상부",
+  "category": "기업 수출",
+  "supportType": "수출",
+  "views": 51778,
+  "deadline": "2027-01-08"
+ },
+ {
   "id": "629000000189",
   "name": "광주상생카드 지원",
   "agency": "전남광주통합특별시",
@@ -1337,7 +1337,7 @@
   "agency": "중소벤처기업부",
   "category": "기업 인력",
   "supportType": "인력",
-  "views": 51068,
+  "views": 51100,
   "deadline": "세부사업별 상이"
  },
  {
@@ -1346,7 +1346,7 @@
   "agency": "중소벤처기업부",
   "category": "기업 경영",
   "supportType": "경영",
-  "views": 50732,
+  "views": 50778,
   "deadline": "세부사업별 상이"
  }
 ]
